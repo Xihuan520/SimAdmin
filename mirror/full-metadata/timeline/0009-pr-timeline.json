@@ -1,0 +1,656 @@
+[
+  {
+    "sha": "a95f28c068c26b39eb434e69abdf2ac47997b1f5",
+    "node_id": "C_kwDOSQqFM9oAKGE5NWYyOGMwNjhjMjZiMzllYjQzNGU2OWFiZGYyYWM0Nzk5N2IxZjU",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/a95f28c068c26b39eb434e69abdf2ac47997b1f5",
+    "html_url": "https://github.com/3899/SimAdmin/commit/a95f28c068c26b39eb434e69abdf2ac47997b1f5",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-16T11:55:33Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-16T11:55:33Z"
+    },
+    "tree": {
+      "sha": "ace7c3164a928dfb36459d7927407404f26acc0e",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/ace7c3164a928dfb36459d7927407404f26acc0e"
+    },
+    "message": "feat(vowifi): 新增数据库表结构与基础 API 路由\n\n- 新建 VoWiFi 配置模板、运行状态、执行日志三类数据库表\n- 实现对应表基础 CRUD 处理逻辑，注册基带/设备重启关联的自动化调度任务",
+    "parents": [
+      {
+        "sha": "664141967b17384870042a6a6265ba77798c0784",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/664141967b17384870042a6a6265ba77798c0784",
+        "html_url": "https://github.com/3899/SimAdmin/commit/664141967b17384870042a6a6265ba77798c0784"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "06476e154b74c8b6a439c9a5258b0f22b1f697cd",
+    "node_id": "C_kwDOSQqFM9oAKDA2NDc2ZTE1NGI3NGM4YjZhNDM5YzlhNTI1OGIwZjIyYjFmNjk3Y2Q",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/06476e154b74c8b6a439c9a5258b0f22b1f697cd",
+    "html_url": "https://github.com/3899/SimAdmin/commit/06476e154b74c8b6a439c9a5258b0f22b1f697cd",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-19T16:12:42Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-19T16:12:42Z"
+    },
+    "tree": {
+      "sha": "dba24e2af17d9d7d5a9c09d9833a26f9fb41852a",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/dba24e2af17d9d7d5a9c09d9833a26f9fb41852a"
+    },
+    "message": "feat(vowifi): 落地 IKEv2/IPsec 协议栈、EAP-AKA 鉴权与 IMS/SMS 核心能力\n\n- 实现 IKEv2 协商状态机、DH 密钥交换与 EAP-AKA 鉴权全流程\n- 搭建虚拟 TUN 网卡通道，完成 WAN 侧 IPsec ESP 安全关联的报文路由转发\n- 支持 SIP 协议 IMS 注册流程，落地 3GPP 标准 SMS over IPsec 短信引擎\n- 集成 QMI UIM 接口实现硬件直连 Live 运行模式，配套稳定性压测框架\n- 重构 eSIM 切卡基带恢复逻辑为异步轮询机制，大幅缩短网络恢复耗时",
+    "parents": [
+      {
+        "sha": "a95f28c068c26b39eb434e69abdf2ac47997b1f5",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/a95f28c068c26b39eb434e69abdf2ac47997b1f5",
+        "html_url": "https://github.com/3899/SimAdmin/commit/a95f28c068c26b39eb434e69abdf2ac47997b1f5"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "20b9bf3d5ae4a2f4a1523f094fd75717dda64eb5",
+    "node_id": "C_kwDOSQqFM9oAKDIwYjliZjNkNWFlNGEyZjRhMTUyM2YwOTRmZDc1NzE3ZGRhNjRlYjU",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/20b9bf3d5ae4a2f4a1523f094fd75717dda64eb5",
+    "html_url": "https://github.com/3899/SimAdmin/commit/20b9bf3d5ae4a2f4a1523f094fd75717dda64eb5",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-05-24T05:36:12Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-05-24T05:36:12Z"
+    },
+    "tree": {
+      "sha": "595dcdb50bf6849c329747bc8e2af2a40bed0ac4",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/595dcdb50bf6849c329747bc8e2af2a40bed0ac4"
+    },
+    "message": "feat(vowifi): 上线诊断看板与切卡监控界面，完善前端交互体验\n\n- 新增 VoWiFi 诊断页面，提供连接耗时时序图与核心状态指标实时监控\n- 上线参数配置页，支持配置模板、ePDG 终结点等参数可视化调整\n- 适配深色模式，优化主看板快捷控件与短信页面交互逻辑\n- eSIM 管理页新增基带恢复可视化弹窗，实时展示切卡与网络注册进度",
+    "parents": [
+      {
+        "sha": "06476e154b74c8b6a439c9a5258b0f22b1f697cd",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/06476e154b74c8b6a439c9a5258b0f22b1f697cd",
+        "html_url": "https://github.com/3899/SimAdmin/commit/06476e154b74c8b6a439c9a5258b0f22b1f697cd"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "78dc1d18e8850b27aae4fe4f7f82f2b05b5a133b",
+    "node_id": "C_kwDOSQqFM9oAKDc4ZGMxZDE4ZTg4NTBiMjdhYWU0ZmU0ZjdmODJmMmIwNWI1YTEzM2I",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/78dc1d18e8850b27aae4fe4f7f82f2b05b5a133b",
+    "html_url": "https://github.com/3899/SimAdmin/commit/78dc1d18e8850b27aae4fe4f7f82f2b05b5a133b",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-24T14:03:28Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-24T14:03:28Z"
+    },
+    "tree": {
+      "sha": "6a71f734e41bdeadabc9ccf49cccfd053dcead70",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/6a71f734e41bdeadabc9ccf49cccfd053dcead70"
+    },
+    "message": "feat(vowifi): 新增3GPP动态运营商预设机制，原生兼容标准运营商",
+    "parents": [
+      {
+        "sha": "20b9bf3d5ae4a2f4a1523f094fd75717dda64eb5",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/20b9bf3d5ae4a2f4a1523f094fd75717dda64eb5",
+        "html_url": "https://github.com/3899/SimAdmin/commit/20b9bf3d5ae4a2f4a1523f094fd75717dda64eb5"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "73bd13696b5e4f9d57434fb994b8595458ca1ad1",
+    "node_id": "C_kwDOSQqFM9oAKDczYmQxMzY5NmI1ZTRmOWQ1NzQzNGZiOTk0Yjg1OTU0NThjYTFhZDE",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/73bd13696b5e4f9d57434fb994b8595458ca1ad1",
+    "html_url": "https://github.com/3899/SimAdmin/commit/73bd13696b5e4f9d57434fb994b8595458ca1ad1",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T02:03:33Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T02:03:33Z"
+    },
+    "tree": {
+      "sha": "c86f19ca53d04d60b52a8cf5b6e7af5ac6a505a3",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/c86f19ca53d04d60b52a8cf5b6e7af5ac6a505a3"
+    },
+    "message": "feat(vowifi): 优化用户体验，细化错误诊断与排查建议",
+    "parents": [
+      {
+        "sha": "78dc1d18e8850b27aae4fe4f7f82f2b05b5a133b",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/78dc1d18e8850b27aae4fe4f7f82f2b05b5a133b",
+        "html_url": "https://github.com/3899/SimAdmin/commit/78dc1d18e8850b27aae4fe4f7f82f2b05b5a133b"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "59a0a674a4d8ee633477833a8ddc549565765309",
+    "node_id": "C_kwDOSQqFM9oAKDU5YTBhNjc0YTRkOGVlNjMzNDc3ODMzYThkZGM1NDk1NjU3NjUzMDk",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/59a0a674a4d8ee633477833a8ddc549565765309",
+    "html_url": "https://github.com/3899/SimAdmin/commit/59a0a674a4d8ee633477833a8ddc549565765309",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T03:19:26Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T03:19:26Z"
+    },
+    "tree": {
+      "sha": "496a92b6dbb75edbbe7e2d4573ae1e7b576026e1",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/496a92b6dbb75edbbe7e2d4573ae1e7b576026e1"
+    },
+    "message": "perf: 重构切卡、基带重启与设备重启流程，统一进度交互优化整体体验\n\n- eSIM Profile 启用接口改为立即响应，基带重置与搜网注册逻辑移至后台异步线程执行\n\n- 统一切卡、基带重启、设备重启弹窗为圆形进度圈样式，配套实时状态文案与结果提示\n\n- 切卡弹窗新增 VoWiFi 状态检测，动态展示恢复成功提示\n\n- 重构设备重启弹窗分段状态指示，优化离线倒数阶段的交互感知\n\n- 切卡接口请求超时时间由 30 秒调整为 10 秒",
+    "parents": [
+      {
+        "sha": "73bd13696b5e4f9d57434fb994b8595458ca1ad1",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/73bd13696b5e4f9d57434fb994b8595458ca1ad1",
+        "html_url": "https://github.com/3899/SimAdmin/commit/73bd13696b5e4f9d57434fb994b8595458ca1ad1"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "257f30bc5d93aa58e6175749b01834eb5709a7ad",
+    "node_id": "C_kwDOSQqFM9oAKDI1N2YzMGJjNWQ5M2FhNThlNjE3NTc0OWIwMTgzNGViNTcwOWE3YWQ",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/257f30bc5d93aa58e6175749b01834eb5709a7ad",
+    "html_url": "https://github.com/3899/SimAdmin/commit/257f30bc5d93aa58e6175749b01834eb5709a7ad",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T03:25:27Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T03:25:27Z"
+    },
+    "tree": {
+      "sha": "4d03a7248680630855a7b216de83c893da5f1d4e",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/4d03a7248680630855a7b216de83c893da5f1d4e"
+    },
+    "message": "docs: 重构项目文档体系，拆分主README并补充VoWiFi接口调试资源\n\n- 将主 README 模块化拆分为安装指南、版本日志、运行环境、开发文档四份独立文档，实现内容解耦\n\n- 精简主 README 冗余内容，顶部新增文档导航入口，保留鸣谢与核心功能大纲\n\n- bruno-api 目录新增 12 个 VoWiFi 接口调试文件，补全接口调试环境\n\n- 同步更新 bruno-api 说明文档，补充 VoWiFi 接口映射表与使用说明",
+    "parents": [
+      {
+        "sha": "59a0a674a4d8ee633477833a8ddc549565765309",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/59a0a674a4d8ee633477833a8ddc549565765309",
+        "html_url": "https://github.com/3899/SimAdmin/commit/59a0a674a4d8ee633477833a8ddc549565765309"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "45238dd9fe7e13cbe7d0ea20a766f795fb754832",
+    "node_id": "C_kwDOSQqFM9oAKDQ1MjM4ZGQ5ZmU3ZTEzY2JlN2QwZWEyMGE3NjZmNzk1ZmI3NTQ4MzI",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/45238dd9fe7e13cbe7d0ea20a766f795fb754832",
+    "html_url": "https://github.com/3899/SimAdmin/commit/45238dd9fe7e13cbe7d0ea20a766f795fb754832",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T06:05:56Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-06-25T06:05:56Z"
+    },
+    "tree": {
+      "sha": "5ea3d2fce771745832feb4696b49698bc006b8bd",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/5ea3d2fce771745832feb4696b49698bc006b8bd"
+    },
+    "message": "docs: 补充后台地址与密码配置说明，调整接口保护文档结构",
+    "parents": [
+      {
+        "sha": "257f30bc5d93aa58e6175749b01834eb5709a7ad",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/257f30bc5d93aa58e6175749b01834eb5709a7ad",
+        "html_url": "https://github.com/3899/SimAdmin/commit/257f30bc5d93aa58e6175749b01834eb5709a7ad"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061",
+    "node_id": "C_kwDOSQqFM9oAKDYxZjllYzRkNjgzZjM2YTA1MmU0YzZiOGI0YWVlOGM0YTljMmYwNjE",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061",
+    "html_url": "https://github.com/3899/SimAdmin/commit/61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061",
+    "author": {
+      "name": "Nick Guo",
+      "email": "nick.guo@arcteryx.com",
+      "date": "2026-07-02T16:45:45Z"
+    },
+    "committer": {
+      "name": "Nick Guo",
+      "email": "nick.guo@arcteryx.com",
+      "date": "2026-07-02T16:45:45Z"
+    },
+    "tree": {
+      "sha": "056809299c4f8db944e0310b0fb4dfae75640c2b",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/056809299c4f8db944e0310b0fb4dfae75640c2b"
+    },
+    "message": "feat: Add Email and ServerChan3 notification channels",
+    "parents": [
+      {
+        "sha": "45238dd9fe7e13cbe7d0ea20a766f795fb754832",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/45238dd9fe7e13cbe7d0ea20a766f795fb754832",
+        "html_url": "https://github.com/3899/SimAdmin/commit/45238dd9fe7e13cbe7d0ea20a766f795fb754832"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 27490739119,
+    "node_id": "MEE_lADOSQqFM88AAAABHeWoS88AAAAGZpNjrw",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27490739119",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "mentioned",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-02T16:57:08Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 27490739144,
+    "node_id": "SE_lADOSQqFM88AAAABHeWoS88AAAAGZpNjyA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27490739144",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "subscribed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-02T16:57:09Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 27506012927,
+    "node_id": "BRFPE_lADOSQqFM88AAAABHeWoS88AAAAGZ3xy_w",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27506012927",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "base_ref_force_pushed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-03T01:08:40Z",
+    "performed_via_github_app": null
+  },
+  {
+    "sha": "5a03a213d9c55da58e39b7d20948ef58cadafd59",
+    "node_id": "C_kwDOSQqFM9oAKDVhMDNhMjEzZDljNTVkYTU4ZTM5YjdkMjA5NDhlZjU4Y2FkYWZkNTk",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/5a03a213d9c55da58e39b7d20948ef58cadafd59",
+    "html_url": "https://github.com/3899/SimAdmin/commit/5a03a213d9c55da58e39b7d20948ef58cadafd59",
+    "author": {
+      "name": "Nick Guo",
+      "email": "nkguo@hotmail.com",
+      "date": "2026-07-03T14:44:28Z"
+    },
+    "committer": {
+      "name": "Nick Guo",
+      "email": "nkguo@hotmail.com",
+      "date": "2026-07-03T14:44:28Z"
+    },
+    "tree": {
+      "sha": "45a8e9bed41212ee39d81531dc50a65ec7f6895e",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/45a8e9bed41212ee39d81531dc50a65ec7f6895e"
+    },
+    "message": "Merge remote-tracking branch 'upstream/main' into codex/sync-upstream-1.1.4-keep-vowifi",
+    "parents": [
+      {
+        "sha": "61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061",
+        "html_url": "https://github.com/3899/SimAdmin/commit/61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061"
+      },
+      {
+        "sha": "41184ddd1bdf6ac3e5e72b44bcc4dd85e8eeac5d",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/41184ddd1bdf6ac3e5e72b44bcc4dd85e8eeac5d",
+        "html_url": "https://github.com/3899/SimAdmin/commit/41184ddd1bdf6ac3e5e72b44bcc4dd85e8eeac5d"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 27534165743,
+    "node_id": "CE_lADOSQqFM88AAAABHeWoS88AAAAGaSoG7w",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27534165743",
+    "actor": {
+      "login": "nkguo",
+      "id": 217694652,
+      "node_id": "U_kgDODPnBvA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/217694652?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nkguo",
+      "html_url": "https://github.com/nkguo",
+      "followers_url": "https://api.github.com/users/nkguo/followers",
+      "following_url": "https://api.github.com/users/nkguo/following{/other_user}",
+      "gists_url": "https://api.github.com/users/nkguo/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/nkguo/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/nkguo/subscriptions",
+      "organizations_url": "https://api.github.com/users/nkguo/orgs",
+      "repos_url": "https://api.github.com/users/nkguo/repos",
+      "events_url": "https://api.github.com/users/nkguo/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/nkguo/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-03T14:53:35Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 27534207903,
+    "node_id": "UE_lADOSQqFM88AAAABHeWoS88AAAAGaSqrnw",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27534207903",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "unsubscribed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-03T14:54:44Z",
+    "performed_via_github_app": null
+  },
+  {
+    "sha": "9ba1c137b1588dc29b116e83b3af6b285a4dbcb5",
+    "node_id": "C_kwDOSQqFM9oAKDliYTFjMTM3YjE1ODhkYzI5YjExNmU4M2IzYWY2YjI4NWE0ZGJjYjU",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/9ba1c137b1588dc29b116e83b3af6b285a4dbcb5",
+    "html_url": "https://github.com/3899/SimAdmin/commit/9ba1c137b1588dc29b116e83b3af6b285a4dbcb5",
+    "author": {
+      "name": "Nick Guo",
+      "email": "nkguo@hotmail.com",
+      "date": "2026-07-03T14:55:21Z"
+    },
+    "committer": {
+      "name": "Nick Guo",
+      "email": "nkguo@hotmail.com",
+      "date": "2026-07-03T14:55:21Z"
+    },
+    "tree": {
+      "sha": "056809299c4f8db944e0310b0fb4dfae75640c2b",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/056809299c4f8db944e0310b0fb4dfae75640c2b"
+    },
+    "message": "Revert \"Merge remote-tracking branch 'upstream/main' into codex/sync-upstream-1.1.4-keep-vowifi\"\n\nThis reverts commit 5a03a213d9c55da58e39b7d20948ef58cadafd59, reversing\nchanges made to 61f9ec4d683f36a052e4c6b8b4aee8c4a9c2f061.",
+    "parents": [
+      {
+        "sha": "5a03a213d9c55da58e39b7d20948ef58cadafd59",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/5a03a213d9c55da58e39b7d20948ef58cadafd59",
+        "html_url": "https://github.com/3899/SimAdmin/commit/5a03a213d9c55da58e39b7d20948ef58cadafd59"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 27534282084,
+    "node_id": "REE_lADOSQqFM88AAAABHeWoS88AAAAGaSvNZA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27534282084",
+    "actor": {
+      "login": "nkguo",
+      "id": 217694652,
+      "node_id": "U_kgDODPnBvA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/217694652?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nkguo",
+      "html_url": "https://github.com/nkguo",
+      "followers_url": "https://api.github.com/users/nkguo/followers",
+      "following_url": "https://api.github.com/users/nkguo/following{/other_user}",
+      "gists_url": "https://api.github.com/users/nkguo/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/nkguo/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/nkguo/subscriptions",
+      "organizations_url": "https://api.github.com/users/nkguo/orgs",
+      "repos_url": "https://api.github.com/users/nkguo/repos",
+      "events_url": "https://api.github.com/users/nkguo/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/nkguo/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "reopened",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-03T14:56:50Z",
+    "state_reason": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 27534309375,
+    "node_id": "CE_lADOSQqFM88AAAABHeWoS88AAAAGaSw3_w",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27534309375",
+    "actor": {
+      "login": "nkguo",
+      "id": 217694652,
+      "node_id": "U_kgDODPnBvA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/217694652?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nkguo",
+      "html_url": "https://github.com/nkguo",
+      "followers_url": "https://api.github.com/users/nkguo/followers",
+      "following_url": "https://api.github.com/users/nkguo/following{/other_user}",
+      "gists_url": "https://api.github.com/users/nkguo/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/nkguo/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/nkguo/subscriptions",
+      "organizations_url": "https://api.github.com/users/nkguo/orgs",
+      "repos_url": "https://api.github.com/users/nkguo/repos",
+      "events_url": "https://api.github.com/users/nkguo/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/nkguo/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-03T14:57:35Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "id": 27534384549,
+    "node_id": "HRDE_lADOSQqFM88AAAABHeWoS88AAAAGaS1dpQ",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/27534384549",
+    "actor": {
+      "login": "nkguo",
+      "id": 217694652,
+      "node_id": "U_kgDODPnBvA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/217694652?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nkguo",
+      "html_url": "https://github.com/nkguo",
+      "followers_url": "https://api.github.com/users/nkguo/followers",
+      "following_url": "https://api.github.com/users/nkguo/following{/other_user}",
+      "gists_url": "https://api.github.com/users/nkguo/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/nkguo/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/nkguo/subscriptions",
+      "organizations_url": "https://api.github.com/users/nkguo/orgs",
+      "repos_url": "https://api.github.com/users/nkguo/repos",
+      "events_url": "https://api.github.com/users/nkguo/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/nkguo/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "head_ref_deleted",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-03T14:59:39Z",
+    "performed_via_github_app": null
+  }
+]

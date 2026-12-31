@@ -1,0 +1,49 @@
+[
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5404782808",
+    "html_url": "https://github.com/3899/SimAdmin/issues/31#issuecomment-5404782808",
+    "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/31",
+    "id": 5404782808,
+    "node_id": "IC_kwDOSQqFM88AAAABQiZw2A",
+    "user": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-08-25T03:41:32Z",
+    "updated_at": "2026-08-25T03:41:32Z",
+    "body": "通过对两次PR的深入分析，现已合入项目，并在此基础上进行了部分缺口优化完善，详见Commit: 97b9be9ea4c5ff5627d639c4d177fba66a4abc0d",
+    "author_association": "OWNER",
+    "pin": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5404782808/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null
+  }
+]

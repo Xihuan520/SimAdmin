@@ -1,0 +1,738 @@
+{
+  "generated_at": "2026-12-31T19:47:01.149932+00:00",
+  "source_files_scanned": 176,
+  "urls_total": 17307,
+  "candidate_attachments": 40,
+  "downloaded_or_cached": 10,
+  "failed": 30,
+  "bytes": 3939234,
+  "attachments": [
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/318390197/assets",
+      "url_sha1_16": "f364c7e18313e321",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/f364c7e18313e321-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:54.715271+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/319357941/assets",
+      "url_sha1_16": "54890bfb6dcc3927",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/54890bfb6dcc3927-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:54.716760+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/319448826/assets",
+      "url_sha1_16": "d52b56ccb3312b1d",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/d52b56ccb3312b1d-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:54.717847+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/320240751/assets",
+      "url_sha1_16": "b5663f8e4c1cc767",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/b5663f8e4c1cc767-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:54.719436+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/323265074/assets",
+      "url_sha1_16": "3f4314271bd877c8",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/3f4314271bd877c8-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:54.720127+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/325734751/assets",
+      "url_sha1_16": "e26f107a53e79299",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/e26f107a53e79299-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:54.721752+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/325737576/assets",
+      "url_sha1_16": "27dc2b8ae3c9e087",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/27dc2b8ae3c9e087-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.204461+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/326888778/assets",
+      "url_sha1_16": "bbf95e651856914b",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/bbf95e651856914b-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.243587+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/327823302/assets",
+      "url_sha1_16": "5a7af8f38701912d",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/5a7af8f38701912d-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.265247+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/328640611/assets",
+      "url_sha1_16": "ee6d58c69d2bb349",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/ee6d58c69d2bb349-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.278723+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/329237461/assets",
+      "url_sha1_16": "bff72c93546fb4e6",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/bff72c93546fb4e6-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.280102+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/336367836/assets",
+      "url_sha1_16": "e1db9326b849e521",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/e1db9326b849e521-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.289969+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/337224113/assets",
+      "url_sha1_16": "f29ab5f92af7b1fa",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/f29ab5f92af7b1fa-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.641161+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/339872344/assets",
+      "url_sha1_16": "00bf2c1af30a376a",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/00bf2c1af30a376a-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.705974+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/344464605/assets",
+      "url_sha1_16": "5c0acebd88f380c1",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/5c0acebd88f380c1-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.710243+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/348479474/assets",
+      "url_sha1_16": "988dcf261805c4da",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/988dcf261805c4da-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.714865+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/348926393/assets",
+      "url_sha1_16": "78af8e0ce92b2a09",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/78af8e0ce92b2a09-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.774306+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/355530302/assets",
+      "url_sha1_16": "919c3e1631a24540",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/919c3e1631a24540-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:55.806529+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/361686955/assets",
+      "url_sha1_16": "c02c94f47339adbd",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/c02c94f47339adbd-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.106966+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/367181045/assets",
+      "url_sha1_16": "f4afabc8e178c500",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/f4afabc8e178c500-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.158556+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/372178073/assets",
+      "url_sha1_16": "7b3b03414a4abf92",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/7b3b03414a4abf92-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.160957+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/376205986/assets",
+      "url_sha1_16": "c4f26e8a0f425ab5",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/c4f26e8a0f425ab5-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.289472+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/377569342/assets",
+      "url_sha1_16": "0730863174b2d235",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/0730863174b2d235-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.317736+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/378853337/assets",
+      "url_sha1_16": "330ac1b161ba27d9",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/330ac1b161ba27d9-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.414083+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/387542281/assets",
+      "url_sha1_16": "cfd435359decabe6",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/cfd435359decabe6-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.596661+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/391202252/assets",
+      "url_sha1_16": "3a99d75c6cfd9b33",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/3a99d75c6cfd9b33-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.607549+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/401515631/assets",
+      "url_sha1_16": "e929e83f8f2b90b1",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/e929e83f8f2b90b1-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.679765+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/407675177/assets",
+      "url_sha1_16": "1ea397d105fad1e9",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/1ea397d105fad1e9-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.782947+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/412624666/assets",
+      "url_sha1_16": "b8c11fa1c4717a8f",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/b8c11fa1c4717a8f-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 415,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.787973+00:00",
+      "error": "HTTP 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/releases/450972394/assets",
+      "url_sha1_16": "19a1d550b0013523",
+      "classification": "github-attachment",
+      "sources": [
+        "releases.json"
+      ],
+      "labels": [],
+      "local_path": "files/19a1d550b0013523-assets",
+      "bytes": 0,
+      "sha256": null,
+      "status": 403,
+      "content_type": null,
+      "attempts": 1,
+      "ok": false,
+      "fetched_at": "2026-12-31T19:46:56.804627+00:00",
+      "error": "HTTP 403: Forbidden"
+    },
+    {
+      "url": "https://github.com/3899/SimAdmin/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg",
+      "url_sha1_16": "7e22d0040735e9c4",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/7e22d0040735e9c4-badge.svg",
+      "bytes": 2279,
+      "sha256": "8c1a847836597ba71e2bced0667f8385d8d1ef76649eaaaf186e0fe4d242424c",
+      "status": 200,
+      "content_type": "image/svg+xml; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.038537+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/3899/SimAdmin/workflows/Build%20lpac%20compatibility%20bundles/badge.svg",
+      "url_sha1_16": "6763a659f2f57089",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/6763a659f2f57089-badge.svg",
+      "bytes": 2357,
+      "sha256": "e3d7798f3783a885ccf7e3c1163c5abf68ae01e21c8027335b7f6c36fc074c29",
+      "status": 200,
+      "content_type": "image/svg+xml; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.066706+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/3899/SimAdmin/workflows/Build-OTA-Package/badge.svg",
+      "url_sha1_16": "e522c22cdcc68a84",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/e522c22cdcc68a84-badge.svg",
+      "bytes": 2312,
+      "sha256": "80d2c2c777eaf455ea36aa90a4d21bcd5c96ae0440bf2ee6ca4fe0814253233b",
+      "status": 200,
+      "content_type": "image/svg+xml; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.136251+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/estkme-group/lpac/blob/main/docs/USAGE.md#notification\\n\\n期望：Profile",
+      "url_sha1_16": "1bfe0e0ab912668e",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0031-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/1bfe0e0ab912668e-USAGE.md",
+      "bytes": 326276,
+      "sha256": "0f6ebbfee00ba2844d448441063817a26cd889c4e6aa77aa8d73a99ed3515539",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.209541+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/estkme-group/lpac/blob/main/docs/USAGE.md#profile\\n\\n期望：保持当前",
+      "url_sha1_16": "dee68188fdd57722",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0031-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/dee68188fdd57722-USAGE.md",
+      "bytes": 326269,
+      "sha256": "86a077b6140e9c0f3ab690361ed32f0667049706128aa09cab1f277ca2e95d5d",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.323556+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/linux-mobile-broadband/libqmi/blob/main/data/qmi-service-uim.json",
+      "url_sha1_16": "1a92fa7482d3b1f6",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0037-pr.json"
+      ],
+      "labels": [],
+      "local_path": "files/1a92fa7482d3b1f6-qmi-service-uim.json",
+      "bytes": 842089,
+      "sha256": "a8ce86aae91a22365a32ad06cc208a943e5d374660ae192abc874276b54d885d",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.391604+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/1071bed6-8bae-4c32-816b-baf81682b2fd\\",
+      "url_sha1_16": "b04fe23e6a724691",
+      "classification": "github-attachment",
+      "sources": [
+        "comments/0011-issue-issue-comments.json",
+        "timeline/0011-issue-timeline.json"
+      ],
+      "labels": [],
+      "local_path": "files/b04fe23e6a724691-1071bed6-8bae-4c32-816b-baf81682b2fd",
+      "bytes": 634624,
+      "sha256": "c6141c62a0a6261beb431558b75232ee9ebe8051686b083a8be6c13efe3c8154",
+      "status": 200,
+      "content_type": "image/png",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.791488+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/a62b6236-c666-47ce-93a3-a894508faefe\\",
+      "url_sha1_16": "59dd17c62b177835",
+      "classification": "github-attachment",
+      "sources": [
+        "issues-index.json",
+        "issues/0044-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/59dd17c62b177835-a62b6236-c666-47ce-93a3-a894508faefe",
+      "bytes": 622506,
+      "sha256": "854afec65def5e6f42ce0c4112166a786394e9c3683dc534fe362c3c5696a2f1",
+      "status": 200,
+      "content_type": "image/png",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.816311+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/b03733dc-6fd8-4519-a8f2-cf51a3286de8\\",
+      "url_sha1_16": "e9855c35d5ecd37b",
+      "classification": "github-attachment",
+      "sources": [
+        "issues-index.json",
+        "issues/0008-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/e9855c35d5ecd37b-b03733dc-6fd8-4519-a8f2-cf51a3286de8",
+      "bytes": 319671,
+      "sha256": "5a9efadd4a274ee23690fb4991335663ed7b4e51f193c9118461a72e1170283c",
+      "status": 200,
+      "content_type": "image/png",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:57.834241+00:00",
+      "error": null
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/d2f31a3a-fc53-4c3a-9c49-d72f2985bdac\\",
+      "url_sha1_16": "3061a6c023bbc479",
+      "classification": "github-attachment",
+      "sources": [
+        "comments/0016-issue-issue-comments.json",
+        "timeline/0016-issue-timeline.json"
+      ],
+      "labels": [],
+      "local_path": "files/3061a6c023bbc479-d2f31a3a-fc53-4c3a-9c49-d72f2985bdac",
+      "bytes": 860851,
+      "sha256": "06d86c9bc3fbe3ad2f15d59daeeb36a4be52bb39a3b02e796d1e12f335c3931f",
+      "status": 200,
+      "content_type": "image/png",
+      "attempts": 1,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:46:58.303419+00:00",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-31T19:51:00.431730+00:00",
+  "source_files_scanned": 176,
+  "urls_total": 17307,
+  "candidate_attachments": 10,
+  "downloaded_or_cached": 10,
+  "failed": 0,
+  "bytes": 3939234,
+  "attachments": [
+    {
+      "url": "https://github.com/3899/SimAdmin/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg",
+      "url_sha1_16": "7e22d0040735e9c4",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/7e22d0040735e9c4-badge.svg",
+      "bytes": 2279,
+      "sha256": "8c1a847836597ba71e2bced0667f8385d8d1ef76649eaaaf186e0fe4d242424c",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.421021+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/3899/SimAdmin/workflows/Build%20lpac%20compatibility%20bundles/badge.svg",
+      "url_sha1_16": "6763a659f2f57089",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/6763a659f2f57089-badge.svg",
+      "bytes": 2357,
+      "sha256": "e3d7798f3783a885ccf7e3c1163c5abf68ae01e21c8027335b7f6c36fc074c29",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.421663+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/3899/SimAdmin/workflows/Build-OTA-Package/badge.svg",
+      "url_sha1_16": "e522c22cdcc68a84",
+      "classification": "github-file-url",
+      "sources": [
+        "actions-workflows.json"
+      ],
+      "labels": [],
+      "local_path": "files/e522c22cdcc68a84-badge.svg",
+      "bytes": 2312,
+      "sha256": "80d2c2c777eaf455ea36aa90a4d21bcd5c96ae0440bf2ee6ca4fe0814253233b",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.421507+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/estkme-group/lpac/blob/main/docs/USAGE.md#notification\\n\\n期望：Profile",
+      "url_sha1_16": "1bfe0e0ab912668e",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0031-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/1bfe0e0ab912668e-USAGE.md",
+      "bytes": 326276,
+      "sha256": "0f6ebbfee00ba2844d448441063817a26cd889c4e6aa77aa8d73a99ed3515539",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.425539+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/estkme-group/lpac/blob/main/docs/USAGE.md#profile\\n\\n期望：保持当前",
+      "url_sha1_16": "dee68188fdd57722",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0031-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/dee68188fdd57722-USAGE.md",
+      "bytes": 326269,
+      "sha256": "86a077b6140e9c0f3ab690361ed32f0667049706128aa09cab1f277ca2e95d5d",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.425289+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/linux-mobile-broadband/libqmi/blob/main/data/qmi-service-uim.json",
+      "url_sha1_16": "1a92fa7482d3b1f6",
+      "classification": "github-file-url",
+      "sources": [
+        "issues-index.json",
+        "issues/0037-pr.json"
+      ],
+      "labels": [],
+      "local_path": "files/1a92fa7482d3b1f6-qmi-service-uim.json",
+      "bytes": 842089,
+      "sha256": "a8ce86aae91a22365a32ad06cc208a943e5d374660ae192abc874276b54d885d",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.426153+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/1071bed6-8bae-4c32-816b-baf81682b2fd\\",
+      "url_sha1_16": "b04fe23e6a724691",
+      "classification": "github-attachment",
+      "sources": [
+        "comments/0011-issue-issue-comments.json",
+        "timeline/0011-issue-timeline.json"
+      ],
+      "labels": [],
+      "local_path": "files/b04fe23e6a724691-1071bed6-8bae-4c32-816b-baf81682b2fd",
+      "bytes": 634624,
+      "sha256": "c6141c62a0a6261beb431558b75232ee9ebe8051686b083a8be6c13efe3c8154",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.428860+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/a62b6236-c666-47ce-93a3-a894508faefe\\",
+      "url_sha1_16": "59dd17c62b177835",
+      "classification": "github-attachment",
+      "sources": [
+        "issues-index.json",
+        "issues/0044-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/59dd17c62b177835-a62b6236-c666-47ce-93a3-a894508faefe",
+      "bytes": 622506,
+      "sha256": "854afec65def5e6f42ce0c4112166a786394e9c3683dc534fe362c3c5696a2f1",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.426875+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/b03733dc-6fd8-4519-a8f2-cf51a3286de8\\",
+      "url_sha1_16": "e9855c35d5ecd37b",
+      "classification": "github-attachment",
+      "sources": [
+        "issues-index.json",
+        "issues/0008-issue.json"
+      ],
+      "labels": [],
+      "local_path": "files/e9855c35d5ecd37b-b03733dc-6fd8-4519-a8f2-cf51a3286de8",
+      "bytes": 319671,
+      "sha256": "5a9efadd4a274ee23690fb4991335663ed7b4e51f193c9118461a72e1170283c",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.426439+00:00",
+      "error": null,
+      "cached": true
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/d2f31a3a-fc53-4c3a-9c49-d72f2985bdac\\",
+      "url_sha1_16": "3061a6c023bbc479",
+      "classification": "github-attachment",
+      "sources": [
+        "comments/0016-issue-issue-comments.json",
+        "timeline/0016-issue-timeline.json"
+      ],
+      "labels": [],
+      "local_path": "files/3061a6c023bbc479-d2f31a3a-fc53-4c3a-9c49-d72f2985bdac",
+      "bytes": 860851,
+      "sha256": "06d86c9bc3fbe3ad2f15d59daeeb36a4be52bb39a3b02e796d1e12f335c3931f",
+      "status": 200,
+      "content_type": null,
+      "attempts": 0,
+      "ok": true,
+      "fetched_at": "2026-12-31T19:51:00.430755+00:00",
+      "error": null,
+      "cached": true
+    }
+  ]
+}

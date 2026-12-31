@@ -1,0 +1,570 @@
+[
+  {
+    "sha": "9953944dd0fade54d94cbe19290ca252fba10deb",
+    "node_id": "C_kwDOSQqFM9oAKDk5NTM5NDRkZDBmYWRlNTRkOTRjYmUxOTI5MGNhMjUyZmJhMTBkZWI",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/9953944dd0fade54d94cbe19290ca252fba10deb",
+    "html_url": "https://github.com/3899/SimAdmin/commit/9953944dd0fade54d94cbe19290ca252fba10deb",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T03:23:08Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T03:23:08Z"
+    },
+    "tree": {
+      "sha": "2b65218f2701a98c9b15b356128354702a718643",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/2b65218f2701a98c9b15b356128354702a718643"
+    },
+    "message": "feat: add x86_64 support",
+    "parents": [
+      {
+        "sha": "bd3ed0453cdb7d85de5a854dbb5754daff021e79",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/bd3ed0453cdb7d85de5a854dbb5754daff021e79",
+        "html_url": "https://github.com/3899/SimAdmin/commit/bd3ed0453cdb7d85de5a854dbb5754daff021e79"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "dfc5745fc5649846cc44b5be0dae55b01c8cd9cc",
+    "node_id": "C_kwDOSQqFM9oAKGRmYzU3NDVmYzU2NDk4NDZjYzQ0YjViZTBkYWU1NWIwMWM4Y2Q5Y2M",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/dfc5745fc5649846cc44b5be0dae55b01c8cd9cc",
+    "html_url": "https://github.com/3899/SimAdmin/commit/dfc5745fc5649846cc44b5be0dae55b01c8cd9cc",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T11:12:06Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T11:12:06Z"
+    },
+    "tree": {
+      "sha": "0df35a9114553c0378b929d4ef81e3af51425316",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/0df35a9114553c0378b929d4ef81e3af51425316"
+    },
+    "message": "fix: harden installer and lpac QMI setup",
+    "parents": [
+      {
+        "sha": "9953944dd0fade54d94cbe19290ca252fba10deb",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/9953944dd0fade54d94cbe19290ca252fba10deb",
+        "html_url": "https://github.com/3899/SimAdmin/commit/9953944dd0fade54d94cbe19290ca252fba10deb"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "0c90d3e7b2a513715e259766d721c8b11653e38b",
+    "node_id": "C_kwDOSQqFM9oAKDBjOTBkM2U3YjJhNTEzNzE1ZTI1OTc2NmQ3MjFjOGIxMTY1M2UzOGI",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/0c90d3e7b2a513715e259766d721c8b11653e38b",
+    "html_url": "https://github.com/3899/SimAdmin/commit/0c90d3e7b2a513715e259766d721c8b11653e38b",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T15:21:42Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T15:21:42Z"
+    },
+    "tree": {
+      "sha": "8b7f26adf9ba38b1cc0a12fa85b2292104dc4e20",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/8b7f26adf9ba38b1cc0a12fa85b2292104dc4e20"
+    },
+    "message": "Add x86_64 lpac compatibility bundle",
+    "parents": [
+      {
+        "sha": "dfc5745fc5649846cc44b5be0dae55b01c8cd9cc",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/dfc5745fc5649846cc44b5be0dae55b01c8cd9cc",
+        "html_url": "https://github.com/3899/SimAdmin/commit/dfc5745fc5649846cc44b5be0dae55b01c8cd9cc"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 29126959630,
+    "node_id": "RFRE_lADOSQqFM88AAAABL3sea88AAAAGyBoiDg",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/29126959630",
+    "actor": {
+      "login": "monlor",
+      "id": 20394007,
+      "node_id": "MDQ6VXNlcjIwMzk0MDA3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20394007?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/monlor",
+      "html_url": "https://github.com/monlor",
+      "followers_url": "https://api.github.com/users/monlor/followers",
+      "following_url": "https://api.github.com/users/monlor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/monlor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/monlor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/monlor/subscriptions",
+      "organizations_url": "https://api.github.com/users/monlor/orgs",
+      "repos_url": "https://api.github.com/users/monlor/repos",
+      "events_url": "https://api.github.com/users/monlor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/monlor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "ready_for_review",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-07T15:33:47Z",
+    "performed_via_github_app": null
+  },
+  {
+    "sha": "7af91f3f5b0ac1cdfe3ec235e3e206b01de461fe",
+    "node_id": "C_kwDOSQqFM9oAKDdhZjkxZjNmNWIwYWMxY2RmZTNlYzIzNWUzZTIwNmIwMWRlNDYxZmU",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7af91f3f5b0ac1cdfe3ec235e3e206b01de461fe",
+    "html_url": "https://github.com/3899/SimAdmin/commit/7af91f3f5b0ac1cdfe3ec235e3e206b01de461fe",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T15:45:12Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T15:45:12Z"
+    },
+    "tree": {
+      "sha": "9d62cffa0e59f786abdb459d38ba68cef16606cb",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/9d62cffa0e59f786abdb459d38ba68cef16606cb"
+    },
+    "message": "Fix lpac compatibility bundle validation",
+    "parents": [
+      {
+        "sha": "0c90d3e7b2a513715e259766d721c8b11653e38b",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/0c90d3e7b2a513715e259766d721c8b11653e38b",
+        "html_url": "https://github.com/3899/SimAdmin/commit/0c90d3e7b2a513715e259766d721c8b11653e38b"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "880e41c895318077d6a718566fc749ac5e08a27b",
+    "node_id": "C_kwDOSQqFM9oAKDg4MGU0MWM4OTUzMTgwNzdkNmE3MTg1NjZmYzc0OWFjNWUwOGEyN2I",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/880e41c895318077d6a718566fc749ac5e08a27b",
+    "html_url": "https://github.com/3899/SimAdmin/commit/880e41c895318077d6a718566fc749ac5e08a27b",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T16:10:10Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T16:10:10Z"
+    },
+    "tree": {
+      "sha": "6f92a7f13d143be42a76102e7b5d1d5151d4fc6a",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/6f92a7f13d143be42a76102e7b5d1d5151d4fc6a"
+    },
+    "message": "Respect REPO for lpac compatibility assets",
+    "parents": [
+      {
+        "sha": "7af91f3f5b0ac1cdfe3ec235e3e206b01de461fe",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7af91f3f5b0ac1cdfe3ec235e3e206b01de461fe",
+        "html_url": "https://github.com/3899/SimAdmin/commit/7af91f3f5b0ac1cdfe3ec235e3e206b01de461fe"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "807f23fdb7e704c5e81f55d2e24cb41ad2898127",
+    "node_id": "C_kwDOSQqFM9oAKDgwN2YyM2ZkYjdlNzA0YzVlODFmNTVkMmUyNGNiNDFhZDI4OTgxMjc",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/807f23fdb7e704c5e81f55d2e24cb41ad2898127",
+    "html_url": "https://github.com/3899/SimAdmin/commit/807f23fdb7e704c5e81f55d2e24cb41ad2898127",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T17:02:46Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T17:02:46Z"
+    },
+    "tree": {
+      "sha": "407501ba705cafc85b4e71cbccc24170082d7334",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/407501ba705cafc85b4e71cbccc24170082d7334"
+    },
+    "message": "fix: isolate lpac install staging variables",
+    "parents": [
+      {
+        "sha": "880e41c895318077d6a718566fc749ac5e08a27b",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/880e41c895318077d6a718566fc749ac5e08a27b",
+        "html_url": "https://github.com/3899/SimAdmin/commit/880e41c895318077d6a718566fc749ac5e08a27b"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "7f45caec911c7aeec0c1663d08f1988feb7e2357",
+    "node_id": "C_kwDOSQqFM9oAKDdmNDVjYWVjOTExYzdhZWVjMGMxNjYzZDA4ZjE5ODhmZWI3ZTIzNTc",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7f45caec911c7aeec0c1663d08f1988feb7e2357",
+    "html_url": "https://github.com/3899/SimAdmin/commit/7f45caec911c7aeec0c1663d08f1988feb7e2357",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T17:08:33Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T17:08:33Z"
+    },
+    "tree": {
+      "sha": "afc1833543f95e4c0f0d8a98cb2bf33ad2075f4b",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/afc1833543f95e4c0f0d8a98cb2bf33ad2075f4b"
+    },
+    "message": "Fix lpac bundled libqmi loading",
+    "parents": [
+      {
+        "sha": "807f23fdb7e704c5e81f55d2e24cb41ad2898127",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/807f23fdb7e704c5e81f55d2e24cb41ad2898127",
+        "html_url": "https://github.com/3899/SimAdmin/commit/807f23fdb7e704c5e81f55d2e24cb41ad2898127"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "e177441b86c950cd9e0290388e4cf572583f413c",
+    "node_id": "C_kwDOSQqFM9oAKGUxNzc0NDFiODZjOTUwY2Q5ZTAyOTAzODhlNGNmNTcyNTgzZjQxM2M",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/e177441b86c950cd9e0290388e4cf572583f413c",
+    "html_url": "https://github.com/3899/SimAdmin/commit/e177441b86c950cd9e0290388e4cf572583f413c",
+    "author": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T17:14:03Z"
+    },
+    "committer": {
+      "name": "monlor",
+      "email": "20394007+monlor@users.noreply.github.com",
+      "date": "2026-08-07T17:14:03Z"
+    },
+    "tree": {
+      "sha": "f6e55abd8266d56cfc7dc645a523b7ce377b65b6",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/f6e55abd8266d56cfc7dc645a523b7ce377b65b6"
+    },
+    "message": "Pass lpac compatibility revision to build",
+    "parents": [
+      {
+        "sha": "7f45caec911c7aeec0c1663d08f1988feb7e2357",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7f45caec911c7aeec0c1663d08f1988feb7e2357",
+        "html_url": "https://github.com/3899/SimAdmin/commit/7f45caec911c7aeec0c1663d08f1988feb7e2357"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "actor": {
+      "login": "monlor",
+      "id": 20394007,
+      "node_id": "MDQ6VXNlcjIwMzk0MDA3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20394007?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/monlor",
+      "html_url": "https://github.com/monlor",
+      "followers_url": "https://api.github.com/users/monlor/followers",
+      "following_url": "https://api.github.com/users/monlor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/monlor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/monlor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/monlor/subscriptions",
+      "organizations_url": "https://api.github.com/users/monlor/orgs",
+      "repos_url": "https://api.github.com/users/monlor/repos",
+      "events_url": "https://api.github.com/users/monlor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/monlor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-08-07T17:42:52Z",
+    "updated_at": "2026-08-07T17:42:52Z",
+    "source": {
+      "type": "issue",
+      "issue": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/24",
+        "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/24/labels{/name}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/24/comments",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/24/events",
+        "html_url": "https://github.com/3899/SimAdmin/pull/24",
+        "id": 5092620313,
+        "node_id": "PR_kwDOSQqFM878KFku",
+        "number": 24,
+        "title": "feat: add x86_64 support with lpac compatibility",
+        "user": {
+          "login": "monlor",
+          "id": 20394007,
+          "node_id": "MDQ6VXNlcjIwMzk0MDA3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20394007?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/monlor",
+          "html_url": "https://github.com/monlor",
+          "followers_url": "https://api.github.com/users/monlor/followers",
+          "following_url": "https://api.github.com/users/monlor/following{/other_user}",
+          "gists_url": "https://api.github.com/users/monlor/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/monlor/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/monlor/subscriptions",
+          "organizations_url": "https://api.github.com/users/monlor/orgs",
+          "repos_url": "https://api.github.com/users/monlor/repos",
+          "events_url": "https://api.github.com/users/monlor/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/monlor/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-08-07T17:42:51Z",
+        "updated_at": "2026-08-08T09:54:58Z",
+        "closed_at": "2026-08-08T09:54:57Z",
+        "assignee": null,
+        "author_association": "CONTRIBUTOR",
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "draft": true,
+        "repository": {
+          "id": 1225426227,
+          "node_id": "R_kgDOSQqFMw",
+          "name": "SimAdmin",
+          "full_name": "3899/SimAdmin",
+          "private": false,
+          "owner": {
+            "login": "3899",
+            "id": 63538111,
+            "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/3899",
+            "html_url": "https://github.com/3899",
+            "followers_url": "https://api.github.com/users/3899/followers",
+            "following_url": "https://api.github.com/users/3899/following{/other_user}",
+            "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+            "organizations_url": "https://api.github.com/users/3899/orgs",
+            "repos_url": "https://api.github.com/users/3899/repos",
+            "events_url": "https://api.github.com/users/3899/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/3899/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/3899/SimAdmin",
+          "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+          "fork": false,
+          "url": "https://api.github.com/repos/3899/SimAdmin",
+          "forks_url": "https://api.github.com/repos/3899/SimAdmin/forks",
+          "keys_url": "https://api.github.com/repos/3899/SimAdmin/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/3899/SimAdmin/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/3899/SimAdmin/teams",
+          "hooks_url": "https://api.github.com/repos/3899/SimAdmin/hooks",
+          "issue_events_url": "https://api.github.com/repos/3899/SimAdmin/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/3899/SimAdmin/events",
+          "assignees_url": "https://api.github.com/repos/3899/SimAdmin/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/3899/SimAdmin/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/3899/SimAdmin/tags",
+          "blobs_url": "https://api.github.com/repos/3899/SimAdmin/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/3899/SimAdmin/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/3899/SimAdmin/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/3899/SimAdmin/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/3899/SimAdmin/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/3899/SimAdmin/languages",
+          "stargazers_url": "https://api.github.com/repos/3899/SimAdmin/stargazers",
+          "contributors_url": "https://api.github.com/repos/3899/SimAdmin/contributors",
+          "subscribers_url": "https://api.github.com/repos/3899/SimAdmin/subscribers",
+          "subscription_url": "https://api.github.com/repos/3899/SimAdmin/subscription",
+          "commits_url": "https://api.github.com/repos/3899/SimAdmin/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/3899/SimAdmin/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/3899/SimAdmin/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/3899/SimAdmin/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/3899/SimAdmin/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/3899/SimAdmin/merges",
+          "archive_url": "https://api.github.com/repos/3899/SimAdmin/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/3899/SimAdmin/downloads",
+          "issues_url": "https://api.github.com/repos/3899/SimAdmin/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/3899/SimAdmin/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/3899/SimAdmin/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/3899/SimAdmin/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/3899/SimAdmin/labels{/name}",
+          "releases_url": "https://api.github.com/repos/3899/SimAdmin/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/3899/SimAdmin/deployments",
+          "created_at": "2026-04-30T09:08:07Z",
+          "updated_at": "2026-12-29T17:50:39Z",
+          "pushed_at": "2026-11-19T06:38:21Z",
+          "git_url": "git://github.com/3899/SimAdmin.git",
+          "ssh_url": "git@github.com:3899/SimAdmin.git",
+          "clone_url": "https://github.com/3899/SimAdmin.git",
+          "svn_url": "https://github.com/3899/SimAdmin",
+          "homepage": "https://github.com/3899/SimAdminHub",
+          "size": 24618,
+          "stargazers_count": 915,
+          "watchers_count": 915,
+          "language": "Rust",
+          "has_issues": true,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": true,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 311,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 5,
+          "license": {
+            "key": "gpl-3.0",
+            "name": "GNU General Public License v3.0",
+            "spdx_id": "GPL-3.0",
+            "url": "https://api.github.com/licenses/gpl-3.0",
+            "node_id": "MDc6TGljZW5zZTk="
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 311,
+          "open_issues": 5,
+          "watchers": 915,
+          "default_branch": "main",
+          "permissions": {
+            "admin": false,
+            "maintain": false,
+            "push": false,
+            "triage": false,
+            "pull": true
+          }
+        },
+        "pull_request": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/pulls/24",
+          "html_url": "https://github.com/3899/SimAdmin/pull/24",
+          "diff_url": "https://github.com/3899/SimAdmin/pull/24.diff",
+          "patch_url": "https://github.com/3899/SimAdmin/pull/24.patch",
+          "merged_at": "2026-08-08T09:54:57Z"
+        },
+        "body": "## What changed\n\n- Build, package, release, install, and OTA-select native x86_64/amd64 assets alongside ARM64.\n- Validate each OTA package against the running target architecture and retain the legacy asset fallback only for ARM64.\n- Build x86_64 and ARM64 lpac compatibility bundles with a bundled libqmi, and make eSIM repair verify a usable installed binary.\n\n## Why\n\nThe original distribution path only covered ARM64. On x86_64, upstream lpac also requires a newer libqmi ABI than Ubuntu 24.04 supplies; the compatibility bundle removes that host-library dependency without changing ModemManager.\n\n## Validation\n\n- cargo test --locked (111 passed)\n- bash tests/install_latest_test.sh\n- pnpm lint and pnpm build\n- actionlint v1.7.12 for both modified workflows\n- git diff --check\n\n## Notes\n\nThis is a single-commit consolidation of PR #22 and PR #23.",
+        "reactions": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/issues/24/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/24/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null
+      }
+    },
+    "event": "cross-referenced"
+  },
+  {
+    "id": 29132752957,
+    "node_id": "CE_lADOSQqFM88AAAABL3sea88AAAAGyHKIPQ",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/29132752957",
+    "actor": {
+      "login": "monlor",
+      "id": 20394007,
+      "node_id": "MDQ6VXNlcjIwMzk0MDA3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20394007?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/monlor",
+      "html_url": "https://github.com/monlor",
+      "followers_url": "https://api.github.com/users/monlor/followers",
+      "following_url": "https://api.github.com/users/monlor/following{/other_user}",
+      "gists_url": "https://api.github.com/users/monlor/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/monlor/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/monlor/subscriptions",
+      "organizations_url": "https://api.github.com/users/monlor/orgs",
+      "repos_url": "https://api.github.com/users/monlor/repos",
+      "events_url": "https://api.github.com/users/monlor/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/monlor/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-07T17:43:13Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

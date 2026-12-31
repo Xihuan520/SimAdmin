@@ -1,0 +1,113 @@
+{
+  "total_count": 4,
+  "jobs": [
+    {
+      "id": 93112035701,
+      "run_id": 31261152328,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/31261152328",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAVrejpdQ",
+      "head_sha": "53d3fbb36d3123c5126ee12053951c801d1f0ded",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/93112035701",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/31261152328/job/93112035701",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-08-08T14:06:41Z",
+      "started_at": "2026-08-08T14:06:44Z",
+      "completed_at": "2026-08-08T14:06:51Z",
+      "name": "Resolve version",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/93112035701",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000301,
+      "runner_name": "GitHub Actions 1000000301",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 93112052088,
+      "run_id": 31261152328,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/31261152328",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAVrekpeA",
+      "head_sha": "53d3fbb36d3123c5126ee12053951c801d1f0ded",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/93112052088",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/31261152328/job/93112052088",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-08-08T14:06:52Z",
+      "started_at": "2026-08-08T14:06:54Z",
+      "completed_at": "2026-08-08T14:10:02Z",
+      "name": "Build x86_64-unknown-linux-musl",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/93112052088",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000303,
+      "runner_name": "GitHub Actions 1000000303",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 93112052090,
+      "run_id": 31261152328,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/31261152328",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAVrekpeg",
+      "head_sha": "53d3fbb36d3123c5126ee12053951c801d1f0ded",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/93112052090",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/31261152328/job/93112052090",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-08-08T14:06:52Z",
+      "started_at": "2026-08-08T14:06:54Z",
+      "completed_at": "2026-08-08T14:10:22Z",
+      "name": "Build aarch64-unknown-linux-musl",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/93112052090",
+      "labels": [
+        "ubuntu-24.04-arm"
+      ],
+      "runner_id": 1000000302,
+      "runner_name": "GitHub Actions 1000000302",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 93112397691,
+      "run_id": 31261152328,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/31261152328",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAVre5vew",
+      "head_sha": "53d3fbb36d3123c5126ee12053951c801d1f0ded",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/93112397691",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/31261152328/job/93112397691",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-08-08T14:10:22Z",
+      "started_at": "2026-08-08T14:10:25Z",
+      "completed_at": "2026-08-08T14:10:37Z",
+      "name": "Publish release",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/93112397691",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000304,
+      "runner_name": "GitHub Actions 1000000304",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

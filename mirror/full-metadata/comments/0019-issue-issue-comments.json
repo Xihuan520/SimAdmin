@@ -1,0 +1,49 @@
+[
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5206209001",
+    "html_url": "https://github.com/3899/SimAdmin/issues/19#issuecomment-5206209001",
+    "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/19",
+    "id": 5206209001,
+    "node_id": "IC_kwDOSQqFM88AAAABNlBx6Q",
+    "user": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-08-06T14:39:30Z",
+    "updated_at": "2026-08-06T14:39:30Z",
+    "body": "公开版是不支持电信的，你可以入群后找一下群管理大佬。",
+    "author_association": "OWNER",
+    "pin": null,
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5206209001/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null
+  }
+]

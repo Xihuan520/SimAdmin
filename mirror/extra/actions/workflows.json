@@ -1,0 +1,41 @@
+{
+  "total_count": 3,
+  "workflows": [
+    {
+      "id": 279967424,
+      "node_id": "W_kwDOSQqFM84Qr_bA",
+      "name": "Build lpac compatibility bundles",
+      "path": ".github/workflows/build-lpac-compat.yml",
+      "state": "active",
+      "created_at": "2026-05-20T13:15:55.000+08:00",
+      "updated_at": "2026-08-08T17:54:57.000+08:00",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/workflows/279967424",
+      "html_url": "https://github.com/3899/SimAdmin/blob/main/.github/workflows/build-lpac-compat.yml",
+      "badge_url": "https://github.com/3899/SimAdmin/workflows/Build%20lpac%20compatibility%20bundles/badge.svg"
+    },
+    {
+      "id": 271966248,
+      "node_id": "W_kwDOSQqFM84QNeAo",
+      "name": "Build-OTA-Package",
+      "path": ".github/workflows/build-ota-package.yml",
+      "state": "active",
+      "created_at": "2026-05-06T19:24:22.000+08:00",
+      "updated_at": "2026-05-20T15:25:01.000+08:00",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/workflows/271966248",
+      "html_url": "https://github.com/3899/SimAdmin/blob/main/.github/workflows/build-ota-package.yml",
+      "badge_url": "https://github.com/3899/SimAdmin/workflows/Build-OTA-Package/badge.svg"
+    },
+    {
+      "id": 325519120,
+      "node_id": "W_kwDOSQqFM84TZwcQ",
+      "name": "Copilot",
+      "path": "dynamic/agents/copilot-pull-request-reviewer",
+      "state": "active",
+      "created_at": "2026-08-02T19:07:29.000+08:00",
+      "updated_at": "2026-08-02T19:07:29.000+08:00",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/workflows/325519120",
+      "html_url": "https://github.com/3899/SimAdmin/actions/workflows/agents/copilot-pull-request-reviewer",
+      "badge_url": "https://github.com/3899/SimAdmin/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "sha": "b126fd7a3668afc5c7da542d3a63bd7414489e0d",
+    "node_id": "C_kwDOSQqFM9oAKGIxMjZmZDdhMzY2OGFmYzVjN2RhNTQyZDNhNjNiZDc0MTQ0ODllMGQ",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/b126fd7a3668afc5c7da542d3a63bd7414489e0d",
+    "html_url": "https://github.com/3899/SimAdmin/commit/b126fd7a3668afc5c7da542d3a63bd7414489e0d",
+    "author": {
+      "name": "arimitx",
+      "email": "zyc199847@gmail.com",
+      "date": "2026-07-07T15:13:53Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-07T15:13:53Z"
+    },
+    "tree": {
+      "sha": "65c1d2dd10d64fa3dacc08d05d7b6f78d1f78ac8",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/65c1d2dd10d64fa3dacc08d05d7b6f78d1f78ac8"
+    },
+    "message": "fix: SMS storage info on ME-default modems + duplicated APN profiles from stale bearers",
+    "parents": [
+      {
+        "sha": "58e220411d6599609f0eeda01eb7016e9212f970",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/58e220411d6599609f0eeda01eb7016e9212f970",
+        "html_url": "https://github.com/3899/SimAdmin/commit/58e220411d6599609f0eeda01eb7016e9212f970"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqTRexCRC1aQ7uu5UhlAAAFTUQAAd1mf6l/HhKTHMexafzjO/l\nap0BuQHUZbe/K/xmih61iPH/47WseXTlFGG+O/u6SV+Zc5DOzvsWyxSbFFbVO8/B\n4s4LRSBDzXq0kXTAdV2OxUAhNEymhivG+IVzK3X2GIgb9Vj42hsapuVvkT7oazSU\n2ugV7YHtu4ydPrDxipK77T6yYdTt5X0FePt81aALDuXOfSiT9LFktVMJmAaSaNfL\nNaRU3AWIIB1ar2nVx98Y8KJ2Ew/jK4Nzl2HzGOtfj226tb3pumd9OxHR7wQCONzn\ngtIaizY0pCfUqRWIYobPjB1GeOWX/DvD77hrhyHHMrQt11+sN2VkuijRGKa9Yp2e\nJ6ZRtNvhMjv7Ctj3X1khL8+4Pjq//RWHsz8GnewZEolT1jsRpL6e17nsHCtxn6D9\nc9leSd4Di7U/HufwUN5iEX5HVvi3e1zZyKZuSycV/GQMspnEUpjrvn3XlTvpLcf+\nHHOU9K3DMsbF3Fte1CtzGiXTEIBbQaV7414LBTQFyj6WVm6OsVTxRNDIzGGZYvEM\nnJF/S3ZC8V6ZzlS3c7vhCizRh/6F1JmZQlrw8pZuBpukqbpByVtm2IjeM9L61vXF\nn9NcdOGKXKJUWNuPjngs4ck0wNtgu/gb7JXZzVZtbXLieXrDrQ9NKqW7BlKZUNqS\nGgVEcZ78pZDz43DvRvN3\n=PFo+\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 65c1d2dd10d64fa3dacc08d05d7b6f78d1f78ac8\nparent 58e220411d6599609f0eeda01eb7016e9212f970\nauthor arimitx <zyc199847@gmail.com> 1783437233 +0800\ncommitter GitHub <noreply@github.com> 1783437233 +0800\n\nfix: SMS storage info on ME-default modems + duplicated APN profiles from stale bearers",
+      "verified_at": "2026-07-07T15:13:54Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 28106453233,
+    "node_id": "ME_lADOSQqFM88AAAABH-IYeM8AAAAGi0Zw8Q",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28106453233",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "merged",
+    "commit_id": "681eb63883810943e4e7af0140aa2f385c83afe8",
+    "commit_url": "https://api.github.com/repos/3899/SimAdmin/commits/681eb63883810943e4e7af0140aa2f385c83afe8",
+    "created_at": "2026-07-17T06:36:07Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 28106453294,
+    "node_id": "CE_lADOSQqFM88AAAABH-IYeM8AAAAGi0ZxLg",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28106453294",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-07-17T06:36:07Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

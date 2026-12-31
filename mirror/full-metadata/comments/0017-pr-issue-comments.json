@@ -1,0 +1,48 @@
+[
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5116979624",
+    "html_url": "https://github.com/3899/SimAdmin/pull/17#issuecomment-5116979624",
+    "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/17",
+    "id": 5116979624,
+    "node_id": "IC_kwDOSQqFM88AAAABMP7pqA",
+    "user": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-07-29T11:14:21Z",
+    "updated_at": "2026-07-29T11:14:22Z",
+    "body": "感谢 PR！\r\n\r\n仔细看了一下代码，`handlers.rs` 中的 `maybe_refresh_sim_details_after_fast_response` 会优先拦截已存在的缓存，导致 60 分钟的过期逻辑实际上无法被触发。\r\n\r\n另外在结合架构评估后，我们决定在主分支中直接移除 SIM 卡短信容量查询功能，主要基于以下考虑：\r\n\r\n业务场景：短信入库后自动清卡，正常场景 SIM 短信容量恒为 0，定时刷新意义不大；\r\n性能开销：`AT+CPMS?` 涉及底层 `Modem` 串口交互，频繁轮询会带来不必要的开销和阻塞；\r\n最新进展：主分支已在最新提交中已删除了相关查询与展示代码。\r\n\r\n非常感谢你的关注和贡献！",
+    "author_association": "OWNER",
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5116979624/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null
+  }
+]

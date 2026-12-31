@@ -1,0 +1,170 @@
+[
+  {
+    "sha": "c3a48ce5796d900e64e29dfa08e5ed1faee34ac3",
+    "node_id": "C_kwDOSQqFM9oAKGMzYTQ4Y2U1Nzk2ZDkwMGU2NGUyOWRmYTA4ZTVlZDFmYWVlMzRhYzM",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/c3a48ce5796d900e64e29dfa08e5ed1faee34ac3",
+    "html_url": "https://github.com/3899/SimAdmin/commit/c3a48ce5796d900e64e29dfa08e5ed1faee34ac3",
+    "author": {
+      "name": "jack",
+      "email": "122218318+shengshk@users.noreply.github.com",
+      "date": "2026-10-06T03:19:01Z"
+    },
+    "committer": {
+      "name": "jack",
+      "email": "122218318+shengshk@users.noreply.github.com",
+      "date": "2026-10-06T03:19:01Z"
+    },
+    "tree": {
+      "sha": "381c684db9eb6b63244f80b16bd7f42add4d8ccb",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/381c684db9eb6b63244f80b16bd7f42add4d8ccb"
+    },
+    "message": "fix(qmi): use TLV 0x11 for UIM logical channel close requests",
+    "parents": [
+      {
+        "sha": "834928cb6e464520fc2618a413fdf2549a006a94",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/834928cb6e464520fc2618a413fdf2549a006a94",
+        "html_url": "https://github.com/3899/SimAdmin/commit/834928cb6e464520fc2618a413fdf2549a006a94"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 33220587836,
+    "node_id": "BRFPE_lADOSQqFM88AAAABVRTUi88AAAAHvBnxPA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/33220587836",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "base_ref_force_pushed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-10-14T11:25:54Z",
+    "performed_via_github_app": null
+  },
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/6167366224",
+    "html_url": "https://github.com/3899/SimAdmin/pull/37#issuecomment-6167366224",
+    "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/37",
+    "id": 6167366224,
+    "node_id": "IC_kwDOSQqFM88AAAABb5qKUA",
+    "user": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-10-14T11:32:46Z",
+    "updated_at": "2026-10-14T11:32:46Z",
+    "body": "已经在 [SimAdmin_v1.2.4](https://github.com/3899/SimAdmin/releases/tag/v1.2.4) 中修复，感谢反馈！",
+    "author_association": "OWNER",
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/6167366224/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null,
+    "event": "commented",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "id": 34233068180,
+    "node_id": "CE_lADOSQqFM88AAAABVRTUi88AAAAH-HMqlA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/34233068180",
+    "actor": {
+      "login": "shengshk",
+      "id": 122218318,
+      "node_id": "U_kgDOB0jnTg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122218318?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/shengshk",
+      "html_url": "https://github.com/shengshk",
+      "followers_url": "https://api.github.com/users/shengshk/followers",
+      "following_url": "https://api.github.com/users/shengshk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/shengshk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/shengshk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/shengshk/subscriptions",
+      "organizations_url": "https://api.github.com/users/shengshk/orgs",
+      "repos_url": "https://api.github.com/users/shengshk/repos",
+      "events_url": "https://api.github.com/users/shengshk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/shengshk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-10-26T07:11:30Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

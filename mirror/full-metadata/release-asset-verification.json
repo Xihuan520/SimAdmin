@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-31T20:11:17.407480+00:00",
+  "upstream_releases": 30,
+  "target_releases": 30,
+  "checked_assets": 141,
+  "missing": [],
+  "size_mismatches": [],
+  "checksum_mismatches": [],
+  "extra_assets": [],
+  "ok": true
+}

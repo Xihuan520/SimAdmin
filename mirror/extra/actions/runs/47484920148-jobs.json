@@ -1,0 +1,109 @@
+{
+  "total_count": 3,
+  "jobs": [
+    {
+      "id": 145564235463,
+      "run_id": 47484920148,
+      "workflow_name": "Build lpac compatibility bundles",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/47484920148",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAh5E32xw",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/145564235463",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/47484920148/job/145564235463",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-05T05:39:13Z",
+      "started_at": "2026-12-05T05:39:15Z",
+      "completed_at": "2026-12-05T05:39:17Z",
+      "name": "Resolve lpac source",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-05T05:39:15Z",
+          "completed_at": "2026-12-05T05:39:15Z"
+        },
+        {
+          "name": "Check whether compatibility assets need rebuilding",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-05T05:39:15Z",
+          "completed_at": "2026-12-05T05:39:16Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-05T05:39:16Z",
+          "completed_at": "2026-12-05T05:39:16Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/145564235463",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000925,
+      "runner_name": "GitHub Actions 1000000925",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 145564255000,
+      "run_id": 47484920148,
+      "workflow_name": "Build lpac compatibility bundles",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/47484920148",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAh5E5DGA",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/145564255000",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/47484920148/job/145564255000",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T05:39:18Z",
+      "started_at": "2026-12-05T05:39:18Z",
+      "completed_at": "2026-12-05T05:39:17Z",
+      "name": "Build ${{ matrix.arch }} compatibility bundle",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/145564255000",
+      "labels": [],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    {
+      "id": 145564255608,
+      "run_id": 47484920148,
+      "workflow_name": "Build lpac compatibility bundles",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/47484920148",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAh5E5FeA",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/145564255608",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/47484920148/job/145564255608",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-05T05:39:18Z",
+      "started_at": "2026-12-05T05:39:18Z",
+      "completed_at": "2026-12-05T05:39:17Z",
+      "name": "Publish lpac compatibility assets",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/145564255608",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    }
+  ]
+}

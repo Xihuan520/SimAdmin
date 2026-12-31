@@ -1,0 +1,396 @@
+[
+  {
+    "sha": "ad05d8e0784a1bd5dfaf2f5e942e695a427c63f2",
+    "node_id": "C_kwDOSQqFM9oAKGFkMDVkOGUwNzg0YTFiZDVkZmFmMmY1ZTk0MmU2OTVhNDI3YzYzZjI",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/ad05d8e0784a1bd5dfaf2f5e942e695a427c63f2",
+    "html_url": "https://github.com/3899/SimAdmin/commit/ad05d8e0784a1bd5dfaf2f5e942e695a427c63f2",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-07-29T10:58:27Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-07-29T11:00:13Z"
+    },
+    "tree": {
+      "sha": "76e40f23a5455c0ab798ee1855c667f1c33349cc",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/76e40f23a5455c0ab798ee1855c667f1c33349cc"
+    },
+    "message": "perf: 移除短信容量查询逻辑，优化SIM页布局并修改备份模块描述",
+    "parents": [
+      {
+        "sha": "e244fd18851937cba11b6b7f97d880be9644f223",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/e244fd18851937cba11b6b7f97d880be9644f223",
+        "html_url": "https://github.com/3899/SimAdmin/commit/e244fd18851937cba11b6b7f97d880be9644f223"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+    "node_id": "C_kwDOSQqFM9oAKDU5NDFhMWZhZGJiMWJhMmIyZDY0MjA0YTBiYjMwZDc1MzEzYWE4Zjg",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+    "html_url": "https://github.com/3899/SimAdmin/commit/5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+    "author": {
+      "name": "zzo0",
+      "email": "98684706+zzo01@users.noreply.github.com",
+      "date": "2026-07-28T07:58:23Z"
+    },
+    "committer": {
+      "name": "zzo0",
+      "email": "98684706+zzo01@users.noreply.github.com",
+      "date": "2026-08-02T10:33:10Z"
+    },
+    "tree": {
+      "sha": "f45861819a3c8d831a90cc345694c43721bc273b",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/f45861819a3c8d831a90cc345694c43721bc273b"
+    },
+    "message": "fix: 支持 Server酱3 AppKey 通知发送",
+    "parents": [
+      {
+        "sha": "ad05d8e0784a1bd5dfaf2f5e942e695a427c63f2",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/ad05d8e0784a1bd5dfaf2f5e942e695a427c63f2",
+        "html_url": "https://github.com/3899/SimAdmin/commit/ad05d8e0784a1bd5dfaf2f5e942e695a427c63f2"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 28845314620,
+    "node_id": "RRE_lADOSQqFM88AAAABLIgU-s8AAAAGt1CSPA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28845314620",
+    "actor": {
+      "login": "zzo01",
+      "id": 98684706,
+      "node_id": "U_kgDOBeHPIg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98684706?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzo01",
+      "html_url": "https://github.com/zzo01",
+      "followers_url": "https://api.github.com/users/zzo01/followers",
+      "following_url": "https://api.github.com/users/zzo01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzo01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzo01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzo01/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzo01/orgs",
+      "repos_url": "https://api.github.com/users/zzo01/repos",
+      "events_url": "https://api.github.com/users/zzo01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzo01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "review_requested",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-02T11:07:23Z",
+    "review_requester": {
+      "login": "zzo01",
+      "id": 98684706,
+      "node_id": "U_kgDOBeHPIg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98684706?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzo01",
+      "html_url": "https://github.com/zzo01",
+      "followers_url": "https://api.github.com/users/zzo01/followers",
+      "following_url": "https://api.github.com/users/zzo01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzo01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzo01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzo01/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzo01/orgs",
+      "repos_url": "https://api.github.com/users/zzo01/repos",
+      "events_url": "https://api.github.com/users/zzo01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzo01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "requested_reviewer": {
+      "login": "Copilot",
+      "id": 175728472,
+      "node_id": "BOT_kgDOCnlnWA",
+      "avatar_url": "https://avatars.githubusercontent.com/in/946600?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Copilot",
+      "html_url": "https://github.com/apps/copilot-pull-request-reviewer",
+      "followers_url": "https://api.github.com/users/Copilot/followers",
+      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
+      "organizations_url": "https://api.github.com/users/Copilot/orgs",
+      "repos_url": "https://api.github.com/users/Copilot/repos",
+      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Copilot/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "performed_via_github_app": null
+  },
+  {
+    "id": 28845324884,
+    "node_id": "CWSE_lADOSQqFM88AAAABLIgU-s8AAAAGt1C6VA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28845324884",
+    "actor": {
+      "login": "zzo01",
+      "id": 98684706,
+      "node_id": "U_kgDOBeHPIg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98684706?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zzo01",
+      "html_url": "https://github.com/zzo01",
+      "followers_url": "https://api.github.com/users/zzo01/followers",
+      "following_url": "https://api.github.com/users/zzo01/following{/other_user}",
+      "gists_url": "https://api.github.com/users/zzo01/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/zzo01/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/zzo01/subscriptions",
+      "organizations_url": "https://api.github.com/users/zzo01/orgs",
+      "repos_url": "https://api.github.com/users/zzo01/repos",
+      "events_url": "https://api.github.com/users/zzo01/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/zzo01/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "copilot_work_started",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-02T11:07:48Z",
+    "performed_via_github_app": {
+      "id": 946600,
+      "client_id": "Iv23ct2tNO8CGJzfRGD2",
+      "slug": "copilot-pull-request-reviewer",
+      "node_id": "A_kwHNJr_OAA5xqA",
+      "owner": {
+        "login": "github",
+        "id": 9919,
+        "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/github",
+        "html_url": "https://github.com/github",
+        "followers_url": "https://api.github.com/users/github/followers",
+        "following_url": "https://api.github.com/users/github/following{/other_user}",
+        "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+        "organizations_url": "https://api.github.com/users/github/orgs",
+        "repos_url": "https://api.github.com/users/github/repos",
+        "events_url": "https://api.github.com/users/github/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/github/received_events",
+        "type": "Organization",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "name": "Copilot Pull Request Reviewer",
+      "description": "",
+      "external_url": "https://github.com/features/copilot",
+      "html_url": "https://github.com/apps/copilot-pull-request-reviewer",
+      "created_at": "2024-07-16T15:38:00Z",
+      "updated_at": "2026-05-21T15:50:53Z",
+      "permissions": {
+        "actions": "write",
+        "administration": "read",
+        "checks": "read",
+        "contents": "read",
+        "copilot_requests": "write",
+        "issues": "read",
+        "members": "read",
+        "metadata": "read",
+        "packages": "read",
+        "pull_requests": "write"
+      },
+      "events": []
+    }
+  },
+  {
+    "id": 4838215080,
+    "node_id": "PRR_kwDOSQqFM88AAAABIGFNqA",
+    "user": {
+      "login": "Copilot",
+      "id": 175728472,
+      "node_id": "BOT_kgDOCnlnWA",
+      "avatar_url": "https://avatars.githubusercontent.com/in/946600?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Copilot",
+      "html_url": "https://github.com/apps/copilot-pull-request-reviewer",
+      "followers_url": "https://api.github.com/users/Copilot/followers",
+      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
+      "organizations_url": "https://api.github.com/users/Copilot/orgs",
+      "repos_url": "https://api.github.com/users/Copilot/repos",
+      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Copilot/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "## Pull request overview\n\nThis PR fixes Server酱³ (ServerChan3) notification URL construction by ensuring AppKey/SendKey hyphens (`-`) are preserved in the URL path segment, preventing `10003 sendkey not found` errors caused by over-encoding. It also updates the frontend label to clarify the expected input without breaking existing `send_key` configuration compatibility.\n\n**Changes:**\n- Preserve `-` when building the Server酱³ send URL (avoid `%2D` in AppKey).\n- Update Server酱³ frontend field label to `SendKey / AppKey`.\n- Adjust backend unit test expectation for the updated URL output.\n\n### Reviewed changes\n\nCopilot reviewed 2 out of 2 changed files in this pull request and generated 2 comments.\n\n| File | Description |\n| ---- | ----------- |\n| frontend/src/pages/notifications/NotificationChannelsTab.tsx | Updates Server酱³ input label to clarify SendKey/AppKey usage. |\n| backend/src/notification.rs | Fixes Server酱³ URL path encoding to keep hyphens and updates related test expectation. |\n\n\n\n\n\n\n\n---\n\n💡 <a href=\"/3899/SimAdmin/new/main?filename=.github/instructions/*.instructions.md\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Add Copilot custom instructions</a> for smarter, more guided reviews. <a href=\"https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot\" class=\"Link--inTextBlock\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to get started</a>.",
+    "commit_id": "5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+    "state": "commented",
+    "html_url": "https://github.com/3899/SimAdmin/pull/18#pullrequestreview-4838215080",
+    "pull_request_url": "https://api.github.com/repos/3899/SimAdmin/pulls/18",
+    "_links": {
+      "html": {
+        "href": "https://github.com/3899/SimAdmin/pull/18#pullrequestreview-4838215080"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/18"
+      }
+    },
+    "submitted_at": "2026-08-02T11:09:32Z",
+    "updated_at": "2026-08-02T11:09:32Z",
+    "author_association": "NONE",
+    "event": "reviewed"
+  },
+  {
+    "sha": "f2663117a737de03eab14fe6b85d86274b5e1d0f",
+    "node_id": "C_kwDOSQqFM9oAKGYyNjYzMTE3YTczN2RlMDNlYWIxNGZlNmI4NWQ4NjI3NGI1ZTFkMGY",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/f2663117a737de03eab14fe6b85d86274b5e1d0f",
+    "html_url": "https://github.com/3899/SimAdmin/commit/f2663117a737de03eab14fe6b85d86274b5e1d0f",
+    "author": {
+      "name": "zzo0",
+      "email": "98684706+zzo01@users.noreply.github.com",
+      "date": "2026-08-02T11:19:22Z"
+    },
+    "committer": {
+      "name": "zzo0",
+      "email": "98684706+zzo01@users.noreply.github.com",
+      "date": "2026-08-02T11:19:22Z"
+    },
+    "tree": {
+      "sha": "96e3113d99bd4927132d896a99a677f98dfb91c3",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/96e3113d99bd4927132d896a99a677f98dfb91c3"
+    },
+    "message": "fix: 改进 Server酱3 AppKey 路径编码",
+    "parents": [
+      {
+        "sha": "5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+        "html_url": "https://github.com/3899/SimAdmin/commit/5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 28924058828,
+    "node_id": "BRFPE_lADOSQqFM88AAAABLIgU-s8AAAAGvAIczA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28924058828",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "base_ref_force_pushed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-04T02:51:49Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 28924096160,
+    "node_id": "ME_lADOSQqFM88AAAABLIgU-s8AAAAGvAKuoA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28924096160",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "merged",
+    "commit_id": "3f9372f84c549777c2ae208d22e8718bb0b06f94",
+    "commit_url": "https://api.github.com/repos/3899/SimAdmin/commits/3f9372f84c549777c2ae208d22e8718bb0b06f94",
+    "created_at": "2026-08-04T02:52:58Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 28924096196,
+    "node_id": "CE_lADOSQqFM88AAAABLIgU-s8AAAAGvAKuxA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/28924096196",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-04T02:52:58Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

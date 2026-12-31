@@ -1,0 +1,76 @@
+[
+  {
+    "sha": "bdddc691639adb06153becfd399d029149ecd396",
+    "node_id": "C_kwDOSQqFM9oAKGJkZGRjNjkxNjM5YWRiMDYxNTNiZWNmZDM5OWQwMjkxNDllY2QzOTY",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/bdddc691639adb06153becfd399d029149ecd396",
+    "html_url": "https://github.com/3899/SimAdmin/commit/bdddc691639adb06153becfd399d029149ecd396",
+    "author": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-08-08T08:00:56Z"
+    },
+    "committer": {
+      "name": "3899",
+      "email": "ztxdiy@gmail.com",
+      "date": "2026-08-08T12:39:43Z"
+    },
+    "tree": {
+      "sha": "1278c12e143ca01fcd350b6969bcd2db7690c49e",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/1278c12e143ca01fcd350b6969bcd2db7690c49e"
+    },
+    "message": "feat: 全面支持x86_64架构，优化部署与OTA匹配能力，清理蜂窝网卡托管限制配置",
+    "parents": [
+      {
+        "sha": "34c621375c0b1d89b98c8a9c912e66826e9807fd",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/34c621375c0b1d89b98c8a9c912e66826e9807fd",
+        "html_url": "https://github.com/3899/SimAdmin/commit/34c621375c0b1d89b98c8a9c912e66826e9807fd"
+      },
+      {
+        "sha": "3dac34935be76bf03a7ce6d733f3b5a4444f6cbe",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/3dac34935be76bf03a7ce6d733f3b5a4444f6cbe",
+        "html_url": "https://github.com/3899/SimAdmin/commit/3dac34935be76bf03a7ce6d733f3b5a4444f6cbe"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 29170854243,
+    "node_id": "CE_lADOSQqFM88AAAABL_3VSc8AAAAGyrfpYw",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/29170854243",
+    "actor": {
+      "login": "sy923",
+      "id": 64550128,
+      "node_id": "MDQ6VXNlcjY0NTUwMTI4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/64550128?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sy923",
+      "html_url": "https://github.com/sy923",
+      "followers_url": "https://api.github.com/users/sy923/followers",
+      "following_url": "https://api.github.com/users/sy923/following{/other_user}",
+      "gists_url": "https://api.github.com/users/sy923/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/sy923/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/sy923/subscriptions",
+      "organizations_url": "https://api.github.com/users/sy923/orgs",
+      "repos_url": "https://api.github.com/users/sy923/repos",
+      "events_url": "https://api.github.com/users/sy923/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/sy923/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-09T00:16:16Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

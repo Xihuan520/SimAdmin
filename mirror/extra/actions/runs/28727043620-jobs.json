@@ -1,0 +1,121 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 85186097324,
+      "run_id": 28727043620,
+      "workflow_name": "Build-Lpac-Compat",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/28727043620",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAT1XywrA",
+      "head_sha": "58e220411d6599609f0eeda01eb7016e9212f970",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/85186097324",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/28727043620/job/85186097324",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-07-05T02:32:05Z",
+      "started_at": "2026-07-05T02:32:10Z",
+      "completed_at": "2026-07-05T02:33:18Z",
+      "name": "Build lpac (glibc 2.31, aarch64)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-07-05T02:32:11Z",
+          "completed_at": "2026-07-05T02:32:12Z"
+        },
+        {
+          "name": "Checkout SimAdmin (for workflow context)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-07-05T02:32:12Z",
+          "completed_at": "2026-07-05T02:32:14Z"
+        },
+        {
+          "name": "Check for lpac updates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-07-05T02:32:14Z",
+          "completed_at": "2026-07-05T02:32:14Z"
+        },
+        {
+          "name": "Build lpac inside Debian 11 container",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 4,
+          "started_at": "2026-07-05T02:32:14Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Verify output",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Resolve version info",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Generate lpac.json manifest",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Upload to SimAdmin Release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Summary",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Post Checkout SimAdmin (for workflow context)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:15Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-07-05T02:33:15Z",
+          "completed_at": "2026-07-05T02:33:16Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/85186097324",
+      "labels": [
+        "ubuntu-24.04-arm"
+      ],
+      "runner_id": 1000000244,
+      "runner_name": "GitHub Actions 1000000244",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

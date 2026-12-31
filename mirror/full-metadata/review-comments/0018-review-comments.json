@@ -1,0 +1,146 @@
+[
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/pulls/comments/3698800098",
+    "pull_request_review_id": 4838215080,
+    "id": 3698800098,
+    "node_id": "PRRC_kwDOSQqFM87cdzXi",
+    "diff_hunk": "@@ -2412,7 +2412,7 @@ fn serverchan3_url(config: &ServerChan3Config) -> Result<String, String> {\n     Ok(format!(\n         \"https://{}.push.ft07.com/send/{}.send\",\n         uid,\n-        encode_path_segment(send_key)\n+        encode_path_segment(send_key).replace(\"%2D\", \"-\")\n     ))",
+    "path": "backend/src/notification.rs",
+    "commit_id": "f2663117a737de03eab14fe6b85d86274b5e1d0f",
+    "original_commit_id": "5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+    "user": {
+      "login": "Copilot",
+      "id": 175728472,
+      "node_id": "BOT_kgDOCnlnWA",
+      "avatar_url": "https://avatars.githubusercontent.com/in/946600?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Copilot",
+      "html_url": "https://github.com/apps/copilot-pull-request-reviewer",
+      "followers_url": "https://api.github.com/users/Copilot/followers",
+      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
+      "organizations_url": "https://api.github.com/users/Copilot/orgs",
+      "repos_url": "https://api.github.com/users/Copilot/repos",
+      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Copilot/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "当前通过 `encode_path_segment(send_key).replace(\"%2D\", \"-\")` 事后替换来“保留连字符”比较脆弱：它依赖 percent-encoding 输出使用大写十六进制（%2D），并且把 URL 编码逻辑和字符串替换耦合在一起。更稳妥的做法是只对 `-` 分隔的片段分别做路径段编码，然后用 `-` 拼回去，从而显式保证连字符不被编码。",
+    "created_at": "2026-08-02T11:09:32Z",
+    "updated_at": "2026-08-02T11:09:32Z",
+    "html_url": "https://github.com/3899/SimAdmin/pull/18#discussion_r3698800098",
+    "pull_request_url": "https://api.github.com/repos/3899/SimAdmin/pulls/18",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/comments/3698800098"
+      },
+      "html": {
+        "href": "https://github.com/3899/SimAdmin/pull/18#discussion_r3698800098"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/18"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/pulls/comments/3698800098/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": 2418,
+    "original_start_line": 2413,
+    "start_side": "RIGHT",
+    "line": 2420,
+    "original_line": 2416,
+    "side": "RIGHT",
+    "author_association": "NONE",
+    "original_position": 6,
+    "position": 15,
+    "subject_type": "line",
+    "is_copilot_code_review": true,
+    "copilot_code_review_severity": "medium",
+    "copilot_code_review_sources": []
+  },
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/pulls/comments/3698800113",
+    "pull_request_review_id": 4838215080,
+    "id": 3698800113,
+    "node_id": "PRRC_kwDOSQqFM87cdzXx",
+    "diff_hunk": "@@ -3744,7 +3744,7 @@ mod tests {\n         };\n         assert_eq!(\n             serverchan3_url(&manual_uid).unwrap(),\n-            \"https://user-1.push.ft07.com/send/manual%2Dsecret.send\"\n+            \"https://user-1.push.ft07.com/send/manual-secret.send\"\n         );",
+    "path": "backend/src/notification.rs",
+    "commit_id": "f2663117a737de03eab14fe6b85d86274b5e1d0f",
+    "original_commit_id": "5941a1fadbb1ba2b2d64204a0bb30d75313aa8f8",
+    "user": {
+      "login": "Copilot",
+      "id": 175728472,
+      "node_id": "BOT_kgDOCnlnWA",
+      "avatar_url": "https://avatars.githubusercontent.com/in/946600?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Copilot",
+      "html_url": "https://github.com/apps/copilot-pull-request-reviewer",
+      "followers_url": "https://api.github.com/users/Copilot/followers",
+      "following_url": "https://api.github.com/users/Copilot/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Copilot/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Copilot/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Copilot/subscriptions",
+      "organizations_url": "https://api.github.com/users/Copilot/orgs",
+      "repos_url": "https://api.github.com/users/Copilot/repos",
+      "events_url": "https://api.github.com/users/Copilot/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Copilot/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "测试目前覆盖了“手动配置 UID 时 send_key 含短横线不应被编码”的场景，但没有覆盖更贴近问题描述的 Server酱³ AppKey 形态（例如 `sctp<uid>ta-xxxx`，UID 从 send_key 自动解析且 send_key 含短横线）。建议在本测试中补充一个用例，避免未来回归。",
+    "created_at": "2026-08-02T11:09:32Z",
+    "updated_at": "2026-08-02T11:09:32Z",
+    "html_url": "https://github.com/3899/SimAdmin/pull/18#discussion_r3698800113",
+    "pull_request_url": "https://api.github.com/repos/3899/SimAdmin/pulls/18",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/comments/3698800113"
+      },
+      "html": {
+        "href": "https://github.com/3899/SimAdmin/pull/18#discussion_r3698800113"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/18"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/pulls/comments/3698800113/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": 3757,
+    "original_start_line": 3744,
+    "start_side": "RIGHT",
+    "line": 3761,
+    "original_line": 3748,
+    "side": "RIGHT",
+    "author_association": "NONE",
+    "original_position": 15,
+    "position": 40,
+    "subject_type": "line",
+    "is_copilot_code_review": true,
+    "copilot_code_review_severity": "low",
+    "copilot_code_review_sources": []
+  }
+]

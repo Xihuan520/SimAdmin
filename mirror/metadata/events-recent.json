@@ -1,0 +1,2168 @@
+[
+  {
+    "id": "25530331829",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 118375874,
+      "login": "vxmj",
+      "display_login": "vxmj",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vxmj",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118375874?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/44",
+        "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/44/labels{/name}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/44/comments",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/44/events",
+        "html_url": "https://github.com/3899/SimAdmin/issues/44",
+        "id": 7401886635,
+        "node_id": "I_kwDOSQqFM88AAAABuS_Tqw",
+        "number": 44,
+        "title": "VoLTE 版在 UFI210 (MSM8909) 上 DATA6 初始化失败，IMS 无法注册",
+        "user": {
+          "login": "vxmj",
+          "id": 118375874,
+          "node_id": "U_kgDOBw5Fwg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/118375874?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/vxmj",
+          "html_url": "https://github.com/vxmj",
+          "followers_url": "https://api.github.com/users/vxmj/followers",
+          "following_url": "https://api.github.com/users/vxmj/following{/other_user}",
+          "gists_url": "https://api.github.com/users/vxmj/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/vxmj/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/vxmj/subscriptions",
+          "organizations_url": "https://api.github.com/users/vxmj/orgs",
+          "repos_url": "https://api.github.com/users/vxmj/repos",
+          "events_url": "https://api.github.com/users/vxmj/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/vxmj/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-31T03:36:22Z",
+        "updated_at": "2026-12-31T03:36:22Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "环境\n\n设备：UFI210 随身WiFi，Qualcomm MSM8909\n固件：ufi210-debian v1.3（Debian 12 armhf，内核 7.0.0-msm8909）\nSimAdmin：v1.2.5 VoLTE 版（commit 3cb7cb8，armv7）\n运营商：中国移动，APN cmnet，IPv4\n现象\n切换 VoLTE 版后，电话页一直显示「VoLTE：正在连接 (1/5)」，IMS 永远注册不上。重启设备、重启 simadmin 服务均无效，每次必现。标准版一切正常。\n\n日志\n\nINFO Native VoLTE IMS runtime supervisor enabled\nINFO Baseband modem registered and SIM ready; settling for 2s before VoLTE activation\nINFO ModemManager modem is ready for VoLTE IMS bearer; waiting 2s for radio settling attempt=1\nINFO Native VoLTE runtime identity loaded domain=\"ims.mnc002.mcc460.3gppnetwork.org\"\nWARN DATA6 was selected but could not be started; falling back to shared primary QMI\n  reason=data6_start_failed:systemctl failed (1): Job for simadmin-secondary-qmi.service failed\nINFO VoLTE and data path allocation selected mode=\"shared_wwan0\" topology=NativeQmi0\nINFO Native VoLTE yielding wwan0 to cellular data; entering graceful backoff\nsimadmin-secondary-qmi.service 报错：\n\nError: qmicli failed (1): error: couldn't open the QmiDevice: QMI protocol error (45): 'InvalidDataFormat'\n补充排查\n\n/sys/bus/rpmsg/devices/ 下 DATA6_CNTL 通道存在，rpmsg_wwan_ctrl 驱动已绑定，wwan1 接口存在\n手动 qmicli -d /dev/wwan0qmi1 --device-open-proxy --dms-get-manufacturer 正常\nqmicli --wda-get-data-format 对 qmi0/qmi1 均返回 QMI protocol error (48): 'InvalidArgument'，疑似该基带固件不支持 WDA 数据格式协商\n失败后回退 shared_wwan0 又主动让路给数据业务，VoLTE 陷入退避循环，永远无法进入 IMS 注册\n\n<img width=\"1127\" height=\"674\" alt=\"截屏2026-12-31 11 35 18\" src=\"https://github.com/user-attachments/assets/a62b6236-c666-47ce-93a3-a894508faefe\" />",
+        "reactions": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/issues/44/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/44/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-31T03:36:23Z"
+  },
+  {
+    "id": "25339612468",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 108216729,
+      "login": "Flowensity",
+      "display_login": "Flowensity",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Flowensity",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108216729?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-29T17:50:39Z"
+  },
+  {
+    "id": "25244444863",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 372920043,
+      "login": "p4jpk2ggcv-spec",
+      "display_login": "p4jpk2ggcv-spec",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/p4jpk2ggcv-spec",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372920043?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1515926563,
+        "node_id": "R_kgDOWls0Iw",
+        "name": "simadmin",
+        "full_name": "p4jpk2ggcv-spec/simadmin",
+        "private": false,
+        "owner": {
+          "login": "p4jpk2ggcv-spec",
+          "id": 372920043,
+          "node_id": "U_kgDOFjpO6w",
+          "avatar_url": "https://avatars.githubusercontent.com/u/372920043?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/p4jpk2ggcv-spec",
+          "html_url": "https://github.com/p4jpk2ggcv-spec",
+          "followers_url": "https://api.github.com/users/p4jpk2ggcv-spec/followers",
+          "following_url": "https://api.github.com/users/p4jpk2ggcv-spec/following{/other_user}",
+          "gists_url": "https://api.github.com/users/p4jpk2ggcv-spec/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/p4jpk2ggcv-spec/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/p4jpk2ggcv-spec/subscriptions",
+          "organizations_url": "https://api.github.com/users/p4jpk2ggcv-spec/orgs",
+          "repos_url": "https://api.github.com/users/p4jpk2ggcv-spec/repos",
+          "events_url": "https://api.github.com/users/p4jpk2ggcv-spec/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/p4jpk2ggcv-spec/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/p4jpk2ggcv-spec/simadmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin",
+        "forks_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/forks",
+        "keys_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/teams",
+        "hooks_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/events",
+        "assignees_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/tags",
+        "blobs_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/languages",
+        "stargazers_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/subscription",
+        "commits_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/merges",
+        "archive_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/downloads",
+        "issues_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/p4jpk2ggcv-spec/simadmin/deployments",
+        "created_at": "2026-12-29T01:34:22Z",
+        "updated_at": "2026-12-29T01:34:23Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/p4jpk2ggcv-spec/simadmin.git",
+        "ssh_url": "git@github.com:p4jpk2ggcv-spec/simadmin.git",
+        "clone_url": "https://github.com/p4jpk2ggcv-spec/simadmin.git",
+        "svn_url": "https://github.com/p4jpk2ggcv-spec/simadmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-29T01:34:22Z"
+  },
+  {
+    "id": "25176235821",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 181475391,
+      "login": "xindongjiushitong",
+      "display_login": "xindongjiushitong",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xindongjiushitong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/181475391?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-28T14:24:37Z"
+  },
+  {
+    "id": "24969805340",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 61587972,
+      "login": "mushanrain",
+      "display_login": "mushanrain",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/mushanrain",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61587972?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1512765961,
+        "node_id": "R_kgDOWir6CQ",
+        "name": "SimAdmin",
+        "full_name": "mushanrain/SimAdmin",
+        "private": false,
+        "owner": {
+          "login": "mushanrain",
+          "id": 61587972,
+          "node_id": "MDQ6VXNlcjYxNTg3OTcy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/61587972?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/mushanrain",
+          "html_url": "https://github.com/mushanrain",
+          "followers_url": "https://api.github.com/users/mushanrain/followers",
+          "following_url": "https://api.github.com/users/mushanrain/following{/other_user}",
+          "gists_url": "https://api.github.com/users/mushanrain/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/mushanrain/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/mushanrain/subscriptions",
+          "organizations_url": "https://api.github.com/users/mushanrain/orgs",
+          "repos_url": "https://api.github.com/users/mushanrain/repos",
+          "events_url": "https://api.github.com/users/mushanrain/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/mushanrain/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/mushanrain/SimAdmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/mushanrain/SimAdmin",
+        "forks_url": "https://api.github.com/repos/mushanrain/SimAdmin/forks",
+        "keys_url": "https://api.github.com/repos/mushanrain/SimAdmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/mushanrain/SimAdmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/mushanrain/SimAdmin/teams",
+        "hooks_url": "https://api.github.com/repos/mushanrain/SimAdmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/mushanrain/SimAdmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/mushanrain/SimAdmin/events",
+        "assignees_url": "https://api.github.com/repos/mushanrain/SimAdmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/mushanrain/SimAdmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/mushanrain/SimAdmin/tags",
+        "blobs_url": "https://api.github.com/repos/mushanrain/SimAdmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/mushanrain/SimAdmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/mushanrain/SimAdmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/mushanrain/SimAdmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/mushanrain/SimAdmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/mushanrain/SimAdmin/languages",
+        "stargazers_url": "https://api.github.com/repos/mushanrain/SimAdmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/mushanrain/SimAdmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/mushanrain/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/mushanrain/SimAdmin/subscription",
+        "commits_url": "https://api.github.com/repos/mushanrain/SimAdmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/mushanrain/SimAdmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/mushanrain/SimAdmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/mushanrain/SimAdmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/mushanrain/SimAdmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/mushanrain/SimAdmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/mushanrain/SimAdmin/merges",
+        "archive_url": "https://api.github.com/repos/mushanrain/SimAdmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/mushanrain/SimAdmin/downloads",
+        "issues_url": "https://api.github.com/repos/mushanrain/SimAdmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/mushanrain/SimAdmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/mushanrain/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/mushanrain/SimAdmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/mushanrain/SimAdmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/mushanrain/SimAdmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/mushanrain/SimAdmin/deployments",
+        "created_at": "2026-12-26T16:32:30Z",
+        "updated_at": "2026-12-26T16:32:31Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/mushanrain/SimAdmin.git",
+        "ssh_url": "git@github.com:mushanrain/SimAdmin.git",
+        "clone_url": "https://github.com/mushanrain/SimAdmin.git",
+        "svn_url": "https://github.com/mushanrain/SimAdmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-26T16:32:30Z"
+  },
+  {
+    "id": "24928985566",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 106183235,
+      "login": "xft233",
+      "display_login": "xft233",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xft233",
+      "avatar_url": "https://avatars.githubusercontent.com/u/106183235?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-26T06:29:01Z"
+  },
+  {
+    "id": "24818174442",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 193037450,
+      "login": "JGHCLZWHZ",
+      "display_login": "JGHCLZWHZ",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/JGHCLZWHZ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193037450?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-25T04:31:45Z"
+  },
+  {
+    "id": "24357809082",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 15685121,
+      "login": "885783558",
+      "display_login": "885783558",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/885783558",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15685121?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-22T05:39:16Z"
+  },
+  {
+    "id": "24217052160",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 261065527,
+      "login": "awoaixxx",
+      "display_login": "awoaixxx",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/awoaixxx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/261065527?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-21T06:54:37Z"
+  },
+  {
+    "id": "24159131013",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 35113736,
+      "login": "im-anson",
+      "display_login": "im-anson",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/im-anson",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35113736?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-20T15:37:57Z"
+  },
+  {
+    "id": "24151778990",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 118375874,
+      "login": "vxmj",
+      "display_login": "vxmj",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vxmj",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118375874?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-20T13:35:57Z"
+  },
+  {
+    "id": "24047608297",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 352055640,
+      "login": "P8K9T7",
+      "display_login": "P8K9T7",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/P8K9T7",
+      "avatar_url": "https://avatars.githubusercontent.com/u/352055640?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-19T03:49:48Z"
+  },
+  {
+    "id": "23936851521",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 20439247,
+      "login": "tedcriss",
+      "display_login": "tedcriss",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/tedcriss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20439247?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-18T07:03:51Z"
+  },
+  {
+    "id": "23852342644",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 8364613,
+      "login": "liujhgit",
+      "display_login": "liujhgit",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/liujhgit",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8364613?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-17T15:41:55Z"
+  },
+  {
+    "id": "23648935308",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 63538111,
+      "login": "3899",
+      "display_login": "3899",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/38",
+        "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/38/labels{/name}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/38/comments",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/38/events",
+        "html_url": "https://github.com/3899/SimAdmin/issues/38",
+        "id": 6019986252,
+        "node_id": "I_kwDOSQqFM88AAAABZtGzTA",
+        "number": 38,
+        "title": "高通210棒子无法使用simamin的volte功能",
+        "user": {
+          "login": "poopincdrive",
+          "id": 317599099,
+          "node_id": "U_kgDOEu4tew",
+          "avatar_url": "https://avatars.githubusercontent.com/u/317599099?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/poopincdrive",
+          "html_url": "https://github.com/poopincdrive",
+          "followers_url": "https://api.github.com/users/poopincdrive/followers",
+          "following_url": "https://api.github.com/users/poopincdrive/following{/other_user}",
+          "gists_url": "https://api.github.com/users/poopincdrive/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/poopincdrive/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/poopincdrive/subscriptions",
+          "organizations_url": "https://api.github.com/users/poopincdrive/orgs",
+          "repos_url": "https://api.github.com/users/poopincdrive/repos",
+          "events_url": "https://api.github.com/users/poopincdrive/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/poopincdrive/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 10,
+        "created_at": "2026-10-25T02:20:04Z",
+        "updated_at": "2026-12-16T06:44:00Z",
+        "closed_at": "2026-12-16T06:44:00Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "棒子的型号是zu02 main v1.1，刷入的是大佬你的ufi210-debian v1.2\nsimadmin在开启volte功能的时候，会连接失败。\n以下为glm 5.3的分析\n\n## simadmin 到底卡在哪\n\n**卡点精确定位**：VoLTE 流程的第三步 —— 在 DATA6 控制口上执行 WDS 启动网络会话，被基带拒绝。\n\n抓到的完整调用序列（通过临时替换 `/usr/bin/qmicli` 为全量记录器捕获）：\n\n```\n① qmicli -d /dev/wwan0qmi1 --wds-noop                              ← 分配 WDS 客户端 ✓ 成功\n② qmicli -d /dev/wwan0qmi1 --wds-set-ip-family=6                   ← 设置 IP 族 ✓ 成功\n③ qmicli -d /dev/wwan0qmi1 --wds-start-network=apn=ims,3gpp-profile=4,ip-type=6\n                                                                    ← 启动 IMS 会话 ✗ 卡死在这\n④ 清理\n```\n\n## 对照实验矩阵（全部真实执行）\n\n| 实验 | 结果 |\n|---|---|\n| profile 4（simadmin 引用的，modem 上不存在） | `InvalidOperation` (70) |\n| profile 3（modem 上真实存在的 ims profile） | `InvalidOperation` (70) |\n| 不带任何 profile，纯 `apn=ims` | `InvalidOperation` (70) |\n| 换成 `apn=ctnet`（排除 IMS APN 因素） | `InvalidOperation` (70) |\n| 在主口 qmi0 上开第二个会话 | `InvalidOperation` (70) |\n| **断掉主数据会话后**，DATA6 上单独开 IMS | `InvalidOperation` (70) |\n| **断掉主数据会话后**，DATA6 上单独开 ctnet | `InvalidOperation` (70) |\n\n## 结论\n\n**这个基带固件（MPSS.JO.1.0.c4，2015-09）根本不支持从 DATA6 控制通道发起任何网络会话** —— 与 APN、profile、IP 族、主会话是否在线全部无关。WDS 的其他操作（分配客户端、设 IP 族、管理 profile）在 DATA6 上都正常，唯独 start-network 一律拒绝。\n\nsimadmin 的 VoLTE 架构是“数据走 DATA5 + IMS 走 DATA6”双通道拓扑，**架构性地依赖 DATA6 能开会话** —— 所以无论换 1.2.2 还是 1.2.3，无论怎么调参数，都过不去这一步。\n\n**附带发现**（比较恶劣）：VoLTE 反复失败有时会把基带直接搞崩 —— 本次开机 23 秒时就崩过一次（`crash #1`），崩完 QMI 口不自动恢复，连锁导致 SIM 读不到。所以建议要么在 simadmin 里关掉 VoLTE，要么接受开机时的崩溃风险。\n\n现场已清理还原：qmicli 已换回原版、临时脚本删除、simadmin 运行中、数据正常。`/usr/local/bin/qmicli` 那个 shim 保留着（它修复的是另一个真实兼容问题——error 45，让 secondary-qmi 服务能正常启动，无害）。.3",
+        "reactions": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/issues/38/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/38/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-16T06:44:05Z"
+  },
+  {
+    "id": "23427956325",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 61106407,
+      "login": "CplusHua",
+      "display_login": "CplusHua",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CplusHua",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61106407?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T17:50:19Z"
+  },
+  {
+    "id": "23350847486",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 43909683,
+      "login": "ThreeSourLemon",
+      "display_login": "ThreeSourLemon",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ThreeSourLemon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43909683?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1495857960,
+        "node_id": "R_kgDOWSj7KA",
+        "name": "SimAdmin",
+        "full_name": "ThreeSourLemon/SimAdmin",
+        "private": false,
+        "owner": {
+          "login": "ThreeSourLemon",
+          "id": 43909683,
+          "node_id": "MDQ6VXNlcjQzOTA5Njgz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43909683?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ThreeSourLemon",
+          "html_url": "https://github.com/ThreeSourLemon",
+          "followers_url": "https://api.github.com/users/ThreeSourLemon/followers",
+          "following_url": "https://api.github.com/users/ThreeSourLemon/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ThreeSourLemon/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ThreeSourLemon/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ThreeSourLemon/subscriptions",
+          "organizations_url": "https://api.github.com/users/ThreeSourLemon/orgs",
+          "repos_url": "https://api.github.com/users/ThreeSourLemon/repos",
+          "events_url": "https://api.github.com/users/ThreeSourLemon/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ThreeSourLemon/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/ThreeSourLemon/SimAdmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin",
+        "forks_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/forks",
+        "keys_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/teams",
+        "hooks_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/events",
+        "assignees_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/tags",
+        "blobs_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/languages",
+        "stargazers_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/subscription",
+        "commits_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/merges",
+        "archive_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/downloads",
+        "issues_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/ThreeSourLemon/SimAdmin/deployments",
+        "created_at": "2026-12-14T05:26:52Z",
+        "updated_at": "2026-12-28T01:55:15Z",
+        "pushed_at": "2026-12-14T05:56:34Z",
+        "git_url": "git://github.com/ThreeSourLemon/SimAdmin.git",
+        "ssh_url": "git@github.com:ThreeSourLemon/SimAdmin.git",
+        "clone_url": "https://github.com/ThreeSourLemon/SimAdmin.git",
+        "svn_url": "https://github.com/ThreeSourLemon/SimAdmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24481,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "Rust",
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-14T05:26:52Z"
+  },
+  {
+    "id": "23270588595",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 143524658,
+      "login": "neoean",
+      "display_login": "neoean",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/neoean",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143524658?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-13T07:01:23Z"
+  },
+  {
+    "id": "23213323173",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 19169183,
+      "login": "seestars",
+      "display_login": "seestars",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/seestars",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19169183?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-12T13:08:16Z"
+  },
+  {
+    "id": "23209090464",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 43909683,
+      "login": "ThreeSourLemon",
+      "display_login": "ThreeSourLemon",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ThreeSourLemon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43909683?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/43",
+        "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/43/labels{/name}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/43/comments",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/43/events",
+        "html_url": "https://github.com/3899/SimAdmin/issues/43",
+        "id": 6964287051,
+        "node_id": "I_kwDOSQqFM88AAAABnxqWSw",
+        "number": 43,
+        "title": "短信转发可以增加正则替换功能吗",
+        "user": {
+          "login": "ThreeSourLemon",
+          "id": 43909683,
+          "node_id": "MDQ6VXNlcjQzOTA5Njgz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/43909683?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ThreeSourLemon",
+          "html_url": "https://github.com/ThreeSourLemon",
+          "followers_url": "https://api.github.com/users/ThreeSourLemon/followers",
+          "following_url": "https://api.github.com/users/ThreeSourLemon/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ThreeSourLemon/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ThreeSourLemon/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ThreeSourLemon/subscriptions",
+          "organizations_url": "https://api.github.com/users/ThreeSourLemon/orgs",
+          "repos_url": "https://api.github.com/users/ThreeSourLemon/repos",
+          "events_url": "https://api.github.com/users/ThreeSourLemon/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ThreeSourLemon/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-12T11:48:10Z",
+        "updated_at": "2026-12-12T11:48:10Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "短信转发可以增加正则替换功能吗，有些短信会包含个人信息，会明文发到第三方转发平台。\n之前使用安卓的时候 短信转发器有这个功能",
+        "reactions": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/issues/43/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/43/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-12T11:48:10Z"
+  },
+  {
+    "id": "23199580628",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 12596135,
+      "login": "iswu",
+      "display_login": "iswu",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/iswu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12596135?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1493688208,
+        "node_id": "R_kgDOWQffkA",
+        "name": "SimAdmin",
+        "full_name": "iswu/SimAdmin",
+        "private": false,
+        "owner": {
+          "login": "iswu",
+          "id": 12596135,
+          "node_id": "MDQ6VXNlcjEyNTk2MTM1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/12596135?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/iswu",
+          "html_url": "https://github.com/iswu",
+          "followers_url": "https://api.github.com/users/iswu/followers",
+          "following_url": "https://api.github.com/users/iswu/following{/other_user}",
+          "gists_url": "https://api.github.com/users/iswu/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/iswu/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/iswu/subscriptions",
+          "organizations_url": "https://api.github.com/users/iswu/orgs",
+          "repos_url": "https://api.github.com/users/iswu/repos",
+          "events_url": "https://api.github.com/users/iswu/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/iswu/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/iswu/SimAdmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/iswu/SimAdmin",
+        "forks_url": "https://api.github.com/repos/iswu/SimAdmin/forks",
+        "keys_url": "https://api.github.com/repos/iswu/SimAdmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/iswu/SimAdmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/iswu/SimAdmin/teams",
+        "hooks_url": "https://api.github.com/repos/iswu/SimAdmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/iswu/SimAdmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/iswu/SimAdmin/events",
+        "assignees_url": "https://api.github.com/repos/iswu/SimAdmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/iswu/SimAdmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/iswu/SimAdmin/tags",
+        "blobs_url": "https://api.github.com/repos/iswu/SimAdmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/iswu/SimAdmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/iswu/SimAdmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/iswu/SimAdmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/iswu/SimAdmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/iswu/SimAdmin/languages",
+        "stargazers_url": "https://api.github.com/repos/iswu/SimAdmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/iswu/SimAdmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/iswu/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/iswu/SimAdmin/subscription",
+        "commits_url": "https://api.github.com/repos/iswu/SimAdmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/iswu/SimAdmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/iswu/SimAdmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/iswu/SimAdmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/iswu/SimAdmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/iswu/SimAdmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/iswu/SimAdmin/merges",
+        "archive_url": "https://api.github.com/repos/iswu/SimAdmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/iswu/SimAdmin/downloads",
+        "issues_url": "https://api.github.com/repos/iswu/SimAdmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/iswu/SimAdmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/iswu/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/iswu/SimAdmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/iswu/SimAdmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/iswu/SimAdmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/iswu/SimAdmin/deployments",
+        "created_at": "2026-12-12T08:38:49Z",
+        "updated_at": "2026-12-12T08:38:50Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/iswu/SimAdmin.git",
+        "ssh_url": "git@github.com:iswu/SimAdmin.git",
+        "clone_url": "https://github.com/iswu/SimAdmin.git",
+        "svn_url": "https://github.com/iswu/SimAdmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-12T08:38:49Z"
+  },
+  {
+    "id": "23066751170",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 148213992,
+      "login": "github-cn-xl",
+      "display_login": "github-cn-xl",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/github-cn-xl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148213992?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-11T06:31:01Z"
+  },
+  {
+    "id": "23066495092",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 25075484,
+      "login": "Kyvrel",
+      "display_login": "Kyvrel",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Kyvrel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25075484?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-11T06:27:57Z"
+  },
+  {
+    "id": "22979883527",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 112790233,
+      "login": "beyond05062020",
+      "display_login": "beyond05062020",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/beyond05062020",
+      "avatar_url": "https://avatars.githubusercontent.com/u/112790233?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-10T15:40:59Z"
+  },
+  {
+    "id": "22672607760",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 125363148,
+      "login": "luyifan88",
+      "display_login": "luyifan88",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/luyifan88",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125363148?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-08T11:07:55Z"
+  },
+  {
+    "id": "22651122900",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 24507941,
+      "login": "yuehun",
+      "display_login": "yuehun",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yuehun",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24507941?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/42",
+        "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/labels{/name}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/comments",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/events",
+        "html_url": "https://github.com/3899/SimAdmin/issues/42",
+        "id": 6845515763,
+        "node_id": "I_kwDOSQqFM88AAAABmAZH8w",
+        "number": 42,
+        "title": "可以发送短信，但是接收不到短信是什么原因",
+        "user": {
+          "login": "yuehun",
+          "id": 24507941,
+          "node_id": "MDQ6VXNlcjI0NTA3OTQx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/24507941?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/yuehun",
+          "html_url": "https://github.com/yuehun",
+          "followers_url": "https://api.github.com/users/yuehun/followers",
+          "following_url": "https://api.github.com/users/yuehun/following{/other_user}",
+          "gists_url": "https://api.github.com/users/yuehun/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/yuehun/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/yuehun/subscriptions",
+          "organizations_url": "https://api.github.com/users/yuehun/orgs",
+          "repos_url": "https://api.github.com/users/yuehun/repos",
+          "events_url": "https://api.github.com/users/yuehun/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/yuehun/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-07T12:06:19Z",
+        "updated_at": "2026-12-08T07:22:56Z",
+        "closed_at": "2026-12-08T07:22:56Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "v1.2.5 (main/df53ef8)",
+        "reactions": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/issues/42/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-08T07:22:59Z"
+  },
+  {
+    "id": "22541092281",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 139541746,
+      "login": "useroxo",
+      "display_login": "useroxo",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/useroxo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/139541746?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1487017939,
+        "node_id": "R_kgDOWKIX0w",
+        "name": "SimAdmin",
+        "full_name": "useroxo/SimAdmin",
+        "private": false,
+        "owner": {
+          "login": "useroxo",
+          "id": 139541746,
+          "node_id": "U_kgDOCFE88g",
+          "avatar_url": "https://avatars.githubusercontent.com/u/139541746?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/useroxo",
+          "html_url": "https://github.com/useroxo",
+          "followers_url": "https://api.github.com/users/useroxo/followers",
+          "following_url": "https://api.github.com/users/useroxo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/useroxo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/useroxo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/useroxo/subscriptions",
+          "organizations_url": "https://api.github.com/users/useroxo/orgs",
+          "repos_url": "https://api.github.com/users/useroxo/repos",
+          "events_url": "https://api.github.com/users/useroxo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/useroxo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/useroxo/SimAdmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/useroxo/SimAdmin",
+        "forks_url": "https://api.github.com/repos/useroxo/SimAdmin/forks",
+        "keys_url": "https://api.github.com/repos/useroxo/SimAdmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/useroxo/SimAdmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/useroxo/SimAdmin/teams",
+        "hooks_url": "https://api.github.com/repos/useroxo/SimAdmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/useroxo/SimAdmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/useroxo/SimAdmin/events",
+        "assignees_url": "https://api.github.com/repos/useroxo/SimAdmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/useroxo/SimAdmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/useroxo/SimAdmin/tags",
+        "blobs_url": "https://api.github.com/repos/useroxo/SimAdmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/useroxo/SimAdmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/useroxo/SimAdmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/useroxo/SimAdmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/useroxo/SimAdmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/useroxo/SimAdmin/languages",
+        "stargazers_url": "https://api.github.com/repos/useroxo/SimAdmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/useroxo/SimAdmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/useroxo/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/useroxo/SimAdmin/subscription",
+        "commits_url": "https://api.github.com/repos/useroxo/SimAdmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/useroxo/SimAdmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/useroxo/SimAdmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/useroxo/SimAdmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/useroxo/SimAdmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/useroxo/SimAdmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/useroxo/SimAdmin/merges",
+        "archive_url": "https://api.github.com/repos/useroxo/SimAdmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/useroxo/SimAdmin/downloads",
+        "issues_url": "https://api.github.com/repos/useroxo/SimAdmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/useroxo/SimAdmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/useroxo/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/useroxo/SimAdmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/useroxo/SimAdmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/useroxo/SimAdmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/useroxo/SimAdmin/deployments",
+        "created_at": "2026-12-07T12:31:21Z",
+        "updated_at": "2026-12-07T12:31:22Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/useroxo/SimAdmin.git",
+        "ssh_url": "git@github.com:useroxo/SimAdmin.git",
+        "clone_url": "https://github.com/useroxo/SimAdmin.git",
+        "svn_url": "https://github.com/useroxo/SimAdmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-07T12:31:21Z"
+  },
+  {
+    "id": "22538594660",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 24507941,
+      "login": "yuehun",
+      "display_login": "yuehun",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yuehun",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24507941?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/42",
+        "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/labels{/name}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/comments",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/events",
+        "html_url": "https://github.com/3899/SimAdmin/issues/42",
+        "id": 6845515763,
+        "node_id": "I_kwDOSQqFM88AAAABmAZH8w",
+        "number": 42,
+        "title": "可以发送短信，但是接收不到短信是什么原因",
+        "user": {
+          "login": "yuehun",
+          "id": 24507941,
+          "node_id": "MDQ6VXNlcjI0NTA3OTQx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/24507941?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/yuehun",
+          "html_url": "https://github.com/yuehun",
+          "followers_url": "https://api.github.com/users/yuehun/followers",
+          "following_url": "https://api.github.com/users/yuehun/following{/other_user}",
+          "gists_url": "https://api.github.com/users/yuehun/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/yuehun/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/yuehun/subscriptions",
+          "organizations_url": "https://api.github.com/users/yuehun/orgs",
+          "repos_url": "https://api.github.com/users/yuehun/repos",
+          "events_url": "https://api.github.com/users/yuehun/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/yuehun/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-07T12:06:19Z",
+        "updated_at": "2026-12-08T07:22:56Z",
+        "closed_at": "2026-12-08T07:22:56Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "v1.2.5 (main/df53ef8)",
+        "reactions": {
+          "url": "https://api.github.com/repos/3899/SimAdmin/issues/42/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/42/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-07T12:06:20Z"
+  },
+  {
+    "id": "22526067600",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 24507941,
+      "login": "yuehun",
+      "display_login": "yuehun",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yuehun",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24507941?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-07T09:56:46Z"
+  },
+  {
+    "id": "22510064328",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 39106873,
+      "login": "ixiaoyou",
+      "display_login": "ixiaoyou",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ixiaoyou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39106873?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-07T07:01:07Z"
+  },
+  {
+    "id": "22356124817",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 179384156,
+      "login": "freejojo",
+      "display_login": "freejojo",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/freejojo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/179384156?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1484420132,
+        "node_id": "R_kgDOWHp0JA",
+        "name": "SimAdmin",
+        "full_name": "freejojo/SimAdmin",
+        "private": false,
+        "owner": {
+          "login": "freejojo",
+          "id": 179384156,
+          "node_id": "U_kgDOCrEvXA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/179384156?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/freejojo",
+          "html_url": "https://github.com/freejojo",
+          "followers_url": "https://api.github.com/users/freejojo/followers",
+          "following_url": "https://api.github.com/users/freejojo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/freejojo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/freejojo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/freejojo/subscriptions",
+          "organizations_url": "https://api.github.com/users/freejojo/orgs",
+          "repos_url": "https://api.github.com/users/freejojo/repos",
+          "events_url": "https://api.github.com/users/freejojo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/freejojo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/freejojo/SimAdmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/freejojo/SimAdmin",
+        "forks_url": "https://api.github.com/repos/freejojo/SimAdmin/forks",
+        "keys_url": "https://api.github.com/repos/freejojo/SimAdmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/freejojo/SimAdmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/freejojo/SimAdmin/teams",
+        "hooks_url": "https://api.github.com/repos/freejojo/SimAdmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/freejojo/SimAdmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/freejojo/SimAdmin/events",
+        "assignees_url": "https://api.github.com/repos/freejojo/SimAdmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/freejojo/SimAdmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/freejojo/SimAdmin/tags",
+        "blobs_url": "https://api.github.com/repos/freejojo/SimAdmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/freejojo/SimAdmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/freejojo/SimAdmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/freejojo/SimAdmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/freejojo/SimAdmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/freejojo/SimAdmin/languages",
+        "stargazers_url": "https://api.github.com/repos/freejojo/SimAdmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/freejojo/SimAdmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/freejojo/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/freejojo/SimAdmin/subscription",
+        "commits_url": "https://api.github.com/repos/freejojo/SimAdmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/freejojo/SimAdmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/freejojo/SimAdmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/freejojo/SimAdmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/freejojo/SimAdmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/freejojo/SimAdmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/freejojo/SimAdmin/merges",
+        "archive_url": "https://api.github.com/repos/freejojo/SimAdmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/freejojo/SimAdmin/downloads",
+        "issues_url": "https://api.github.com/repos/freejojo/SimAdmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/freejojo/SimAdmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/freejojo/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/freejojo/SimAdmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/freejojo/SimAdmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/freejojo/SimAdmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/freejojo/SimAdmin/deployments",
+        "created_at": "2026-12-05T07:27:57Z",
+        "updated_at": "2026-12-05T07:32:12Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/freejojo/SimAdmin.git",
+        "ssh_url": "git@github.com:freejojo/SimAdmin.git",
+        "clone_url": "https://github.com/freejojo/SimAdmin.git",
+        "svn_url": "https://github.com/freejojo/SimAdmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-05T07:27:57Z"
+  },
+  {
+    "id": "22312067844",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 19608773,
+      "login": "lithromantic",
+      "display_login": "lithromantic",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lithromantic",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19608773?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T20:15:53Z"
+  },
+  {
+    "id": "22270636188",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 55730031,
+      "login": "RDTDGFD",
+      "display_login": "RDTDGFD",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/RDTDGFD",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55730031?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T13:30:23Z"
+  },
+  {
+    "id": "22244788346",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 122246060,
+      "login": "Ninethree093",
+      "display_login": "Ninethree093",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ninethree093",
+      "avatar_url": "https://avatars.githubusercontent.com/u/122246060?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T08:45:45Z"
+  },
+  {
+    "id": "22244059958",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 35010816,
+      "login": "t508708",
+      "display_login": "t508708",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/t508708",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35010816?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T08:37:27Z"
+  },
+  {
+    "id": "22141211238",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 18597628,
+      "login": "wxjdsj",
+      "display_login": "wxjdsj",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/wxjdsj",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18597628?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-03T14:07:38Z"
+  },
+  {
+    "id": "22056003109",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 314482140,
+      "login": "wtiangh",
+      "display_login": "wtiangh",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/wtiangh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/314482140?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1481347099,
+        "node_id": "R_kgDOWEuQGw",
+        "name": "simadmin",
+        "full_name": "wtiangh/simadmin",
+        "private": false,
+        "owner": {
+          "login": "wtiangh",
+          "id": 314482140,
+          "node_id": "U_kgDOEr6d3A",
+          "avatar_url": "https://avatars.githubusercontent.com/u/314482140?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/wtiangh",
+          "html_url": "https://github.com/wtiangh",
+          "followers_url": "https://api.github.com/users/wtiangh/followers",
+          "following_url": "https://api.github.com/users/wtiangh/following{/other_user}",
+          "gists_url": "https://api.github.com/users/wtiangh/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/wtiangh/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/wtiangh/subscriptions",
+          "organizations_url": "https://api.github.com/users/wtiangh/orgs",
+          "repos_url": "https://api.github.com/users/wtiangh/repos",
+          "events_url": "https://api.github.com/users/wtiangh/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/wtiangh/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/wtiangh/simadmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/wtiangh/simadmin",
+        "forks_url": "https://api.github.com/repos/wtiangh/simadmin/forks",
+        "keys_url": "https://api.github.com/repos/wtiangh/simadmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/wtiangh/simadmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/wtiangh/simadmin/teams",
+        "hooks_url": "https://api.github.com/repos/wtiangh/simadmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/wtiangh/simadmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/wtiangh/simadmin/events",
+        "assignees_url": "https://api.github.com/repos/wtiangh/simadmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/wtiangh/simadmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/wtiangh/simadmin/tags",
+        "blobs_url": "https://api.github.com/repos/wtiangh/simadmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/wtiangh/simadmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/wtiangh/simadmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/wtiangh/simadmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/wtiangh/simadmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/wtiangh/simadmin/languages",
+        "stargazers_url": "https://api.github.com/repos/wtiangh/simadmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/wtiangh/simadmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/wtiangh/simadmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/wtiangh/simadmin/subscription",
+        "commits_url": "https://api.github.com/repos/wtiangh/simadmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/wtiangh/simadmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/wtiangh/simadmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/wtiangh/simadmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/wtiangh/simadmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/wtiangh/simadmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/wtiangh/simadmin/merges",
+        "archive_url": "https://api.github.com/repos/wtiangh/simadmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/wtiangh/simadmin/downloads",
+        "issues_url": "https://api.github.com/repos/wtiangh/simadmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/wtiangh/simadmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/wtiangh/simadmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/wtiangh/simadmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/wtiangh/simadmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/wtiangh/simadmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/wtiangh/simadmin/deployments",
+        "created_at": "2026-12-02T21:59:41Z",
+        "updated_at": "2026-12-02T21:59:41Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/wtiangh/simadmin.git",
+        "ssh_url": "git@github.com:wtiangh/simadmin.git",
+        "clone_url": "https://github.com/wtiangh/simadmin.git",
+        "svn_url": "https://github.com/wtiangh/simadmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-02T21:59:41Z"
+  },
+  {
+    "id": "22055998105",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 314482140,
+      "login": "wtiangh",
+      "display_login": "wtiangh",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/wtiangh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/314482140?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-02T21:59:39Z"
+  },
+  {
+    "id": "21959245117",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 315293739,
+      "login": "BeiHai3821",
+      "display_login": "BeiHai3821",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/BeiHai3821",
+      "avatar_url": "https://avatars.githubusercontent.com/u/315293739?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-02T04:46:50Z"
+  },
+  {
+    "id": "21920996018",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 81990728,
+      "login": "bwcummings1",
+      "display_login": "bwcummings1",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bwcummings1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/81990728?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-01T21:19:50Z"
+  },
+  {
+    "id": "21887373570",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 46820597,
+      "login": "persia7emily",
+      "display_login": "persia7emily",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/persia7emily",
+      "avatar_url": "https://avatars.githubusercontent.com/u/46820597?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-01T16:17:38Z"
+  },
+  {
+    "id": "21878351224",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 35253928,
+      "login": "vseal001",
+      "display_login": "vseal001",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vseal001",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35253928?"
+    },
+    "repo": {
+      "id": 1225426227,
+      "name": "3899/SimAdmin",
+      "url": "https://api.github.com/repos/3899/SimAdmin"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1479464904,
+        "node_id": "R_kgDOWC7XyA",
+        "name": "SimAdmin",
+        "full_name": "vseal001/SimAdmin",
+        "private": false,
+        "owner": {
+          "login": "vseal001",
+          "id": 35253928,
+          "node_id": "MDQ6VXNlcjM1MjUzOTI4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/35253928?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/vseal001",
+          "html_url": "https://github.com/vseal001",
+          "followers_url": "https://api.github.com/users/vseal001/followers",
+          "following_url": "https://api.github.com/users/vseal001/following{/other_user}",
+          "gists_url": "https://api.github.com/users/vseal001/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/vseal001/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/vseal001/subscriptions",
+          "organizations_url": "https://api.github.com/users/vseal001/orgs",
+          "repos_url": "https://api.github.com/users/vseal001/repos",
+          "events_url": "https://api.github.com/users/vseal001/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/vseal001/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/vseal001/SimAdmin",
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "fork": true,
+        "url": "https://api.github.com/repos/vseal001/SimAdmin",
+        "forks_url": "https://api.github.com/repos/vseal001/SimAdmin/forks",
+        "keys_url": "https://api.github.com/repos/vseal001/SimAdmin/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/vseal001/SimAdmin/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/vseal001/SimAdmin/teams",
+        "hooks_url": "https://api.github.com/repos/vseal001/SimAdmin/hooks",
+        "issue_events_url": "https://api.github.com/repos/vseal001/SimAdmin/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/vseal001/SimAdmin/events",
+        "assignees_url": "https://api.github.com/repos/vseal001/SimAdmin/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/vseal001/SimAdmin/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/vseal001/SimAdmin/tags",
+        "blobs_url": "https://api.github.com/repos/vseal001/SimAdmin/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/vseal001/SimAdmin/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/vseal001/SimAdmin/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/vseal001/SimAdmin/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/vseal001/SimAdmin/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/vseal001/SimAdmin/languages",
+        "stargazers_url": "https://api.github.com/repos/vseal001/SimAdmin/stargazers",
+        "contributors_url": "https://api.github.com/repos/vseal001/SimAdmin/contributors",
+        "subscribers_url": "https://api.github.com/repos/vseal001/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/vseal001/SimAdmin/subscription",
+        "commits_url": "https://api.github.com/repos/vseal001/SimAdmin/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/vseal001/SimAdmin/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/vseal001/SimAdmin/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/vseal001/SimAdmin/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/vseal001/SimAdmin/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/vseal001/SimAdmin/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/vseal001/SimAdmin/merges",
+        "archive_url": "https://api.github.com/repos/vseal001/SimAdmin/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/vseal001/SimAdmin/downloads",
+        "issues_url": "https://api.github.com/repos/vseal001/SimAdmin/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/vseal001/SimAdmin/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/vseal001/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/vseal001/SimAdmin/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/vseal001/SimAdmin/labels{/name}",
+        "releases_url": "https://api.github.com/repos/vseal001/SimAdmin/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/vseal001/SimAdmin/deployments",
+        "created_at": "2026-12-01T14:57:47Z",
+        "updated_at": "2026-12-01T14:57:47Z",
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "git_url": "git://github.com/vseal001/SimAdmin.git",
+        "ssh_url": "git@github.com:vseal001/SimAdmin.git",
+        "clone_url": "https://github.com/vseal001/SimAdmin.git",
+        "svn_url": "https://github.com/vseal001/SimAdmin",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "size": 24618,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-01T14:57:47Z"
+  }
+]

@@ -1,0 +1,468 @@
+[
+  {
+    "sha": "1b68108dec2a4ced31f0f76bb315bc43a4531235",
+    "node_id": "C_kwDOSQqFM9oAKDFiNjgxMDhkZWMyYTRjZWQzMWYwZjc2YmIzMTViYzQzYTQ1MzEyMzU",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+    "html_url": "https://github.com/3899/SimAdmin/commit/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:28:28Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:28:28Z"
+    },
+    "tree": {
+      "sha": "c4ac867629a4af594e2fd418f4db5f81acd5346a",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/c4ac867629a4af594e2fd418f4db5f81acd5346a"
+    },
+    "message": "Create build-x64.sh",
+    "parents": [
+      {
+        "sha": "58e220411d6599609f0eeda01eb7016e9212f970",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/58e220411d6599609f0eeda01eb7016e9212f970",
+        "html_url": "https://github.com/3899/SimAdmin/commit/58e220411d6599609f0eeda01eb7016e9212f970"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT74cCRC1aQ7uu5UhlAAAob4QAGBkZNjBQzMB1sRhze1hbpqn\nGysJSm7XQarong2OkkrwuN/duV3L4Yde/4qrk1+TdCBblB9kpIm4jVshARGnmzR4\nycg1qBNc8W74eo4CWk03pGXnP4kp3phLnY/qn5fwT9+vXwTAbssutC6SJ41hCGoE\nSV7pYWeMrlmoyPdwkjOK7xcOHWixss4H6F83syShsQ9VK9/Cll725BdRMkyU3fi6\nWbepmM26NQ/oubbV2sauD6LjeDfK+4Y6svUtCnN60eOoVxDVaTN6IFsklEcKpaNf\nh6jSYBApqO/oMgEA+AbpBXGU2hYP+Oru9CL7FsCbYE7+OrxQk/f13G4Midd1JtNy\ng+yiHF0WZYNg6TbpdQrPYRU533fBgFWAoWmfUixQGSyzQasfUboyqq1T7onrYu/l\nlU9HNNBWrbL90v7E/RsWTGkq3+CD5YJ56idpRjuB7d3d+s7TsGsDIy4ypHdmZo69\npsM9e+yzBNpBcR7PRNbJH5Vh8+3UhDDajQiWcc8DhXBgS+00R9uZmb7JDTfI/xBM\nmJWNYV1JZ9mVCA4//X5ELzH5qSMVdEpDPMMXN6fBa1OOzChA/qPC/qXKLFxrqFZ0\nT4FjWYHKm2I8LKsVs/MzKByw0A33kMqjybYLhFs7fPubaRgTKWa0AV0qf1xihgsq\nlL6Rrr3j2Ntygghzzs9X\n=FsJ7\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree c4ac867629a4af594e2fd418f4db5f81acd5346a\nparent 58e220411d6599609f0eeda01eb7016e9212f970\nauthor bbvv77 <mvc@li.cm> 1783610908 +0800\ncommitter GitHub <noreply@github.com> 1783610908 +0800\n\nCreate build-x64.sh",
+      "verified_at": "2026-07-09T15:28:29Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "3f634f4a03143bbae93d297ead4750ffdf818aaa",
+    "node_id": "C_kwDOSQqFM9oAKDNmNjM0ZjRhMDMxNDNiYmFlOTNkMjk3ZWFkNDc1MGZmZGY4MThhYWE",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+    "html_url": "https://github.com/3899/SimAdmin/commit/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:28:51Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:28:51Z"
+    },
+    "tree": {
+      "sha": "f2752a386c3087b4456cb5efdbf1d98596d3d7e8",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/f2752a386c3087b4456cb5efdbf1d98596d3d7e8"
+    },
+    "message": "Create deploy-x64.sh",
+    "parents": [
+      {
+        "sha": "1b68108dec2a4ced31f0f76bb315bc43a4531235",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+        "html_url": "https://github.com/3899/SimAdmin/commit/1b68108dec2a4ced31f0f76bb315bc43a4531235"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT74zCRC1aQ7uu5UhlAAAQpIQAA5cNMJox7XbUVXxTDPptSPq\nm0AmQ0L2/lepFh//E1H/aFWNg4P4zV/kaIZA8UIY2MY7Ns6d4Q4uPwRvYmZ7UabX\nIpTwrML6BT67+J+juKJUGTJBLB9uvOfjCyshpp8VXcgjNcxQwIfV8RFoSI9sm08p\nuSj4MLxJYR44kPmtEucdiMAbL+3mNqQHRPvGkF38ROJaxG1cztMOrtl51GD2nLho\nEE3OVWS5NJ9sfUM9SidcevKwEAAjK7OKRS/9KuZ9/qWZkLO94ZP0CY09QyyXZ58/\n9xA5bPLvmR3/b0pVAyZ2eHmBO6R6Y6tl2d/nqbzDwpI/VPzmcnZB3hSGBen1IS+9\nIoFdkJCoLU+rXmPDAXBVCMr59tKnxDjpX/aHbxQLX+k0VCeghoTJkNR8BQolSoBb\n9TZXJYjzDsGxpKkCM8xenwt8xhFHmsIUiyMyIerppllenl27bbm3AIlYMKzr4a3v\nwLd+P93cyc3bJ0yZHGeNCgwZSZZ6U8TmnVUQQWud5A5j5El7AHinlS6nrkvSrvMR\nMU8VorQjBucSWCJw2Rhs5k5QUpBB4f6c8xagLkC2NeOCNAZtxTt6FkwHbAIBJCrW\nACoLHbBgFIf+m1NIPV3T7l2WdGhT6n6DSVvasWvowoHkMwScJHea0rrgOzomaMO1\nGBKadI9Emdri2tP/jq4a\n=zvpb\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree f2752a386c3087b4456cb5efdbf1d98596d3d7e8\nparent 1b68108dec2a4ced31f0f76bb315bc43a4531235\nauthor bbvv77 <mvc@li.cm> 1783610931 +0800\ncommitter GitHub <noreply@github.com> 1783610931 +0800\n\nCreate deploy-x64.sh",
+      "verified_at": "2026-07-09T15:28:52Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+    "node_id": "C_kwDOSQqFM9oAKDQ3MDE3MzljNWQ5NWYxZWQxMmZkMTExZmY4YjMxMjQ2MGQ5ZDc4YTc",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+    "html_url": "https://github.com/3899/SimAdmin/commit/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:29:21Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:29:21Z"
+    },
+    "tree": {
+      "sha": "4a60f64a2b2a75946f01e0fb6a9aecb43831c3b7",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/4a60f64a2b2a75946f01e0fb6a9aecb43831c3b7"
+    },
+    "message": "Create pack-ota-x64.sh",
+    "parents": [
+      {
+        "sha": "3f634f4a03143bbae93d297ead4750ffdf818aaa",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+        "html_url": "https://github.com/3899/SimAdmin/commit/3f634f4a03143bbae93d297ead4750ffdf818aaa"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT75RCRC1aQ7uu5UhlAAAjNEQAEj0sEoI8BHkx4xgxgYqYihk\nuOAd1Sy2uNQKkrOXIh+A2It9L3vU09Vsfr2PIYOqJj6lfQjyhtsP9LbKy8+m/l2T\n1s/YM6imqqAlulBu8GyrmlMwfmtdHCCrGasYzHGg+tc+dd0xhH3yd5MjBtHnUQNl\npvZZeWIium+sMu96YHTNhu17M6ngOUb5bT3zN5FGlYK+rQA+hBtdo8cf5i8IFUUq\nLfzRnGAx6a2d3zmJ4TEci350pHUrG/QH9kuB3AhIQFTPNfYzXqPm1x1aRAF97yY1\naF/nbK0nwQ7XDU1MionDTgddcI3L9PSN5FkJCdtB6Ok33pYWe7zNq0ZzNowOLf/t\nlFgeIalhADFgI0ZH7YkQjTIIEu4Y+uGj+T5j6u80JeuSAH/vJO2IObQYwOIqel2/\n8/pVynwPT1iDET1XjATZhRVwoYj6iqvv1hyK5PzYQLKQC+2qmbK4TM8pNeVWaVdT\n3VD172Z1BSE/b1i8bUNJ5i9JEvJsdupKpGH+SRI/jzF0K0AyqN65HlPN7HfRk0FV\ntM9U8pcGAPOaHbJO8Bt3LBr3wwfJRIHtSIwXKdgo8OfRveJizkPOLwQxYe+/KBDz\n0gQwkaRvd8Ms1DzBf8iXzGfyLzIJMZsMiOQR0Sx8drBJK7omn58kmCm0Z+Fntp97\nTBsYZ2XbriKappRp/9LP\n=eBHm\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 4a60f64a2b2a75946f01e0fb6a9aecb43831c3b7\nparent 3f634f4a03143bbae93d297ead4750ffdf818aaa\nauthor bbvv77 <mvc@li.cm> 1783610961 +0800\ncommitter GitHub <noreply@github.com> 1783610961 +0800\n\nCreate pack-ota-x64.sh",
+      "verified_at": "2026-07-09T15:29:21Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "4ca5167c91891620002cf8ce15fd5ca533152e99",
+    "node_id": "C_kwDOSQqFM9oAKDRjYTUxNjdjOTE4OTE2MjAwMDJjZjhjZTE1ZmQ1Y2E1MzMxNTJlOTk",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/4ca5167c91891620002cf8ce15fd5ca533152e99",
+    "html_url": "https://github.com/3899/SimAdmin/commit/4ca5167c91891620002cf8ce15fd5ca533152e99",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:30:41Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:30:41Z"
+    },
+    "tree": {
+      "sha": "e494118dacc27b7192a8fd18ff741a5c05c8456f",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/e494118dacc27b7192a8fd18ff741a5c05c8456f"
+    },
+    "message": "Create build-lpac-compat-x64.yml",
+    "parents": [
+      {
+        "sha": "4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+        "html_url": "https://github.com/3899/SimAdmin/commit/4701739c5d95f1ed12fd111ff8b312460d9d78a7"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT76hCRC1aQ7uu5UhlAAAWNoQAJgibvSyGhJRXuRk6CUWSiHy\nRYChDMmAxsGuEUfrm8WO+sdNSr2svkHCY7tC9Rm9aNAeZpj7Oh/gyP/L97IamJMs\n2ylALNuT6peRW0+bkPA8LC5TL0fxaqRX5ym80jQJHAdHCSgjZ6GJQ5KZogK6C31f\nJDWX0Eka/pKnqaZR9Ql9Vnv/+lqg2LNYn7OZFneKnQ/OiSpCAI7kNSaLjwZERzB0\nCYKF6zB+Rq63mDofTWisMl6sF+6ZvVEm2YadQHmpGfIAR0OUf4cNKKZeSZUiuqp9\nTNuUOMIliH4ZTXgUJTM3ExVq+sOJbnBMUeButoAh20kFPSI2zkFmyCt3FUxEi1qz\nA6BUld/rOCRd5fcY26G7Nq2qBzhSaPAeNhB6DwC9ZN8EDsfW3IR9FNVhRQZgdeGY\nVwnEeJzIJXueKluA9RTdEJyYk73umI9MJGkaqYSRJR7R4flZKR6aZUAovzuewymG\nBQ2dClpP87ycu1dQYA2h6OXosNSRKm+YJFk7K55/aMah6Wg20OiD2vs6EcSIvApx\n55EjJWY9DMT4UFH7GI5YbjICsPtjiydUvvvX5rB5y13UIemJwKXix3yWp9PSjjn7\nvmk4WlpLLzv59jUKOJJjYLPGTXAltolrboMtjKM6uXLYUPlmdZNjjhDDleB0vEyp\nkDJgWR8C5SH0j+ARpEjQ\n=To7Q\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree e494118dacc27b7192a8fd18ff741a5c05c8456f\nparent 4701739c5d95f1ed12fd111ff8b312460d9d78a7\nauthor bbvv77 <mvc@li.cm> 1783611041 +0800\ncommitter GitHub <noreply@github.com> 1783611041 +0800\n\nCreate build-lpac-compat-x64.yml",
+      "verified_at": "2026-07-09T15:30:42Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "06a9ea8897f5c8f61b6df631a510d6b74398beef",
+    "node_id": "C_kwDOSQqFM9oAKDA2YTllYTg4OTdmNWM4ZjYxYjZkZjYzMWE1MTBkNmI3NDM5OGJlZWY",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+    "html_url": "https://github.com/3899/SimAdmin/commit/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:30:58Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:30:58Z"
+    },
+    "tree": {
+      "sha": "54e39ace96f190f4767e96c0841ceb6b8436c560",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/54e39ace96f190f4767e96c0841ceb6b8436c560"
+    },
+    "message": "Create build-ota-package-x64.yml",
+    "parents": [
+      {
+        "sha": "4ca5167c91891620002cf8ce15fd5ca533152e99",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/4ca5167c91891620002cf8ce15fd5ca533152e99",
+        "html_url": "https://github.com/3899/SimAdmin/commit/4ca5167c91891620002cf8ce15fd5ca533152e99"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT76yCRC1aQ7uu5UhlAAAoYYQABYtETnlj8P6DdYkYBXjzqxy\nULtR7IEaPdZ/pVP6PUapQBJXgdWnkvHa3ndX2PIYSq46y+KxAMUzcHiJLvO19kyT\nFLBSYCbaDP2axkTL+JTRLDjhgAlt1G8TWEfcz6HgdQiG7KmvnIP7qC4cUHd525PK\n0rTaw7wPWvb42G5s+gi8FV7607EfVFEFan9UgvKUqbFcDR9vaNb9GLvTDjEFK3l2\no0CkD2Om63MRvfUSf9gQel2RA6E+7lM9s4i7ieEiE+Ra59tOtVLB5e3JQFH7PpaG\ntossIs4CwlnCYVhNUqociq2Y9nVWBRhV4lbQIp5QGHMZabasAB3ViqSSJ7Na/U0C\nM23BN4QYDqGerkFjtQCAS8FEw/BncnXgsi/JbH1EiEeAr8ts2ZxprSr85CoXRCfb\nj3XsVAJTw7LePt52Ll8KLiW9+bsY+RGhwjFyEKVrAO2QSFlV7LcQZDkGREHIoh62\nyTdNEo/u3++8ji1Noad9XlkVi0qwDoBckcdYU2jD4a+UcoJo4M/3yi3ASz5G9cRx\nYOkzyjrJ3lP9L+CDNs5fx9FeC0VsqO/gnVtumhV4wXf5gkuwRF1nHjLTZ7fOIP+4\ntK+uytkTodfgmhvn11SThCy+p5JgJ44iR37ZLUbI4uKUwmjlMTMwZSZRCMMIPRrd\nKTfJW0S7WyXeAwabe3sP\n=wJl4\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 54e39ace96f190f4767e96c0841ceb6b8436c560\nparent 4ca5167c91891620002cf8ce15fd5ca533152e99\nauthor bbvv77 <mvc@li.cm> 1783611058 +0800\ncommitter GitHub <noreply@github.com> 1783611058 +0800\n\nCreate build-ota-package-x64.yml",
+      "verified_at": "2026-07-09T15:30:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "12b8e09cbf01d5495658190badc14e54b59e807d",
+    "node_id": "C_kwDOSQqFM9oAKDEyYjhlMDljYmYwMWQ1NDk1NjU4MTkwYmFkYzE0ZTU0YjU5ZTgwN2Q",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/12b8e09cbf01d5495658190badc14e54b59e807d",
+    "html_url": "https://github.com/3899/SimAdmin/commit/12b8e09cbf01d5495658190badc14e54b59e807d",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:39:50Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:39:50Z"
+    },
+    "tree": {
+      "sha": "0ac0960dcfcaa73f54594485164938625bab198a",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/0ac0960dcfcaa73f54594485164938625bab198a"
+    },
+    "message": "Update install_latest.sh",
+    "parents": [
+      {
+        "sha": "06a9ea8897f5c8f61b6df631a510d6b74398beef",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+        "html_url": "https://github.com/3899/SimAdmin/commit/06a9ea8897f5c8f61b6df631a510d6b74398beef"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8DGCRC1aQ7uu5UhlAAAQKcQADEF6xh0A8pBwSUJTladDp1B\nMxrhn84Eluu23vgrgC3hSXQkS6WeECNbe0Qfsb47Ii3RD5TbBf/SmTWPfxJNX5kY\n2pBOXcYdbp6U9TR6ByJ1SOzftdu5QaP++IOD4L4z/19AxwZl+oQAajY5WEBLS1JB\ne6n0Py6qIAIHEsSLIcuqXxJPZNr6OS/FptP2Hkrrfv+ImmNlP0qjr+Qe1Efn4oVM\npyKvhGwddc1ODKwiTn3r98APUvWbAZPPYCgDCcv5TeKGZ8xmdY8I7k9Y0yaDre6W\n4ysK7Dp84sdTkfkLgU1vABF1pz+7e7TN0eEDfASUbKzldrCuF2YG3YXIXxQJ7J2F\njfzbvPmHjAWol4EgWarf/jQBibQl6eM+VSjHdN54j3a3MTGfduW6AhU6AnTcZG3d\nO2rvvmLAUym+MN63OZ8BXEDE+OR+FQi3Bl1LKQExNnEVMA9Vk45ooMhs7+jyCgQb\nCgjKqea47yWOI38ysPWCTl7qS+3plmx0KlM+Dh7qpIDvJ2ImmOuRpcl7jI1ohQMW\no100YTjHau6Bn1xRcLg/XPRMhFXG/fCmNWIIJ8TgTJBVuR1cQKazQMXgaZCbtpMu\nxu/EJF3GFfMHKo7P+W5CujUMgvPx4QQPEdenMRFh9jdY1eM0SVj8vAzai/h2YC4T\nMPNzqovEf7Kn3ndY+y2d\n=Ka8r\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 0ac0960dcfcaa73f54594485164938625bab198a\nparent 06a9ea8897f5c8f61b6df631a510d6b74398beef\nauthor bbvv77 <mvc@li.cm> 1783611590 +0800\ncommitter GitHub <noreply@github.com> 1783611590 +0800\n\nUpdate install_latest.sh",
+      "verified_at": "2026-07-09T15:39:50Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+    "node_id": "C_kwDOSQqFM9oAKDczNTllMzg4M2Y5ZTRiMDk3MmI5ZDE5NGQzMDUyN2ZmOWVkMDFjNmY",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+    "html_url": "https://github.com/3899/SimAdmin/commit/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:41:02Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:41:02Z"
+    },
+    "tree": {
+      "sha": "1960b7ce8085bb9e7ff4e2a0d25c9ddc8cdd4e87",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/1960b7ce8085bb9e7ff4e2a0d25c9ddc8cdd4e87"
+    },
+    "message": "Update build-lpac-compat.yml",
+    "parents": [
+      {
+        "sha": "12b8e09cbf01d5495658190badc14e54b59e807d",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/12b8e09cbf01d5495658190badc14e54b59e807d",
+        "html_url": "https://github.com/3899/SimAdmin/commit/12b8e09cbf01d5495658190badc14e54b59e807d"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8EOCRC1aQ7uu5UhlAAAi+oQAFiNx//Tvg5viV/wjqU5f66u\nxhj0HniUag8hkDy6CseGC0yyGmEIMUm1J4DJUW4eJkIO5RUNgDOf0riKrC0bMRIE\n2qsLA0YnS2yoaI5aYKQVAKS6IVai/FBl2+VEoTQumX4zikDPSfUw4MOQbidxD8Sh\nZGzPhVadT1dIJbMhh/wKm/Qpo1Z0fEfnBcTedqp9r+F+NBx9OufHi/hlPlCdnIKa\nGKznTIY67sdTC/6HWoEI/cOi8fcnyuR11lzyO1gYE3Eitjxpg0K+H/PuRy8xe8uc\no7/ziwiyFhuyxU07c5MT5lfeHRdmDtEjUUdunkNTrOH2uOH1cx8i/wT7VAJIHsOV\n7OTvjcbNxTC5mAOiPClA/6Zw4vSj+7NMaGMIUo4b3E2ztu+MXLAu+4Zdp7ToVcME\npcDXADlxODmuk8wwx9zzxHu34RZT3i8dsu6LS6kmy7xtrrRsDupxT9niMFnWinjJ\ndo7XK11fLXd03hz6jvJl2YVaij/PXFQ69dNtrpsrMNi0S3xkCR3uZxqEIwN4eMC7\nr2JGKIJJQ8HOONO2dMiwg9u+bwRpUcEkZEBsZ5GNNU/J6f9IfZ7RLc2/WxVxsRdr\nl8hA63PXrxwxvqv3gkeN3uUouV7DZaknjukxbODF9laxXK2SDVpVc/AfG49QsKAl\nK7n/wz1P0kDR7Sqwx76s\n=sogx\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 1960b7ce8085bb9e7ff4e2a0d25c9ddc8cdd4e87\nparent 12b8e09cbf01d5495658190badc14e54b59e807d\nauthor bbvv77 <mvc@li.cm> 1783611662 +0800\ncommitter GitHub <noreply@github.com> 1783611662 +0800\n\nUpdate build-lpac-compat.yml",
+      "verified_at": "2026-07-09T15:41:03Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "29c22c914acb9cd14711090a48f0115f52d189b8",
+    "node_id": "C_kwDOSQqFM9oAKDI5YzIyYzkxNGFjYjljZDE0NzExMDkwYTQ4ZjAxMTVmNTJkMTg5Yjg",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/29c22c914acb9cd14711090a48f0115f52d189b8",
+    "html_url": "https://github.com/3899/SimAdmin/commit/29c22c914acb9cd14711090a48f0115f52d189b8",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T15:41:26Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T15:41:26Z"
+    },
+    "tree": {
+      "sha": "d27a511dee9d1226428430b192332421b0ea0992",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/d27a511dee9d1226428430b192332421b0ea0992"
+    },
+    "message": "Update build-lpac-compat-x64.yml",
+    "parents": [
+      {
+        "sha": "7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+        "html_url": "https://github.com/3899/SimAdmin/commit/7359e3883f9e4b0972b9d194d30527ff9ed01c6f"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8EmCRC1aQ7uu5UhlAAAvu4QAKgiXah9PgcoOmQKHkNaikIJ\nF3si//ylmX2cwfeA+iKJmluy8Ngm0gg0ti6icS7RnUsnalA6XDUyyR2Jmk6FwasP\nCAIzcoLpLwqP9q6y2sdErcvpvJ6mabERrPfYp/qnS7puUv7dX/9GU9LpEYjwy3Mo\nOYqit/H4N8S2/rLUDuLTgph7RzEL433k0W9x9OMtdQcuOlzoEnNPFZVpM9mSxNDx\n1ti4QCK1wSRx7HhUoz51HdIJY8o20xyiiKqxr2ZJN1mpLdVkKBhWxQA6nGRBTGfY\naYTlHmNyu++K2Nl34IGBsl6J0IyBucFXs0G/SXaatJMV21pLKVJdwrpSxF0FEPvB\nLmYJPAkeePRCukhnpW2JUlBJUBGBZzoS0KM2ojupyTyregVAjQg1gLNMofVcQ72k\nfFrkf4Gof4wgmJChuoaVQg3AdSpjKIK46rt77bKGCRYWew1+yParWKxTD658gvQg\nfopYq8T1xbczV0SGc26fW27kQWrUQe5ugLbdJAoR3irSIQWk843ZZjrfqi9B0dNS\njSbNvJiqX3rj71TiAMvo82X+jxzeYw5ImOiq0OZE5KculTFnzPdFES8rMu1/3DoF\nmJ1Ke8EK5tTrS3EhJPBwyDy6XfgznvLNGLsg+LT9wxOBwLdkr3Y8J9dyrQ9T7Spx\n+W7WTNAcstMFS+GWLhC2\n=K8Cr\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree d27a511dee9d1226428430b192332421b0ea0992\nparent 7359e3883f9e4b0972b9d194d30527ff9ed01c6f\nauthor bbvv77 <mvc@li.cm> 1783611686 +0800\ncommitter GitHub <noreply@github.com> 1783611686 +0800\n\nUpdate build-lpac-compat-x64.yml",
+      "verified_at": "2026-07-09T15:41:27Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "d944e385aa8762b0b46d1eef55309529a1e47e71",
+    "node_id": "C_kwDOSQqFM9oAKGQ5NDRlMzg1YWE4NzYyYjBiNDZkMWVlZjU1MzA5NTI5YTFlNDdlNzE",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/d944e385aa8762b0b46d1eef55309529a1e47e71",
+    "html_url": "https://github.com/3899/SimAdmin/commit/d944e385aa8762b0b46d1eef55309529a1e47e71",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-09T16:01:00Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-09T16:01:00Z"
+    },
+    "tree": {
+      "sha": "e7b01567312156f06aede80b71555a3b3d000a1f",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/e7b01567312156f06aede80b71555a3b3d000a1f"
+    },
+    "message": "aarch64/arm64 or x86_64/amd64",
+    "parents": [
+      {
+        "sha": "29c22c914acb9cd14711090a48f0115f52d189b8",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/29c22c914acb9cd14711090a48f0115f52d189b8",
+        "html_url": "https://github.com/3899/SimAdmin/commit/29c22c914acb9cd14711090a48f0115f52d189b8"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8W8CRC1aQ7uu5UhlAAAB0oQAHzJcQlgKoYUkzSS/xmx4yL+\nmFPloF3J3/Oc075tEJr884QGr7nx4bn1LF507lffgHZdvfIKDR9HGEIRHaz5sA6j\nDzYWE26ivqAULegl7juTdMPj/UoDjrk6fqbhs67fjmjXhdlwdnXsIOJDiODwePye\nunlzfWc+BlvHb2iF7TIlR6CgppNz+A+Gq45kaDDbCdi4WjPbbAy5PeQ0JNVBGhca\nymNmUA4v6SaObWpYkR2vkOF7MQY9xyPzVjc/sy15jsBqutNzsoZojXEeQd3vTmIQ\nJJ8WPrLV/zJvSnKFUQiyDhVKTfXoCHoAcEZr7LwB6rWmyJmLnYOPfPIWB1byI2wI\nHW68x3tHenxQ7DV50eol+m0wuq1JWS4dG1LlirXOFsudEZxI7KcdqZqMS7Nq6ReY\nmnvMXjtgL4SvF+hC6jXDW8poiRWdHDNtfXO2njuU6CmXc7Vc5p7WtEZK6iT/rwxR\nHGwP7BsLUvSClkiAWYQ6ea6PxlrIINvX885031Sl1E2ZV62v9Vm0BvWY2JFIhsAA\n8vCoFY2nwESpqPelAyyX1juQsYxsVp135o6jWtglrUSRZdIzTldFyVQxP3fD+zHv\nJ00HtSzuCCZTiIFK8otapIjDETvjkEV8+pzFPV/8UP03sGpT+7+oSBQnXWZGvVqN\nAj3WV2VXBW4Z/4gKXjq/\n=LG6X\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree e7b01567312156f06aede80b71555a3b3d000a1f\nparent 29c22c914acb9cd14711090a48f0115f52d189b8\nauthor bbvv77 <mvc@li.cm> 1783612860 +0800\ncommitter GitHub <noreply@github.com> 1783612860 +0800\n\naarch64/arm64 or x86_64/amd64",
+      "verified_at": "2026-07-09T16:01:01Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+    "node_id": "C_kwDOSQqFM9oAKDFiM2Y1NzYwYTBjOWVjMWQzZWNjOTNmMGFjNTMzZmEwNzRlMjQwNDk",
+    "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+    "html_url": "https://github.com/3899/SimAdmin/commit/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+    "author": {
+      "name": "bbvv77",
+      "email": "mvc@li.cm",
+      "date": "2026-07-17T19:02:44Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-17T19:02:44Z"
+    },
+    "tree": {
+      "sha": "3708c85c6cb83f2c3f690255843e5d78acb2fcba",
+      "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/3708c85c6cb83f2c3f690255843e5d78acb2fcba"
+    },
+    "message": "Merge pull request #1 from 3899/main\n\nup",
+    "parents": [
+      {
+        "sha": "d944e385aa8762b0b46d1eef55309529a1e47e71",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/d944e385aa8762b0b46d1eef55309529a1e47e71",
+        "html_url": "https://github.com/3899/SimAdmin/commit/d944e385aa8762b0b46d1eef55309529a1e47e71"
+      },
+      {
+        "sha": "8a32bc932c831205b3ca375e6d5e1ed371942f0a",
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/8a32bc932c831205b3ca375e6d5e1ed371942f0a",
+        "html_url": "https://github.com/3899/SimAdmin/commit/8a32bc932c831205b3ca375e6d5e1ed371942f0a"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqWnxUCRC1aQ7uu5UhlAAA5aQQAEGC2QIkN2O3dZ7efSdyhb33\nXEn+vlER9qgZ/D+wk0tluCPrrF3joJemA2rDNaHH4SIHBAVgmRlbD7CLDlIPtoIu\naaF5D14YZVd60UikvL/UscIX6axAw1/yXkRLMYaKLcNf7W9akC3Wd4mrlDLdCVmr\nxaE29VdGEpRQnTmDES2mrUnKz2GLmb4hnYcire21xfG6ImbigkxwnEghJXyRjAQS\nUJ4ibP+OIirNtZ9xbKXX41gfie/8HJDJA+bBSLuLc+CzqALAxB32mlWi3A7wJAvd\nqMvSOCQcUHorpv3iUV4/pcB7X/2vEUbr1h41SQ87bVDiZtTEkGg5T43abtc+xAbe\nZVhpho9QXQ4GSQ1VIkbKT15Y3vTb+Ux1cGlOHI9nP43ka1DEdX1bAfrMiUWRBgZG\ncr/5vK2TPWh26eUNpZscsp8eS31L2kE8ZExKZdJ2xZnqLuHaEfFdXrp9rk+xNcTQ\nLg3qIh2TnSQ+SxDpDj1XQh5MK61/OUiotT6iMwIJuGhJ+Sjb/F7gC3xxGzs1uTyl\nIYJH5f/eEheR458gR02MN3XQhKkrtaT1UiXC3O7plHvLd5rSxMdaFUa/76BCz1/E\nIORdwxCHQlg6g8FpTHdj89uJvnwe395bEWUh+J9QKx3PNzkoteaWaPb07OWTrbya\nqhNPqu5IKwBS2vP/p9bk\n=dYSG\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 3708c85c6cb83f2c3f690255843e5d78acb2fcba\nparent d944e385aa8762b0b46d1eef55309529a1e47e71\nparent 8a32bc932c831205b3ca375e6d5e1ed371942f0a\nauthor bbvv77 <mvc@li.cm> 1784314964 +0800\ncommitter GitHub <noreply@github.com> 1784314964 +0800\n\nMerge pull request #1 from 3899/main\n\nup",
+      "verified_at": "2026-07-17T19:02:45Z"
+    },
+    "event": "committed"
+  },
+  {
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5404755699",
+    "html_url": "https://github.com/3899/SimAdmin/pull/30#issuecomment-5404755699",
+    "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/30",
+    "id": 5404755699,
+    "node_id": "IC_kwDOSQqFM88AAAABQiYG8w",
+    "user": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2026-08-25T03:37:09Z",
+    "updated_at": "2026-08-25T03:37:10Z",
+    "body": "深入分析该PR后，基于以下原因，我们决定暂不合并，非常感谢您的贡献！\r\n\r\n> 1、已冲突且完全过时，当前项目已经用统一 workflow 和脚本支持 aarch64/x86_64。\r\n> 2、硬编码 bbvv77/SimAdmin 外部下载地址。",
+    "author_association": "OWNER",
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5404755699/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null,
+    "event": "commented",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  },
+  {
+    "id": 29952865588,
+    "node_id": "CE_lADOSQqFM88AAAABNHv6Ac8AAAAG-VR1NA",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/29952865588",
+    "actor": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-08-25T03:37:09Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

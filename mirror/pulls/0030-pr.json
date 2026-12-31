@@ -1,0 +1,1314 @@
+{
+  "number": 30,
+  "is_pr": true,
+  "issue": {
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/30",
+    "repository_url": "https://api.github.com/repos/3899/SimAdmin",
+    "labels_url": "https://api.github.com/repos/3899/SimAdmin/issues/30/labels{/name}",
+    "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/30/comments",
+    "events_url": "https://api.github.com/repos/3899/SimAdmin/issues/30/events",
+    "html_url": "https://github.com/3899/SimAdmin/pull/30",
+    "id": 5175507457,
+    "node_id": "PR_kwDOSQqFM88AAAABAEJE6A",
+    "number": 30,
+    "title": "up",
+    "user": {
+      "login": "bbvv77",
+      "id": 8171486,
+      "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bbvv77",
+      "html_url": "https://github.com/bbvv77",
+      "followers_url": "https://api.github.com/users/bbvv77/followers",
+      "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+      "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+      "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+      "repos_url": "https://api.github.com/users/bbvv77/repos",
+      "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 1,
+    "created_at": "2026-08-17T21:19:01Z",
+    "updated_at": "2026-08-25T03:37:10Z",
+    "closed_at": "2026-08-25T03:37:09Z",
+    "assignee": null,
+    "author_association": "NONE",
+    "issue_field_values": [],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/pulls/30",
+      "html_url": "https://github.com/3899/SimAdmin/pull/30",
+      "diff_url": "https://github.com/3899/SimAdmin/pull/30.diff",
+      "patch_url": "https://github.com/3899/SimAdmin/pull/30.patch",
+      "merged_at": null
+    },
+    "body": null,
+    "closed_by": {
+      "login": "3899",
+      "id": 63538111,
+      "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/3899",
+      "html_url": "https://github.com/3899",
+      "followers_url": "https://api.github.com/users/3899/followers",
+      "following_url": "https://api.github.com/users/3899/following{/other_user}",
+      "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+      "organizations_url": "https://api.github.com/users/3899/orgs",
+      "repos_url": "https://api.github.com/users/3899/repos",
+      "events_url": "https://api.github.com/users/3899/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/3899/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/30/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/3899/SimAdmin/issues/30/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [
+    {
+      "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5404755699",
+      "html_url": "https://github.com/3899/SimAdmin/pull/30#issuecomment-5404755699",
+      "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/30",
+      "id": 5404755699,
+      "node_id": "IC_kwDOSQqFM88AAAABQiYG8w",
+      "user": {
+        "login": "3899",
+        "id": 63538111,
+        "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/3899",
+        "html_url": "https://github.com/3899",
+        "followers_url": "https://api.github.com/users/3899/followers",
+        "following_url": "https://api.github.com/users/3899/following{/other_user}",
+        "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+        "organizations_url": "https://api.github.com/users/3899/orgs",
+        "repos_url": "https://api.github.com/users/3899/repos",
+        "events_url": "https://api.github.com/users/3899/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/3899/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "created_at": "2026-08-25T03:37:09Z",
+      "updated_at": "2026-08-25T03:37:10Z",
+      "body": "深入分析该PR后，基于以下原因，我们决定暂不合并，非常感谢您的贡献！\r\n\r\n> 1、已冲突且完全过时，当前项目已经用统一 workflow 和脚本支持 aarch64/x86_64。\r\n> 2、硬编码 bbvv77/SimAdmin 外部下载地址。",
+      "author_association": "OWNER",
+      "reactions": {
+        "url": "https://api.github.com/repos/3899/SimAdmin/issues/comments/5404755699/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ],
+  "pull": {
+    "url": "https://api.github.com/repos/3899/SimAdmin/pulls/30",
+    "id": 4299310312,
+    "node_id": "PR_kwDOSQqFM88AAAABAEJE6A",
+    "html_url": "https://github.com/3899/SimAdmin/pull/30",
+    "diff_url": "https://github.com/3899/SimAdmin/pull/30.diff",
+    "patch_url": "https://github.com/3899/SimAdmin/pull/30.patch",
+    "issue_url": "https://api.github.com/repos/3899/SimAdmin/issues/30",
+    "commits_url": "https://api.github.com/repos/3899/SimAdmin/pulls/30/commits",
+    "review_comments_url": "https://api.github.com/repos/3899/SimAdmin/pulls/30/comments",
+    "review_comment_url": "https://api.github.com/repos/3899/SimAdmin/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/3899/SimAdmin/issues/30/comments",
+    "statuses_url": "https://api.github.com/repos/3899/SimAdmin/statuses/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+    "number": 30,
+    "state": "closed",
+    "locked": false,
+    "title": "up",
+    "user": {
+      "login": "bbvv77",
+      "id": 8171486,
+      "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bbvv77",
+      "html_url": "https://github.com/bbvv77",
+      "followers_url": "https://api.github.com/users/bbvv77/followers",
+      "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+      "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+      "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+      "repos_url": "https://api.github.com/users/bbvv77/repos",
+      "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": null,
+    "labels": [],
+    "milestone": null,
+    "active_lock_reason": null,
+    "created_at": "2026-08-17T21:19:01Z",
+    "updated_at": "2026-08-25T03:37:10Z",
+    "closed_at": "2026-08-25T03:37:09Z",
+    "merged_at": null,
+    "merge_commit_sha": null,
+    "assignee": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "head": {
+      "label": "bbvv77:main",
+      "ref": "main",
+      "repo": null,
+      "sha": "1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "user": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "base": {
+      "label": "3899:main",
+      "ref": "main",
+      "repo": {
+        "id": 1225426227,
+        "node_id": "R_kgDOSQqFMw",
+        "name": "SimAdmin",
+        "full_name": "3899/SimAdmin",
+        "owner": {
+          "login": "3899",
+          "id": 63538111,
+          "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/3899",
+          "html_url": "https://github.com/3899",
+          "followers_url": "https://api.github.com/users/3899/followers",
+          "following_url": "https://api.github.com/users/3899/following{/other_user}",
+          "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+          "organizations_url": "https://api.github.com/users/3899/orgs",
+          "repos_url": "https://api.github.com/users/3899/repos",
+          "events_url": "https://api.github.com/users/3899/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/3899/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "description": "🎉 面向Debian蜂窝CPE、随身WiFi、软路由类设备的 SIM/eSIM、蜂窝网络、短信、DDNS和系统状态管理系统。",
+        "homepage": "https://github.com/3899/SimAdminHub",
+        "language": "Rust",
+        "visibility": "public",
+        "is_template": false,
+        "topics": [],
+        "forks_count": 311,
+        "forks": 311,
+        "stargazers_count": 915,
+        "watchers_count": 915,
+        "watchers": 915,
+        "open_issues_count": 5,
+        "open_issues": 5,
+        "size": 24618,
+        "default_branch": "main",
+        "has_issues": true,
+        "has_projects": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_downloads": false,
+        "has_discussions": false,
+        "has_pull_requests": true,
+        "pushed_at": "2026-11-19T06:38:21Z",
+        "created_at": "2026-04-30T09:08:07Z",
+        "updated_at": "2026-12-29T17:50:39Z",
+        "allow_forking": true,
+        "web_commit_signoff_required": false,
+        "pull_request_creation_policy": "all",
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "spdx_id": "GPL-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin",
+        "html_url": "https://github.com/3899/SimAdmin",
+        "archive_url": "https://api.github.com/repos/3899/SimAdmin/{archive_format}{/ref}",
+        "assignees_url": "https://api.github.com/repos/3899/SimAdmin/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/3899/SimAdmin/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/3899/SimAdmin/branches{/branch}",
+        "collaborators_url": "https://api.github.com/repos/3899/SimAdmin/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/3899/SimAdmin/comments{/number}",
+        "commits_url": "https://api.github.com/repos/3899/SimAdmin/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/3899/SimAdmin/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/3899/SimAdmin/contributors",
+        "deployments_url": "https://api.github.com/repos/3899/SimAdmin/deployments",
+        "downloads_url": "https://api.github.com/repos/3899/SimAdmin/downloads",
+        "events_url": "https://api.github.com/repos/3899/SimAdmin/events",
+        "forks_url": "https://api.github.com/repos/3899/SimAdmin/forks",
+        "git_commits_url": "https://api.github.com/repos/3899/SimAdmin/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/3899/SimAdmin/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/3899/SimAdmin/git/tags{/sha}",
+        "git_url": "git://github.com/3899/SimAdmin.git",
+        "issue_comment_url": "https://api.github.com/repos/3899/SimAdmin/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/3899/SimAdmin/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/3899/SimAdmin/issues{/number}",
+        "keys_url": "https://api.github.com/repos/3899/SimAdmin/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/3899/SimAdmin/labels{/name}",
+        "languages_url": "https://api.github.com/repos/3899/SimAdmin/languages",
+        "merges_url": "https://api.github.com/repos/3899/SimAdmin/merges",
+        "milestones_url": "https://api.github.com/repos/3899/SimAdmin/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/3899/SimAdmin/notifications{?since,all,participating}",
+        "pulls_url": "https://api.github.com/repos/3899/SimAdmin/pulls{/number}",
+        "releases_url": "https://api.github.com/repos/3899/SimAdmin/releases{/id}",
+        "ssh_url": "git@github.com:3899/SimAdmin.git",
+        "stargazers_url": "https://api.github.com/repos/3899/SimAdmin/stargazers",
+        "statuses_url": "https://api.github.com/repos/3899/SimAdmin/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/3899/SimAdmin/subscribers",
+        "subscription_url": "https://api.github.com/repos/3899/SimAdmin/subscription",
+        "tags_url": "https://api.github.com/repos/3899/SimAdmin/tags",
+        "teams_url": "https://api.github.com/repos/3899/SimAdmin/teams",
+        "trees_url": "https://api.github.com/repos/3899/SimAdmin/git/trees{/sha}",
+        "clone_url": "https://github.com/3899/SimAdmin.git",
+        "mirror_url": null,
+        "hooks_url": "https://api.github.com/repos/3899/SimAdmin/hooks",
+        "svn_url": "https://github.com/3899/SimAdmin"
+      },
+      "sha": "fb43196e59947060509c87485af7006a6e37519e",
+      "user": {
+        "login": "3899",
+        "id": 63538111,
+        "node_id": "MDQ6VXNlcjYzNTM4MTEx",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63538111?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/3899",
+        "html_url": "https://github.com/3899",
+        "followers_url": "https://api.github.com/users/3899/followers",
+        "following_url": "https://api.github.com/users/3899/following{/other_user}",
+        "gists_url": "https://api.github.com/users/3899/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/3899/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/3899/subscriptions",
+        "organizations_url": "https://api.github.com/users/3899/orgs",
+        "repos_url": "https://api.github.com/users/3899/repos",
+        "events_url": "https://api.github.com/users/3899/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/3899/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "_links": {
+      "comments": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/issues/30/comments"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/30/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/statuses/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049"
+      },
+      "html": {
+        "href": "https://github.com/3899/SimAdmin/pull/30"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/issues/30"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/30/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/comments{/number}"
+      },
+      "self": {
+        "href": "https://api.github.com/repos/3899/SimAdmin/pulls/30"
+      }
+    },
+    "author_association": "NONE",
+    "auto_merge": null,
+    "draft": false,
+    "merged": false,
+    "mergeable": false,
+    "rebaseable": false,
+    "mergeable_state": "dirty",
+    "merged_by": null,
+    "comments": 1,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 10,
+    "additions": 1232,
+    "deletions": 6,
+    "changed_files": 7
+  },
+  "reviews": [],
+  "review_comments": [],
+  "files": [
+    {
+      "sha": "f88ee4fd0733701c326060e0cee9bfb667f71a8c",
+      "filename": ".github/workflows/build-lpac-compat-x64.yml",
+      "status": "added",
+      "additions": 207,
+      "deletions": 0,
+      "changes": 207,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/.github%2Fworkflows%2Fbuild-lpac-compat-x64.yml",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/.github%2Fworkflows%2Fbuild-lpac-compat-x64.yml",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/.github%2Fworkflows%2Fbuild-lpac-compat-x64.yml?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -0,0 +1,207 @@\n+name: Build-Lpac-Compat-X64\n+\n+# 从 lpac 官方源码编译兼容老版本 glibc (2.31) 的 x86_64 二进制。\n+# 产物上传到 GitHub Release (固定标签为 lpac)，供安装脚本和后端一键修复功能使用。\n+\n+on:\n+  schedule:\n+    # 每天凌晨 0:00 自动检查官方是否有更新\n+    - cron: '0 0 5,20 * *'\n+  workflow_dispatch:\n+    inputs:\n+      lpac_ref:\n+        description: '手动指定官方构建的分支或 Tag (例如: v2.3.0, main)'\n+        required: false\n+        type: string\n+        default: ''\n+\n+permissions:\n+  contents: write\n+\n+jobs:\n+  build-lpac-compat-x64:\n+    name: Build lpac (glibc 2.31, x86_64)\n+    runs-on: ubuntu-24.04\n+\n+    steps:\n+      - name: Checkout SimAdmin (for workflow context)\n+        uses: actions/checkout@v4\n+\n+      - name: Check for lpac updates\n+        id: check\n+        run: |\n+          OFFICIAL_TAG=$(curl -s https://api.github.com/repos/estkme-group/lpac/releases/latest | jq -r .tag_name)\n+          echo \"Official latest lpac tag: $OFFICIAL_TAG\"\n+\n+          MANUAL_REF=\"${{ github.event.inputs.lpac_ref }}\"\n+          if [ -n \"$MANUAL_REF\" ]; then\n+            echo \"Using manually specified ref: $MANUAL_REF\"\n+            echo \"should_build=true\" >> $GITHUB_OUTPUT\n+            echo \"lpac_ref=$MANUAL_REF\" >> $GITHUB_OUTPUT\n+            exit 0\n+          fi\n+\n+          OUR_MANIFEST=$(curl -sL -f https://github.com/bbvv77/SimAdmin/releases/download/lpac/lpac-x64.json || echo \"{}\")\n+          OUR_TAG=$(echo \"$OUR_MANIFEST\" | jq -r '.version // empty' || echo \"\")\n+          echo \"Our current compiled lpac tag: $OUR_TAG\"\n+\n+          if [ \"$OFFICIAL_TAG\" = \"$OUR_TAG\" ] && [ -n \"$OUR_TAG\" ]; then\n+            echo \"No new updates found. Skipping build.\"\n+            echo \"should_build=false\" >> $GITHUB_OUTPUT\n+          else\n+            echo \"New version detected ($OFFICIAL_TAG) or our release is missing. Building...\"\n+            echo \"should_build=true\" >> $GITHUB_OUTPUT\n+            echo \"lpac_ref=$OFFICIAL_TAG\" >> $GITHUB_OUTPUT\n+          fi\n+\n+      - name: Build lpac inside Debian 11 container\n+        if: steps.check.outputs.should_build == 'true'\n+        run: |\n+          mkdir -p release\n+          docker run --rm \\\n+            --platform linux/amd64 \\\n+            -v \"$GITHUB_WORKSPACE/release:/output\" \\\n+            debian:11 bash -c '\n+              set -eux\n+\n+              apt-get update\n+              apt-get install -y --no-install-recommends \\\n+                build-essential cmake git ca-certificates zip \\\n+                pkg-config python3 python3-pip ninja-build \\\n+                libcurl4-openssl-dev libglib2.0-dev \\\n+                libpcsclite-dev libgudev-1.0-dev libglib2.0-doc \\\n+                libudev-dev udev\n+\n+              pip3 install meson\n+\n+              echo \">>> Building libqmi from source...\"\n+              git clone --depth 1 --branch 1.36.0 https://gitlab.freedesktop.org/mobile-broadband/libqmi.git /libqmi-src\n+              cd /libqmi-src\n+              meson setup build \\\n+                --prefix=/usr/local \\\n+                --libdir=lib \\\n+                --buildtype=release \\\n+                -Dcollection=full \\\n+                -Dmbim_qmux=false \\\n+                -Dqrtr=false \\\n+                -Dintrospection=false \\\n+                -Dman=false \\\n+                -Dbash_completion=false \\\n+                -Dqmi_username=root\n+              ninja -C build\n+              ninja -C build install\n+              ldconfig\n+              echo \">>> libqmi installed: $(pkg-config --modversion qmi-glib)\"\n+\n+              echo \">>> Building lpac...\"\n+              git clone --depth 1 --branch \"$0\" https://github.com/estkme-group/lpac /lpac\n+              cd /lpac\n+\n+              RESOLVED_VER=$(git describe --tags --always || git rev-parse --short HEAD || echo \"$0\")\n+              echo \"$RESOLVED_VER\" > /output/resolved_version.txt\n+\n+              mkdir build && cd build\n+              cmake .. \\\n+                -DCMAKE_BUILD_TYPE=Release \\\n+                -DSTANDALONE_MODE=ON \\\n+                -DLPAC_WITH_APDU_PCSC=OFF \\\n+                -DLPAC_WITH_APDU_AT=ON \\\n+                -DLPAC_WITH_APDU_QMI=ON\n+              make -j$(nproc)\n+\n+              DESTDIR=/tmp/lpac-install cmake --install .\n+\n+              BUNDLE_ROOT=\"/tmp/lpac-bundle\"\n+              mkdir -p \"$BUNDLE_ROOT\"\n+\n+              LPAC_BIN=$(find /tmp/lpac-install -name lpac -type f | head -1)\n+              if [ -z \"$LPAC_BIN\" ] || [ ! -f \"$LPAC_BIN\" ]; then\n+                echo \"ERROR: lpac binary not found in /tmp/lpac-install\"\n+                ls -laR /tmp/lpac-install/ || true\n+                exit 1\n+              fi\n+              cp \"$LPAC_BIN\" \"$BUNDLE_ROOT/lpac\"\n+              chmod 755 \"$BUNDLE_ROOT/lpac\"\n+\n+              mkdir -p \"$BUNDLE_ROOT/lib\"\n+              QMI_SO=$(find /usr/local/lib -name \"libqmi-glib.so.*.*.*\" -type f | head -1)\n+              if [ -n \"$QMI_SO\" ]; then\n+                cp -L \"$QMI_SO\" \"$BUNDLE_ROOT/lib/\"\n+                QMI_BASENAME=$(basename \"$QMI_SO\")\n+                ln -sf \"$QMI_BASENAME\" \"$BUNDLE_ROOT/lib/libqmi-glib.so.5\"\n+                ln -sf \"$QMI_BASENAME\" \"$BUNDLE_ROOT/lib/libqmi-glib.so\"\n+              fi\n+\n+              echo \"=== Bundle contents ===\"\n+              ls -laR \"$BUNDLE_ROOT\"\n+              ldd \"$BUNDLE_ROOT/lpac\" || true\n+\n+              cd \"$BUNDLE_ROOT\"\n+              zip -r /output/lpac-linux-x86_64-glibc2.31.zip .\n+\n+              chmod -R 777 /output\n+              echo \"✅ Build complete\"\n+            ' \"${{ steps.check.outputs.lpac_ref }}\"\n+\n+      - name: Verify output\n+        if: steps.check.outputs.should_build == 'true'\n+        run: |\n+          ls -lh release/\n+          file release/lpac-linux-x86_64-glibc2.31.zip\n+\n+      - name: Resolve version info\n+        id: resolve_ver\n+        if: steps.check.outputs.should_build == 'true'\n+        run: |\n+          LPAC_VER=$(cat release/resolved_version.txt)\n+          echo \"lpac_ver=$LPAC_VER\" >> $GITHUB_OUTPUT\n+\n+      - name: Generate lpac-x64.json manifest\n+        if: steps.check.outputs.should_build == 'true'\n+        run: |\n+          cat > release/lpac-x64.json << MANIFEST\n+          {\n+            \"version\": \"${{ steps.resolve_ver.outputs.lpac_ver }}\",\n+            \"assets\": [\n+              {\n+                \"name\": \"lpac-linux-x86_64-glibc2.31.zip\",\n+                \"arch\": \"x86_64\",\n+                \"glibc\": \"2.31\",\n+                \"description\": \"lpac for x86_64 built against glibc 2.31 (Debian 11)\"\n+              }\n+            ]\n+          }\n+          MANIFEST\n+\n+      - name: Upload to SimAdmin Release\n+        if: steps.check.outputs.should_build == 'true'\n+        uses: softprops/action-gh-release@v2\n+        with:\n+          tag_name: lpac\n+          name: eSIM lpac Compatibility Assets\n+          body: |\n+            eSIM lpac compatibility assets for legacy device environments:\n+            * **lpac Source**: `estkme-group/lpac@${{ steps.resolve_ver.outputs.lpac_ver }}`\n+            * **Glibc version**: `2.31` (Debian 11)\n+            * **Architecture**: `aarch64` (ARM64) | `x86_64` (AMD64)\n+          draft: false\n+          prerelease: true\n+          make_latest: false\n+          files: |\n+            release/lpac-linux-x86_64-glibc2.31.zip\n+            release/lpac-x64.json\n+          overwrite_files: true\n+        env:\n+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n+\n+      - name: Summary\n+        if: steps.check.outputs.should_build == 'true'\n+        run: |\n+          echo \"## 🎉 lpac compat build complete (x86_64)\" >> $GITHUB_STEP_SUMMARY\n+          echo \"\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| Item | Value |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"|------|-------|\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| lpac source | estkme-group/lpac@${{ steps.resolve_ver.outputs.lpac_ver }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| Target glibc | 2.31 (Debian 11) |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| Architecture | x86_64 (AMD64) |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| Attached to Release | lpac |\" >> $GITHUB_STEP_SUMMARY"
+    },
+    {
+      "sha": "6df77fbd888c7dc367a909fce85961bed4bb04bd",
+      "filename": ".github/workflows/build-lpac-compat.yml",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/.github%2Fworkflows%2Fbuild-lpac-compat.yml",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/.github%2Fworkflows%2Fbuild-lpac-compat.yml",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/.github%2Fworkflows%2Fbuild-lpac-compat.yml?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -44,7 +44,7 @@ jobs:\n           fi\n           \n           # 3. 读取我们当前打包的版本 (从我们仓库 releases/download/lpac/lpac.json)\n-          OUR_MANIFEST=$(curl -sL -f https://github.com/3899/SimAdmin/releases/download/lpac/lpac.json || echo \"{}\")\n+          OUR_MANIFEST=$(curl -sL -f https://github.com/bbvv77/SimAdmin/releases/download/lpac/lpac.json || echo \"{}\")\n           OUR_TAG=$(echo \"$OUR_MANIFEST\" | jq -r '.version // empty' || echo \"\")\n           echo \"Our current compiled lpac tag: $OUR_TAG\"\n           "
+    },
+    {
+      "sha": "c7d5008b5ce6149a066643d822c40269a9406d35",
+      "filename": ".github/workflows/build-ota-package-x64.yml",
+      "status": "added",
+      "additions": 348,
+      "deletions": 0,
+      "changes": 348,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/.github%2Fworkflows%2Fbuild-ota-package-x64.yml",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/.github%2Fworkflows%2Fbuild-ota-package-x64.yml",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/.github%2Fworkflows%2Fbuild-ota-package-x64.yml?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -0,0 +1,348 @@\n+name: Build-OTA-Package-X64\n+\n+on:\n+  workflow_dispatch:\n+    inputs:\n+      version:\n+        description: '版本号（例如：1.0.0）'\n+        required: false\n+        type: string\n+        default: 'auto'\n+      use_upx:\n+        description: 'build with upx'\n+        required: false\n+        type: boolean\n+        default: true\n+      release_type:\n+        description: '发布类型（Release type）'\n+        required: true\n+        type: choice\n+        default: '最新正式版（latest release）'\n+        options:\n+          - '最新正式版（latest release）'\n+          - '预发布版（pre-release）'\n+\n+env:\n+  CARGO_TERM_COLOR: always\n+  RUST_BACKTRACE: 1\n+\n+permissions:\n+  contents: write\n+\n+jobs:\n+  build-ota-x64:\n+    name: Build OTA Package (x86_64)\n+    runs-on: ubuntu-24.04\n+\n+    steps:\n+      - name: Checkout repository\n+        uses: actions/checkout@v4\n+        with:\n+          fetch-depth: 0\n+\n+      - name: Read VERSION\n+        id: version\n+        env:\n+          INPUT_VERSION: ${{ inputs.version }}\n+        run: |\n+          CURRENT_VERSION=$(cat VERSION | tr -d '[:space:]')\n+          VERSION=$(echo \"$INPUT_VERSION\" | tr -d '[:space:]')\n+\n+          if [ -z \"$VERSION\" ] || [ \"$VERSION\" = \"auto\" ]; then\n+            VERSION=\"$CURRENT_VERSION\"\n+            SOURCE=\"VERSION file\"\n+          else\n+            SOURCE=\"workflow input\"\n+          fi\n+\n+          if [ -z \"$VERSION\" ]; then\n+            echo \"❌ 错误: 版本号不能为空\"\n+            exit 1\n+          fi\n+\n+          if ! echo \"$VERSION\" | grep -Eq '^[0-9]+(\\.[0-9]+){1,3}([-.][0-9A-Za-z]+)*$'; then\n+            echo \"❌ 错误: 版本号格式不合法: $VERSION\"\n+            echo \"示例: 1.0.0, 1.0.0-beta.1\"\n+            exit 1\n+          fi\n+\n+          echo \"version=$VERSION\" >> $GITHUB_OUTPUT\n+          echo \"current_version=$CURRENT_VERSION\" >> $GITHUB_OUTPUT\n+          echo \"version_source=$SOURCE\" >> $GITHUB_OUTPUT\n+          echo \"📦 当前 VERSION 文件版本: $CURRENT_VERSION\"\n+          echo \"📦 本次打包版本号: $VERSION ($SOURCE)\"\n+\n+      # ==================== 安装 Rust 工具链 ====================\n+      - name: Install Rust toolchain\n+        uses: dtolnay/rust-toolchain@stable\n+        with:\n+          targets: x86_64-unknown-linux-musl\n+\n+      # ==================== 安装编译工具链 ====================\n+      - name: Install build toolchain\n+        run: |\n+          sudo apt-get update\n+          sudo apt-get install -y musl-tools\n+          musl-gcc --version\n+\n+      # ==================== 安装 UPX (可选) ====================\n+      - name: Install UPX\n+        if: inputs.use_upx == true\n+        run: |\n+          sudo apt-get install -y upx-ucl\n+          upx --version\n+\n+      # ==================== 缓存 Rust 依赖 ====================\n+      - name: Cache Rust dependencies\n+        uses: actions/cache@v4\n+        with:\n+          path: |\n+            ~/.cargo/bin/\n+            ~/.cargo/registry/index/\n+            ~/.cargo/registry/cache/\n+            ~/.cargo/git/db/\n+            backend/target/\n+          key: ${{ runner.os }}-x64-musl-cargo-${{ hashFiles('**/Cargo.lock') }}\n+          restore-keys: |\n+            ${{ runner.os }}-x64-musl-cargo-\n+\n+      # ==================== 同步版本号 ====================\n+      - name: Sync version numbers\n+        run: |\n+          VERSION=\"${{ steps.version.outputs.version }}\"\n+          echo \"同步版本号: $VERSION\"\n+\n+          printf \"%s\\n\" \"$VERSION\" > VERSION\n+\n+          sed -i \"s/^version = \\\"[^\\\"]*\\\"/version = \\\"$VERSION\\\"/\" backend/Cargo.toml\n+\n+          sed -i \"s/\\\"version\\\": \\\"[^\\\"]*\\\"/\\\"version\\\": \\\"$VERSION\\\"/\" frontend/package.json\n+\n+          echo \"✅ 版本号同步完成\"\n+\n+      # ==================== 构建后端 ====================\n+      - name: Build backend (x86_64-unknown-linux-musl)\n+        working-directory: backend\n+        run: |\n+          echo \"🦀 构建后端 (x86_64-unknown-linux-musl)...\"\n+\n+          export CC_x86_64_unknown_linux_musl=musl-gcc\n+          export CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER=musl-gcc\n+          export SQLITE3_STATIC=1\n+          export LIBSQLITE3_SYS_USE_PKG_CONFIG=0\n+\n+          cargo build --release --target x86_64-unknown-linux-musl\n+\n+          BINARY_PATH=\"target/x86_64-unknown-linux-musl/release/simadmin\"\n+\n+          echo \"✅ 后端构建完成！\"\n+          ls -lh \"$BINARY_PATH\"\n+          file \"$BINARY_PATH\"\n+\n+      # ==================== UPX 压缩 (可选) ====================\n+      - name: Compress binary with UPX\n+        if: inputs.use_upx == true\n+        run: |\n+          BINARY_PATH=\"backend/target/x86_64-unknown-linux-musl/release/simadmin\"\n+\n+          echo \"🗜️  UPX 压缩中...\"\n+          BEFORE_SIZE=$(stat -c%s \"$BINARY_PATH\")\n+\n+          upx --best --lzma \"$BINARY_PATH\"\n+\n+          AFTER_SIZE=$(stat -c%s \"$BINARY_PATH\")\n+          RATIO=$(echo \"scale=1; 100 - ($AFTER_SIZE * 100 / $BEFORE_SIZE)\" | bc)\n+\n+          echo \"✅ 压缩完成！节省: ${RATIO}%\"\n+          ls -lh \"$BINARY_PATH\"\n+\n+      # ==================== 设置 Node.js 环境 ====================\n+      - name: Setup Node.js\n+        uses: actions/setup-node@v4\n+        with:\n+          node-version: '24'\n+\n+      - name: Setup pnpm\n+        uses: pnpm/action-setup@v4\n+        with:\n+          version: 9\n+\n+      - name: Get pnpm store directory\n+        shell: bash\n+        run: |\n+          echo \"STORE_PATH=$(pnpm store path --silent)\" >> $GITHUB_ENV\n+\n+      - name: Cache pnpm store\n+        uses: actions/cache@v4\n+        with:\n+          path: ${{ env.STORE_PATH }}\n+          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}\n+          restore-keys: |\n+            ${{ runner.os }}-pnpm-store-\n+\n+      # ==================== 构建前端 ====================\n+      - name: Build frontend\n+        working-directory: frontend\n+        run: |\n+          echo \"🎨 构建前端...\"\n+          pnpm install --frozen-lockfile\n+          pnpm run build\n+\n+          echo \"✅ 前端构建完成！\"\n+          ls -lh dist/\n+\n+      # ==================== 打包 OTA ====================\n+      - name: Package OTA\n+        run: |\n+          echo \"==========================================\"\n+          echo \"  生成 OTA 更新包 (x86_64)\"\n+          echo \"==========================================\"\n+          echo \"\"\n+\n+          VERSION=\"${{ steps.version.outputs.version }}\"\n+          COMMIT=$(git rev-parse --short HEAD)\n+          BUILD_TIME=$(TZ=Asia/Shanghai date +\"%Y-%m-%dT%H:%M:%S+08:00\")\n+          ARCH=\"x86_64-unknown-linux-musl\"\n+\n+          BINARY_PATH=\"backend/target/x86_64-unknown-linux-musl/release/simadmin\"\n+          FRONTEND_DIR=\"frontend/dist\"\n+\n+          if [ ! -f \"$BINARY_PATH\" ]; then\n+            echo \"❌ 错误: 后端二进制不存在\"\n+            exit 1\n+          fi\n+\n+          if [ ! -d \"$FRONTEND_DIR\" ]; then\n+            echo \"❌ 错误: 前端构建产物不存在\"\n+            exit 1\n+          fi\n+\n+          OTA_TMP=$(mktemp -d)\n+\n+          echo \"📦 版本: $VERSION\"\n+          echo \"📝 Commit: $COMMIT\"\n+          echo \"🕐 构建时间: $BUILD_TIME\"\n+          echo \"📍 架构: $ARCH\"\n+          echo \"\"\n+\n+          echo \"📋 复制后端二进制...\"\n+          cp \"$BINARY_PATH\" \"$OTA_TMP/simadmin\"\n+          chmod 755 \"$OTA_TMP/simadmin\"\n+\n+          BINARY_MD5=$(md5sum \"$OTA_TMP/simadmin\" | cut -d' ' -f1)\n+          echo \"   MD5: $BINARY_MD5\"\n+\n+          echo \"📋 复制前端文件...\"\n+          mkdir -p \"$OTA_TMP/www\"\n+          cp -r \"$FRONTEND_DIR\"/* \"$OTA_TMP/www/\"\n+\n+          echo \"📋 计算前端 MD5...\"\n+          FRONTEND_MD5=$(find \"$OTA_TMP/www\" -type f -exec md5sum {} \\; | cut -d' ' -f1 | sort | md5sum | cut -d' ' -f1)\n+          echo \"   MD5: $FRONTEND_MD5\"\n+\n+          echo \"📋 生成 meta.json...\"\n+          cat > \"$OTA_TMP/meta.json\" << EOF\n+          {\n+              \"version\": \"$VERSION\",\n+              \"commit\": \"$COMMIT\",\n+              \"build_time\": \"$BUILD_TIME\",\n+              \"binary_md5\": \"$BINARY_MD5\",\n+              \"frontend_md5\": \"$FRONTEND_MD5\",\n+              \"arch\": \"$ARCH\"\n+          }\n+          EOF\n+\n+          cat \"$OTA_TMP/meta.json\"\n+          echo \"\"\n+\n+          mkdir -p release\n+\n+          OTA_FILE=\"release/simadmin-x64.tar.gz\"\n+          echo \"📦 打包 OTA 更新包...\"\n+          cd \"$OTA_TMP\"\n+          tar -czf \"$GITHUB_WORKSPACE/$OTA_FILE\" meta.json simadmin www\n+          cd \"$GITHUB_WORKSPACE\"\n+\n+          echo \"\"\n+          echo \"==========================================\"\n+          echo \"✅ OTA 更新包打包完成！\"\n+          echo \"==========================================\"\n+          echo \"\"\n+          echo \"📍 输出文件: $OTA_FILE\"\n+          ls -lh \"$OTA_FILE\"\n+          echo \"\"\n+          echo \"📋 包内容:\"\n+          tar -tzf \"$OTA_FILE\" | head -20\n+          echo \"\"\n+\n+          OTA_MD5=$(md5sum \"$OTA_FILE\" | cut -d' ' -f1)\n+          OTA_SHA256=$(sha256sum \"$OTA_FILE\" | cut -d' ' -f1)\n+          echo \"📝 OTA 包 MD5: $OTA_MD5\"\n+          echo \"📝 OTA 包 SHA-256: $OTA_SHA256\"\n+          echo \"\"\n+\n+          echo \"ota_file=$OTA_FILE\" >> $GITHUB_OUTPUT\n+          echo \"ota_md5=$OTA_MD5\" >> $GITHUB_OUTPUT\n+          echo \"ota_sha256=$OTA_SHA256\" >> $GITHUB_OUTPUT\n+          echo \"build_time=$BUILD_TIME\" >> $GITHUB_OUTPUT\n+        id: package\n+\n+      # ==================== 发布 OTA 包为 Release Asset ====================\n+      - name: Publish OTA package\n+        uses: softprops/action-gh-release@v2\n+        with:\n+          tag_name: v${{ steps.version.outputs.version }}\n+          name: SimAdmin_v${{ steps.version.outputs.version }}\n+          files: |\n+            release/simadmin-x64.tar.gz\n+          overwrite_files: true\n+          generate_release_notes: true\n+          body: |\n+            ## OTA 更新包 (x86_64)\n+\n+            ### 版本信息\n+\n+            - **版本**: ${{ steps.version.outputs.version }}\n+            - **架构**: x86_64-unknown-linux-musl (AMD64)\n+            - **Commit**: ${{ github.sha }}\n+            - **构建时间**: ${{ steps.package.outputs.build_time }}\n+            - **发布类型**: ${{ inputs.release_type }}\n+            - **文件名**: `simadmin-x64.tar.gz`\n+            - **MD5**: `${{ steps.package.outputs.ota_md5 }}`\n+            - **SHA-256**: `${{ steps.package.outputs.ota_sha256 }}`\n+\n+            ### 安装说明\n+\n+            ```bash\n+            # 上传 OTA 包到设备\n+            curl -X POST http://IP:3000/api/ota/upload \\\n+              -F \"file=@simadmin-x64.tar.gz\"\n+\n+            # 开始 OTA 更新\n+            curl -X POST http://IP:3000/api/ota/apply\n+            ```\n+          draft: false\n+          prerelease: ${{ inputs.release_type == '预发布版（pre-release）' }}\n+          make_latest: ${{ inputs.release_type == '最新正式版（latest release）' }}\n+        env:\n+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n+\n+      # ==================== 构建摘要 ====================\n+      - name: Build Summary\n+        run: |\n+          echo \"## 🎉 OTA 包构建完成 (x86_64)\" >> $GITHUB_STEP_SUMMARY\n+          echo \"\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| 项目 | 值 |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"|------|-----|\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| VERSION 文件版本 | ${{ steps.version.outputs.current_version }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| 版本 | ${{ steps.version.outputs.version }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| 版本来源 | ${{ steps.version.outputs.version_source }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| 发布类型 | ${{ inputs.release_type }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| Commit | ${{ github.sha }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| 架构 | x86_64-unknown-linux-musl (AMD64) |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"| UPX 压缩 | ${{ inputs.use_upx }} |\" >> $GITHUB_STEP_SUMMARY\n+          echo \"\" >> $GITHUB_STEP_SUMMARY\n+          echo \"### 📦 产物\" >> $GITHUB_STEP_SUMMARY\n+          echo \"- \\`${{ steps.package.outputs.ota_file }}\\`\" >> $GITHUB_STEP_SUMMARY\n+          echo \"- MD5: \\`${{ steps.package.outputs.ota_md5 }}\\`\" >> $GITHUB_STEP_SUMMARY\n+          echo \"- SHA-256: \\`${{ steps.package.outputs.ota_sha256 }}\\`\" >> $GITHUB_STEP_SUMMARY"
+    },
+    {
+      "sha": "74b06d0249febe4c430865bc6a47c382ba8004bc",
+      "filename": "install_latest.sh",
+      "status": "modified",
+      "additions": 29,
+      "deletions": 5,
+      "changes": 34,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/install_latest.sh",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/install_latest.sh",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/install_latest.sh?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -2,7 +2,7 @@\n \n set -eu\n \n-REPO=\"${REPO:-3899/SimAdmin}\"\n+REPO=\"${REPO:-bbvv77/SimAdmin}\"\n INSTALL_DIR=\"${INSTALL_DIR:-/opt/simadmin}\"\n SERVICE_NAME=\"${SERVICE_NAME:-simadmin}\"\n VERSION=\"${VERSION:-latest}\"\n@@ -18,7 +18,7 @@ SIMADMIN_INSTALL_LPAC=\"${SIMADMIN_INSTALL_LPAC:-1}\"\n LPAC_REPO=\"${LPAC_REPO:-estkme-group/lpac}\"\n LPAC_RELEASE_BASE_URL=\"${LPAC_RELEASE_BASE_URL:-https://github.com/${LPAC_REPO}/releases/latest/download}\"\n LPAC_LATEST_RELEASE_URL=\"${LPAC_LATEST_RELEASE_URL:-https://github.com/${LPAC_REPO}/releases/latest}\"\n-LPAC_COMPAT_RELEASE_BASE_URL=\"${LPAC_COMPAT_RELEASE_BASE_URL:-https://github.com/3899/SimAdmin/releases/download/lpac}\"\n+LPAC_COMPAT_RELEASE_BASE_URL=\"${LPAC_COMPAT_RELEASE_BASE_URL:-https://github.com/bbvv77/SimAdmin/releases/download/lpac}\"\n LPAC_COMPAT_MANIFEST_NAME=\"${LPAC_COMPAT_MANIFEST_NAME:-lpac.json}\"\n LPAC_TARGET_ARCH=\"${LPAC_TARGET_ARCH:-}\"\n LPAC_TARGET_VERSION=\"${LPAC_TARGET_VERSION:-}\"\n@@ -97,6 +97,28 @@ read_with_proxies() {\n   return 1\n }\n \n+detect_device_arch() {\n+  case \"$(uname -m)\" in\n+    x86_64|amd64)   printf 'x86_64'   ;;\n+    aarch64|arm64)  printf 'aarch64'  ;;\n+    *)              printf 'unknown'  ;;\n+  esac\n+}\n+\n+resolve_asset_name() {\n+  if [ -n \"$ASSET_NAME\" ]; then\n+    printf '%s\\n' \"$ASSET_NAME\"\n+    return 0\n+  fi\n+\n+  arch=\"$(detect_device_arch)\"\n+  case \"$arch\" in\n+    x86_64)   printf 'simadmin-x64.tar.gz'  ;;\n+    aarch64)  printf 'simadmin.tar.gz'      ;;\n+    *)        printf 'simadmin.tar.gz'      ;;\n+  esac\n+}\n+\n version_to_tag() {\n   case \"$1\" in\n     v*) printf '%s\\n' \"$1\" ;;\n@@ -106,7 +128,8 @@ version_to_tag() {\n \n asset_url_from_tag() {\n   tag=\"$1\"\n-  printf 'https://github.com/%s/releases/download/%s/simadmin.tar.gz\\n' \"$REPO\" \"$tag\"\n+  asset_name=\"$(resolve_asset_name)\"\n+  printf 'https://github.com/%s/releases/download/%s/%s\\n' \"$REPO\" \"$tag\" \"$asset_name\"\n }\n \n repo_version() {\n@@ -123,8 +146,9 @@ resolve_asset_url() {\n     return 0\n   fi\n \n+  asset_name=\"$(resolve_asset_name)\"\n   if [ \"$VERSION\" = \"latest\" ]; then\n-    printf 'https://github.com/%s/releases/latest/download/%s\\n' \"$REPO\" \"$ASSET_NAME\"\n+    printf 'https://github.com/%s/releases/latest/download/%s\\n' \"$REPO\" \"$asset_name\"\n   else\n     asset_url_from_tag \"$(version_to_tag \"$VERSION\")\"\n   fi\n@@ -510,7 +534,7 @@ lpac_asset_name_from_url() {\n lpac_url_source() {\n   url=\"$1\"\n   case \"$url\" in\n-    \"$LPAC_COMPAT_RELEASE_BASE_URL\"/*|https://github.com/3899/SimAdmin/releases/download/lpac/*)\n+    \"$LPAC_COMPAT_RELEASE_BASE_URL\"/*|https://github.com/bbvv77/SimAdmin/releases/download/lpac/*)\n       printf '%s\\n' \"compat\"\n       ;;\n     \"$LPAC_RELEASE_BASE_URL\"/*|https://github.com/\"$LPAC_REPO\"/releases/latest/download/*|https://github.com/\"$LPAC_REPO\"/releases/download/*)"
+    },
+    {
+      "sha": "1b2c27855508e6fde5c543d9bd517de5048621cd",
+      "filename": "scripts/build-x64.sh",
+      "status": "added",
+      "additions": 378,
+      "deletions": 0,
+      "changes": 378,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/scripts%2Fbuild-x64.sh",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/scripts%2Fbuild-x64.sh",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/scripts%2Fbuild-x64.sh?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -0,0 +1,378 @@\n+#!/bin/bash\n+\n+# 构建脚本 (x86_64) - 构建后端和前端，自动生成 OTA 包\n+\n+set -euo pipefail\n+\n+# 切换到项目根目录\n+cd \"$(dirname \"$0\")/..\"\n+\n+TARGET=\"x86_64-unknown-linux-musl\"\n+\n+is_macos() {\n+    [[ \"${OSTYPE:-}\" == darwin* ]]\n+}\n+\n+is_windows_bash() {\n+    [[ \"${OSTYPE:-}\" == msys* || \"${OSTYPE:-}\" == cygwin* || \"${OSTYPE:-}\" == win32* ]]\n+}\n+\n+require_cmd() {\n+    local cmd=\"$1\"\n+    local hint=\"${2:-}\"\n+    if ! command -v \"$cmd\" >/dev/null 2>&1; then\n+        echo \"❌ 错误: 未找到命令: $cmd\"\n+        if [ -n \"$hint\" ]; then\n+            echo \"$hint\"\n+        fi\n+        exit 1\n+    fi\n+}\n+\n+run_sed_in_place() {\n+    local file=\"$1\"\n+    local expression=\"$2\"\n+\n+    if is_macos; then\n+        sed -i '' \"$expression\" \"$file\"\n+    else\n+        sed -i \"$expression\" \"$file\"\n+    fi\n+}\n+\n+print_windows_notice() {\n+    if is_windows_bash; then\n+        echo \"⚠️  检测到 Windows Bash 环境。\"\n+        echo \"   完整 OTA 后端需要 Linux x86_64 musl 工具链。\"\n+        echo \"   推荐在 WSL2 Ubuntu 中运行: ./scripts/build-x64.sh --no-upx\"\n+        echo \"\"\n+    fi\n+}\n+\n+check_windows_node_lifecycle() {\n+    if is_windows_bash && ! cmd.exe //c node -v >/dev/null 2>&1; then\n+        echo \"❌ 错误: 当前 Git Bash 环境下，Node.js 无法被 npm/pnpm 生命周期脚本识别。\"\n+        echo \"请改用 WSL2 运行完整 OTA 构建，或修正 Git Bash/Windows PATH 后再执行。\"\n+        echo \"也可以在原生 PowerShell 中单独运行前端构建: pnpm build\"\n+        exit 1\n+    fi\n+}\n+\n+# 解析命令行参数\n+BUILD_BACKEND=true\n+BUILD_FRONTEND=true\n+USE_UPX=true\n+SKIP_OTA=false\n+\n+for arg in \"$@\"; do\n+    case $arg in\n+        --backend-only)\n+            BUILD_FRONTEND=false\n+            ;;\n+        --frontend-only)\n+            BUILD_BACKEND=false\n+            ;;\n+        --no-upx)\n+            USE_UPX=false\n+            ;;\n+        --no-ota)\n+            SKIP_OTA=true\n+            ;;\n+        --help|-h)\n+            echo \"用法: ./scripts/build-x64.sh [选项]\"\n+            echo \"\"\n+            echo \"选项:\"\n+            echo \"  --backend-only   只构建后端\"\n+            echo \"  --frontend-only  只构建前端\"\n+            echo \"  --no-upx         禁用 UPX 压缩 (默认启用)\"\n+            echo \"  --no-ota         跳过 OTA 包生成\"\n+            echo \"  --help, -h       显示帮助信息\"\n+            echo \"\"\n+            echo \"示例:\"\n+            echo \"  ./scripts/build-x64.sh                    # 构建 + UPX + OTA 包\"\n+            echo \"  ./scripts/build-x64.sh --no-upx           # 不压缩\"\n+            echo \"  ./scripts/build-x64.sh --no-ota           # 不生成 OTA 包\"\n+            echo \"  ./scripts/build-x64.sh --frontend-only    # 仅构建前端\"\n+            exit 0\n+            ;;\n+    esac\n+done\n+\n+print_windows_notice\n+\n+# ==================== 同步版本号 ====================\n+VERSION_FILE=\"VERSION\"\n+if [ -f \"$VERSION_FILE\" ]; then\n+    VERSION=$(cat \"$VERSION_FILE\" | tr -d '[:space:]')\n+else\n+    VERSION=\"3.0.0\"\n+    echo \"⚠️  VERSION 文件不存在，使用默认版本: $VERSION\"\n+fi\n+\n+echo \"📦 版本号: $VERSION\"\n+echo \"📍 目标架构: $TARGET (x86_64/AMD64)\"\n+\n+require_cmd sed \"请安装 sed，或在 WSL2/Git Bash 环境中运行构建脚本。\"\n+\n+# 更新 package.json 版本号\n+if [ -f \"frontend/package.json\" ]; then\n+    run_sed_in_place \"frontend/package.json\" \"s/\\\"version\\\": \\\"[^\\\"]*\\\"/\\\"version\\\": \\\"$VERSION\\\"/\"\n+fi\n+\n+# 更新 Cargo.toml 版本号\n+if [ -f \"backend/Cargo.toml\" ]; then\n+    run_sed_in_place \"backend/Cargo.toml\" \"s/^version = \\\"[^\\\"]*\\\"/version = \\\"$VERSION\\\"/\"\n+fi\n+\n+echo \"\"\n+\n+# ==================== 构建前端 ====================\n+if [ \"$BUILD_FRONTEND\" = true ]; then\n+    echo \"🎨 构建前端...\"\n+    echo \"\"\n+\n+    cd frontend\n+\n+    require_cmd node \"请先安装 Node.js，并确认 node 在当前 Bash 环境的 PATH 中。Windows/Git Bash 下如使用 nvm-windows，请检查 Git Bash 的 PATH；完整 OTA 推荐在 WSL2 中构建。\"\n+    check_windows_node_lifecycle\n+\n+    if [ -f \"pnpm-lock.yaml\" ]; then\n+        require_cmd pnpm \"请先安装 pnpm。推荐: corepack enable && corepack prepare pnpm@9 --activate\"\n+        echo \"📦 同步前端依赖 (pnpm)...\"\n+        pnpm install --frozen-lockfile\n+        pnpm run lint\n+        pnpm exec vite build\n+    else\n+        require_cmd npm \"请先安装 Node.js 和 npm。\"\n+        echo \"📦 同步前端依赖 (npm)...\"\n+        if [ -f \"package-lock.json\" ]; then\n+            npm ci\n+        elif [ ! -d \"node_modules\" ]; then\n+            npm install\n+        fi\n+        npm run build\n+    fi\n+\n+    cd ..\n+\n+    echo \"\"\n+    echo \"✅ 前端构建完成！\"\n+    echo \"📍 输出目录: frontend/dist/\"\n+    echo \"\"\n+fi\n+\n+# ==================== 构建后端 ====================\n+if [ \"$BUILD_BACKEND\" = true ]; then\n+    echo \"🦀 构建后端 ($TARGET)...\"\n+    echo \"\"\n+\n+    require_cmd cargo \"请先安装 Rust 工具链。推荐: rustup + stable toolchain。\"\n+\n+    if command -v rustup >/dev/null 2>&1; then\n+        if ! rustup target list --installed | grep -qx \"$TARGET\"; then\n+            echo \"❌ 错误: Rust target 未安装: $TARGET\"\n+            echo \"请执行: rustup target add $TARGET\"\n+            exit 1\n+        fi\n+    fi\n+\n+    # 对于 x86_64-unknown-linux-musl，在 x86_64 本机上可以使用 musl-gcc 编译\n+    # 非 x86_64 主机（如 ARM）需要交叉编译器\n+    HOST_ARCH=\"$(uname -m)\"\n+    if [ \"$HOST_ARCH\" = \"x86_64\" ] || [ \"$HOST_ARCH\" = \"amd64\" ]; then\n+        if ! command -v musl-gcc &> /dev/null; then\n+            echo \"❌ 错误: 未找到 musl-gcc\"\n+            echo \"\"\n+            echo \"请安装 musl 工具链:\"\n+            if is_macos; then\n+                echo \"  brew install FiloSottile/musl-cross/musl-cross\"\n+            else\n+                echo \"  apt-get install -y musl-tools\"\n+            fi\n+            exit 1\n+        fi\n+        # 本机构建 x86_64 musl，直接用 musl-gcc\n+        export CC_x86_64_unknown_linux_musl=musl-gcc\n+        export CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER=musl-gcc\n+    else\n+        # 交叉编译：非 x86_64 主机需要 x86_64 musl 交叉编译器\n+        if ! command -v x86_64-unknown-linux-musl-gcc &> /dev/null; then\n+            echo \"❌ 错误: 未找到 x86_64-unknown-linux-musl-gcc\"\n+            echo \"\"\n+            echo \"当前主机架构: $HOST_ARCH\"\n+            echo \"需要安装 x86_64 Linux musl 交叉编译工具链。\"\n+            echo \"\"\n+            echo \"macOS 可参考:\"\n+            echo \"  brew tap messense/macos-cross-toolchains\"\n+            echo \"  brew install x86_64-unknown-linux-musl\"\n+            exit 1\n+        fi\n+        export CC_x86_64_unknown_linux_musl=x86_64-unknown-linux-musl-gcc\n+        export CXX_x86_64_unknown_linux_musl=x86_64-unknown-linux-musl-g++\n+        export AR_x86_64_unknown_linux_musl=x86_64-unknown-linux-musl-ar\n+        export CARGO_TARGET_X86_64_UNKNOWN_LINUX_MUSL_LINKER=x86_64-unknown-linux-musl-gcc\n+    fi\n+\n+    export SQLITE3_STATIC=1\n+    export LIBSQLITE3_SYS_USE_PKG_CONFIG=0\n+\n+    cd backend\n+\n+    # 构建\n+    cargo build --release --target \"$TARGET\"\n+\n+    cd ..\n+\n+    BINARY_PATH=\"backend/target/$TARGET/release/simadmin\"\n+\n+    echo \"\"\n+    echo \"✅ 后端构建完成！\"\n+    echo \"📍 二进制文件:\"\n+    ls -lh \"$BINARY_PATH\"\n+\n+    # UPX 压缩\n+    if [ \"$USE_UPX\" = true ]; then\n+        echo \"\"\n+        echo \"🗜️  UPX 压缩...\"\n+\n+        if ! command -v upx &> /dev/null; then\n+            echo \"⚠️  未找到 upx，跳过压缩。需要强制压缩时请先安装 upx。\"\n+        else\n+            BEFORE_SIZE=$(stat -f%z \"$BINARY_PATH\" 2>/dev/null || stat -c%s \"$BINARY_PATH\" 2>/dev/null)\n+            upx --best --lzma \"$BINARY_PATH\"\n+            AFTER_SIZE=$(stat -f%z \"$BINARY_PATH\" 2>/dev/null || stat -c%s \"$BINARY_PATH\" 2>/dev/null)\n+            if command -v bc >/dev/null 2>&1; then\n+                RATIO=$(echo \"scale=1; 100 - ($AFTER_SIZE * 100 / $BEFORE_SIZE)\" | bc)\n+                echo \"压缩完成！节省: ${RATIO}%\"\n+            else\n+                echo \"压缩完成！\"\n+            fi\n+            ls -lh \"$BINARY_PATH\"\n+        fi\n+    fi\n+\n+    echo \"\"\n+    echo \"📋 文件信息:\"\n+    if command -v file >/dev/null 2>&1; then\n+        file \"$BINARY_PATH\"\n+    else\n+        echo \"未找到 file 命令，跳过文件类型显示。\"\n+    fi\n+fi\n+\n+# ==================== 生成 OTA 包 ====================\n+if [ \"$SKIP_OTA\" = false ] && [ \"$BUILD_BACKEND\" = true ] && [ \"$BUILD_FRONTEND\" = true ]; then\n+    echo \"\"\n+    echo \"==========================================\"\n+    echo \"  生成 OTA 更新包 (x86_64)\"\n+    echo \"==========================================\"\n+    echo \"\"\n+\n+    BINARY_PATH=\"backend/target/$TARGET/release/simadmin\"\n+    FRONTEND_DIR=\"frontend/dist\"\n+\n+    # 检查构建产物\n+    if [ ! -f \"$BINARY_PATH\" ]; then\n+        echo \"跳过 OTA: 后端二进制不存在\"\n+    elif [ ! -d \"$FRONTEND_DIR\" ]; then\n+        echo \"跳过 OTA: 前端构建产物不存在\"\n+    else\n+        # 获取 Git commit\n+        if command -v git &> /dev/null && [ -d \".git\" ]; then\n+            COMMIT=$(git rev-parse --short HEAD 2>/dev/null || echo \"unknown\")\n+        else\n+            COMMIT=\"unknown\"\n+        fi\n+\n+        # 构建时间\n+        BUILD_TIME=$(TZ=Asia/Shanghai date +\"%Y-%m-%dT%H:%M:%S+08:00\")\n+\n+        # 目标架构\n+        ARCH=\"$TARGET\"\n+\n+        # 创建临时目录\n+        require_cmd mktemp \"请安装 mktemp/coreutils，或在 WSL2/Linux/macOS 中运行构建脚本。\"\n+        require_cmd tar \"请安装 tar。\"\n+        require_cmd find \"请安装 findutils。\"\n+        require_cmd sort \"请安装 coreutils。\"\n+        if ! is_macos; then\n+            require_cmd md5sum \"请安装 coreutils，确保 md5sum 可用。\"\n+        fi\n+\n+        OTA_TMP=$(mktemp -d)\n+        trap \"rm -rf $OTA_TMP\" EXIT\n+\n+        echo \"版本: $VERSION\"\n+        echo \"Commit: $COMMIT\"\n+        echo \"构建时间: $BUILD_TIME\"\n+        echo \"架构: $ARCH\"\n+        echo \"\"\n+\n+        # 复制后端二进制\n+        echo \"复制后端二进制...\"\n+        cp \"$BINARY_PATH\" \"$OTA_TMP/simadmin\"\n+        chmod 755 \"$OTA_TMP/simadmin\"\n+\n+        # 计算二进制 MD5\n+        if is_macos; then\n+            BINARY_MD5=$(md5 -q \"$OTA_TMP/simadmin\")\n+        else\n+            BINARY_MD5=$(md5sum \"$OTA_TMP/simadmin\" | cut -d' ' -f1)\n+        fi\n+        echo \"  二进制 MD5: $BINARY_MD5\"\n+\n+        # 复制前端文件\n+        echo \"复制前端文件...\"\n+        mkdir -p \"$OTA_TMP/www\"\n+        cp -r \"$FRONTEND_DIR\"/* \"$OTA_TMP/www/\"\n+\n+        # 计算前端 MD5\n+        if is_macos; then\n+            FRONTEND_MD5=$(find \"$OTA_TMP/www\" -type f -exec md5 -q {} \\; | sort | tr '\\n' '\\n' | md5 -q)\n+        else\n+            FRONTEND_MD5=$(find \"$OTA_TMP/www\" -type f -exec md5sum {} \\; | cut -d' ' -f1 | sort | md5sum | cut -d' ' -f1)\n+        fi\n+        echo \"  前端 MD5: $FRONTEND_MD5\"\n+\n+        # 生成 meta.json\n+        cat > \"$OTA_TMP/meta.json\" << EOF\n+{\n+    \"version\": \"$VERSION\",\n+    \"commit\": \"$COMMIT\",\n+    \"build_time\": \"$BUILD_TIME\",\n+    \"binary_md5\": \"$BINARY_MD5\",\n+    \"frontend_md5\": \"$FRONTEND_MD5\",\n+    \"arch\": \"$ARCH\"\n+}\n+EOF\n+\n+        # 创建输出目录\n+        mkdir -p release\n+\n+        # 打包\n+        OTA_FILE=\"release/simadmin-x64_${VERSION}.tar.gz\"\n+        echo \"打包 OTA...\"\n+        cd \"$OTA_TMP\"\n+        tar -czf - meta.json simadmin www > \"$OLDPWD/$OTA_FILE\"\n+        cd \"$OLDPWD\"\n+\n+        # 显示结果\n+        echo \"\"\n+        echo \"OTA 更新包生成完成!\"\n+        echo \"输出: $OTA_FILE\"\n+        ls -lh \"$OTA_FILE\"\n+\n+        # 计算包的 MD5\n+        if is_macos; then\n+            OTA_MD5=$(md5 -q \"$OTA_FILE\")\n+        else\n+            OTA_MD5=$(md5sum \"$OTA_FILE\" | cut -d' ' -f1)\n+        fi\n+        echo \"OTA 包 MD5: $OTA_MD5\"\n+    fi\n+fi\n+\n+echo \"\"\n+echo \"==========================================\"\n+echo \"部署命令: ./scripts/deploy-x64.sh\"\n+echo \"==========================================\""
+    },
+    {
+      "sha": "f920dd03c3191b0ee601db5b870165ca16283a5f",
+      "filename": "scripts/deploy-x64.sh",
+      "status": "added",
+      "additions": 132,
+      "deletions": 0,
+      "changes": 132,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/scripts%2Fdeploy-x64.sh",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/scripts%2Fdeploy-x64.sh",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/scripts%2Fdeploy-x64.sh?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -0,0 +1,132 @@\n+#!/bin/bash\n+\n+# 部署脚本 (x86_64) - 通过 ADB 将构建产物部署到目标设备\n+\n+set -e\n+\n+# 切换到项目根目录\n+cd \"$(dirname \"$0\")/..\"\n+\n+# 默认配置\n+TARGET_PATH=\"/opt/simadmin\"\n+DEPLOY_BACKEND=true\n+DEPLOY_FRONTEND=true\n+RESTART_SERVICE=true\n+\n+# 解析命令行参数\n+for arg in \"$@\"; do\n+    case $arg in\n+        --backend-only)\n+            DEPLOY_FRONTEND=false\n+            ;;\n+        --frontend-only)\n+            DEPLOY_BACKEND=false\n+            ;;\n+        --no-restart)\n+            RESTART_SERVICE=false\n+            ;;\n+        --target=*)\n+            TARGET_PATH=\"${arg#*=}\"\n+            ;;\n+        --help|-h)\n+            echo \"用法: ./scripts/deploy-x64.sh [选项]\"\n+            echo \"\"\n+            echo \"选项:\"\n+            echo \"  --backend-only   只部署后端\"\n+            echo \"  --frontend-only  只部署前端\"\n+            echo \"  --no-restart     不重启服务（默认会停止现有服务）\"\n+            echo \"  --target=PATH    指定目标路径 (默认: /opt/simadmin)\"\n+            echo \"  --help, -h       显示帮助信息\"\n+            echo \"\"\n+            echo \"示例:\"\n+            echo \"  ./scripts/deploy-x64.sh                      # 部署前端和后端\"\n+            echo \"  ./scripts/deploy-x64.sh --backend-only       # 只部署后端\"\n+            echo \"  ./scripts/deploy-x64.sh --frontend-only      # 只部署前端\"\n+            echo \"  ./scripts/deploy-x64.sh --no-restart         # 部署但不停止服务\"\n+            echo \"  ./scripts/deploy-x64.sh --target=/data/app   # 部署到指定路径\"\n+            exit 0\n+            ;;\n+        *)\n+            if [[ ! \"$arg\" =~ ^-- ]]; then\n+                TARGET_PATH=\"$arg\"\n+            fi\n+            ;;\n+    esac\n+done\n+\n+BACKEND_BIN=\"backend/target/x86_64-unknown-linux-musl/release/simadmin\"\n+FRONTEND_DIR=\"frontend/dist\"\n+\n+echo \"🚀 通过 ADB 部署到 ${TARGET_PATH} (x86_64)\"\n+echo \"\"\n+\n+if [ \"$DEPLOY_BACKEND\" = true ] && [ \"$DEPLOY_FRONTEND\" = true ]; then\n+    echo \"📋 部署模式: 前端 + 后端\"\n+elif [ \"$DEPLOY_BACKEND\" = true ]; then\n+    echo \"📋 部署模式: 仅后端\"\n+else\n+    echo \"📋 部署模式: 仅前端\"\n+fi\n+echo \"\"\n+\n+# 检查 ADB\n+if ! command -v adb &> /dev/null; then\n+    echo \"❌ 错误: 未找到 adb 命令\"\n+    echo \"请安装 Android SDK Platform Tools\"\n+    exit 1\n+fi\n+\n+# 检查 ADB 连接\n+if ! adb devices | grep -q \"device$\"; then\n+    echo \"❌ 错误: 未检测到 ADB 设备\"\n+    echo \"请确保设备已连接并启用 ADB\"\n+    exit 1\n+fi\n+\n+# 检查后端文件\n+if [ \"$DEPLOY_BACKEND\" = true ]; then\n+    if [ ! -f \"$BACKEND_BIN\" ]; then\n+        echo \"❌ 后端二进制不存在，请先运行 ./scripts/build-x64.sh\"\n+        exit 1\n+    fi\n+fi\n+\n+# 检查前端文件\n+if [ \"$DEPLOY_FRONTEND\" = true ]; then\n+    if [ ! -d \"$FRONTEND_DIR\" ]; then\n+        echo \"❌ 前端构建产物不存在，请先运行 ./scripts/build-x64.sh --frontend-only\"\n+        exit 1\n+    fi\n+fi\n+\n+# 停止正在运行的服务（仅在部署后端时）\n+if [ \"$DEPLOY_BACKEND\" = true ] && [ \"$RESTART_SERVICE\" = true ]; then\n+    echo \"⏹️  停止现有服务...\"\n+    adb shell \"killall simadmin 2>/dev/null || true\"\n+fi\n+\n+# 部署后端\n+if [ \"$DEPLOY_BACKEND\" = true ]; then\n+    echo \"📦 部署后端...\"\n+    adb push \"$BACKEND_BIN\" \"${TARGET_PATH}/simadmin\"\n+    adb shell \"chmod +x ${TARGET_PATH}/simadmin\"\n+    echo \"✅ 后端部署完成\"\n+fi\n+\n+# 部署前端（先删除旧文件，避免文件损坏问题）\n+if [ \"$DEPLOY_FRONTEND\" = true ]; then\n+    echo \"📦 部署前端...\"\n+    adb shell \"rm -rf ${TARGET_PATH}/www && mkdir -p ${TARGET_PATH}/www\"\n+    adb push \"$FRONTEND_DIR/.\" \"${TARGET_PATH}/www/\"\n+    echo \"✅ 前端部署完成\"\n+fi\n+\n+echo \"\"\n+echo \"✅ 部署完成！\"\n+echo \"\"\n+echo \"在设备上运行:\"\n+echo \"  adb shell\"\n+echo \"  cd ${TARGET_PATH} && ./simadmin\"\n+echo \"\"\n+echo \"或直接运行:\"\n+echo \"  adb shell 'cd ${TARGET_PATH} && ./simadmin'\""
+    },
+    {
+      "sha": "af899fa1d812c494f20b47ebbf4e3e55ef7c44b3",
+      "filename": "scripts/pack-ota-x64.sh",
+      "status": "added",
+      "additions": 137,
+      "deletions": 0,
+      "changes": 137,
+      "blob_url": "https://github.com/3899/SimAdmin/blob/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/scripts%2Fpack-ota-x64.sh",
+      "raw_url": "https://github.com/3899/SimAdmin/raw/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/scripts%2Fpack-ota-x64.sh",
+      "contents_url": "https://api.github.com/repos/3899/SimAdmin/contents/scripts%2Fpack-ota-x64.sh?ref=1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "patch": "@@ -0,0 +1,137 @@\n+#!/bin/bash\n+\n+# 打包 OTA 更新包 (x86_64)\n+# 输出: release/simadmin-x64_{version}.tar.gz\n+\n+set -e\n+\n+# 切换到项目根目录\n+cd \"$(dirname \"$0\")/..\"\n+\n+echo \"==========================================\"\n+echo \"  打包 OTA 更新包 (x86_64)\"\n+echo \"==========================================\"\n+echo \"\"\n+\n+# 读取版本号\n+VERSION_FILE=\"VERSION\"\n+if [ -f \"$VERSION_FILE\" ]; then\n+    VERSION=$(cat \"$VERSION_FILE\" | tr -d '[:space:]')\n+else\n+    echo \"❌ 错误: VERSION 文件不存在\"\n+    exit 1\n+fi\n+\n+# 获取 Git commit\n+if command -v git &> /dev/null && [ -d \".git\" ]; then\n+    COMMIT=$(git rev-parse --short HEAD 2>/dev/null || echo \"unknown\")\n+else\n+    COMMIT=\"unknown\"\n+fi\n+\n+# 构建时间\n+BUILD_TIME=$(TZ=Asia/Shanghai date +\"%Y-%m-%dT%H:%M:%S+08:00\")\n+\n+# 目标架构\n+ARCH=\"x86_64-unknown-linux-musl\"\n+\n+# 检查构建产物\n+BINARY_PATH=\"backend/target/x86_64-unknown-linux-musl/release/simadmin\"\n+FRONTEND_DIR=\"frontend/dist\"\n+\n+if [ ! -f \"$BINARY_PATH\" ]; then\n+    echo \"❌ 错误: 后端二进制不存在: $BINARY_PATH\"\n+    echo \"请先运行: ./scripts/build-x64.sh\"\n+    exit 1\n+fi\n+\n+if [ ! -d \"$FRONTEND_DIR\" ]; then\n+    echo \"❌ 错误: 前端构建产物不存在: $FRONTEND_DIR\"\n+    echo \"请先运行: ./scripts/build-x64.sh --frontend-only\"\n+    exit 1\n+fi\n+\n+# 创建临时目录\n+OTA_TMP=$(mktemp -d)\n+trap \"rm -rf $OTA_TMP\" EXIT\n+\n+echo \"📦 版本: $VERSION\"\n+echo \"📝 Commit: $COMMIT\"\n+echo \"🕐 构建时间: $BUILD_TIME\"\n+echo \"📍 架构: $ARCH\"\n+echo \"\"\n+\n+# 复制后端二进制\n+echo \"📋 复制后端二进制...\"\n+cp \"$BINARY_PATH\" \"$OTA_TMP/simadmin\"\n+chmod 755 \"$OTA_TMP/simadmin\"\n+\n+# 计算二进制 MD5\n+if [[ \"$OSTYPE\" == \"darwin\"* ]]; then\n+    BINARY_MD5=$(md5 -q \"$OTA_TMP/simadmin\")\n+else\n+    BINARY_MD5=$(md5sum \"$OTA_TMP/simadmin\" | cut -d' ' -f1)\n+fi\n+echo \"   MD5: $BINARY_MD5\"\n+\n+# 复制前端文件\n+echo \"📋 复制前端文件...\"\n+mkdir -p \"$OTA_TMP/www\"\n+cp -r \"$FRONTEND_DIR\"/* \"$OTA_TMP/www/\"\n+\n+# 计算前端 MD5\n+echo \"📋 计算前端 MD5...\"\n+if [[ \"$OSTYPE\" == \"darwin\"* ]]; then\n+    FRONTEND_MD5=$(find \"$OTA_TMP/www\" -type f -exec md5 -q {} \\; | sort | tr '\\n' '\\n' | md5 -q)\n+else\n+    FRONTEND_MD5=$(find \"$OTA_TMP/www\" -type f -exec md5sum {} \\; | cut -d' ' -f1 | sort | md5sum | cut -d' ' -f1)\n+fi\n+echo \"   MD5: $FRONTEND_MD5\"\n+\n+# 生成 meta.json\n+echo \"📋 生成 meta.json...\"\n+cat > \"$OTA_TMP/meta.json\" << EOF\n+{\n+    \"version\": \"$VERSION\",\n+    \"commit\": \"$COMMIT\",\n+    \"build_time\": \"$BUILD_TIME\",\n+    \"binary_md5\": \"$BINARY_MD5\",\n+    \"frontend_md5\": \"$FRONTEND_MD5\",\n+    \"arch\": \"$ARCH\"\n+}\n+EOF\n+\n+cat \"$OTA_TMP/meta.json\"\n+echo \"\"\n+\n+# 创建输出目录\n+mkdir -p release\n+\n+# 打包\n+OTA_FILE=\"release/simadmin-x64_${VERSION}.tar.gz\"\n+echo \"📦 打包 OTA 更新包...\"\n+cd \"$OTA_TMP\"\n+tar -czf - meta.json simadmin www > \"$OLDPWD/$OTA_FILE\"\n+cd \"$OLDPWD\"\n+\n+# 显示结果\n+echo \"\"\n+echo \"==========================================\"\n+echo \"✅ OTA 更新包打包完成！\"\n+echo \"==========================================\"\n+echo \"\"\n+echo \"📍 输出文件: $OTA_FILE\"\n+ls -lh \"$OTA_FILE\"\n+echo \"\"\n+echo \"📋 包内容:\"\n+tar -tzf \"$OTA_FILE\" | head -20\n+echo \"...\"\n+echo \"\"\n+\n+# 计算包的 MD5\n+if [[ \"$OSTYPE\" == \"darwin\"* ]]; then\n+    OTA_MD5=$(md5 -q \"$OTA_FILE\")\n+else\n+    OTA_MD5=$(md5sum \"$OTA_FILE\" | cut -d' ' -f1)\n+fi\n+echo \"📝 OTA 包 MD5: $OTA_MD5\""
+    }
+  ],
+  "commits": [
+    {
+      "sha": "1b68108dec2a4ced31f0f76bb315bc43a4531235",
+      "node_id": "C_kwDOSQqFM9oAKDFiNjgxMDhkZWMyYTRjZWQzMWYwZjc2YmIzMTViYzQzYTQ1MzEyMzU",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:28:28Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:28:28Z"
+        },
+        "message": "Create build-x64.sh",
+        "tree": {
+          "sha": "c4ac867629a4af594e2fd418f4db5f81acd5346a",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/c4ac867629a4af594e2fd418f4db5f81acd5346a"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT74cCRC1aQ7uu5UhlAAAob4QAGBkZNjBQzMB1sRhze1hbpqn\nGysJSm7XQarong2OkkrwuN/duV3L4Yde/4qrk1+TdCBblB9kpIm4jVshARGnmzR4\nycg1qBNc8W74eo4CWk03pGXnP4kp3phLnY/qn5fwT9+vXwTAbssutC6SJ41hCGoE\nSV7pYWeMrlmoyPdwkjOK7xcOHWixss4H6F83syShsQ9VK9/Cll725BdRMkyU3fi6\nWbepmM26NQ/oubbV2sauD6LjeDfK+4Y6svUtCnN60eOoVxDVaTN6IFsklEcKpaNf\nh6jSYBApqO/oMgEA+AbpBXGU2hYP+Oru9CL7FsCbYE7+OrxQk/f13G4Midd1JtNy\ng+yiHF0WZYNg6TbpdQrPYRU533fBgFWAoWmfUixQGSyzQasfUboyqq1T7onrYu/l\nlU9HNNBWrbL90v7E/RsWTGkq3+CD5YJ56idpRjuB7d3d+s7TsGsDIy4ypHdmZo69\npsM9e+yzBNpBcR7PRNbJH5Vh8+3UhDDajQiWcc8DhXBgS+00R9uZmb7JDTfI/xBM\nmJWNYV1JZ9mVCA4//X5ELzH5qSMVdEpDPMMXN6fBa1OOzChA/qPC/qXKLFxrqFZ0\nT4FjWYHKm2I8LKsVs/MzKByw0A33kMqjybYLhFs7fPubaRgTKWa0AV0qf1xihgsq\nlL6Rrr3j2Ntygghzzs9X\n=FsJ7\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree c4ac867629a4af594e2fd418f4db5f81acd5346a\nparent 58e220411d6599609f0eeda01eb7016e9212f970\nauthor bbvv77 <mvc@li.cm> 1783610908 +0800\ncommitter GitHub <noreply@github.com> 1783610908 +0800\n\nCreate build-x64.sh",
+          "verified_at": "2026-07-09T15:28:29Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+      "html_url": "https://github.com/3899/SimAdmin/commit/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/1b68108dec2a4ced31f0f76bb315bc43a4531235/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "58e220411d6599609f0eeda01eb7016e9212f970",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/58e220411d6599609f0eeda01eb7016e9212f970",
+          "html_url": "https://github.com/3899/SimAdmin/commit/58e220411d6599609f0eeda01eb7016e9212f970"
+        }
+      ]
+    },
+    {
+      "sha": "3f634f4a03143bbae93d297ead4750ffdf818aaa",
+      "node_id": "C_kwDOSQqFM9oAKDNmNjM0ZjRhMDMxNDNiYmFlOTNkMjk3ZWFkNDc1MGZmZGY4MThhYWE",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:28:51Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:28:51Z"
+        },
+        "message": "Create deploy-x64.sh",
+        "tree": {
+          "sha": "f2752a386c3087b4456cb5efdbf1d98596d3d7e8",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/f2752a386c3087b4456cb5efdbf1d98596d3d7e8"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT74zCRC1aQ7uu5UhlAAAQpIQAA5cNMJox7XbUVXxTDPptSPq\nm0AmQ0L2/lepFh//E1H/aFWNg4P4zV/kaIZA8UIY2MY7Ns6d4Q4uPwRvYmZ7UabX\nIpTwrML6BT67+J+juKJUGTJBLB9uvOfjCyshpp8VXcgjNcxQwIfV8RFoSI9sm08p\nuSj4MLxJYR44kPmtEucdiMAbL+3mNqQHRPvGkF38ROJaxG1cztMOrtl51GD2nLho\nEE3OVWS5NJ9sfUM9SidcevKwEAAjK7OKRS/9KuZ9/qWZkLO94ZP0CY09QyyXZ58/\n9xA5bPLvmR3/b0pVAyZ2eHmBO6R6Y6tl2d/nqbzDwpI/VPzmcnZB3hSGBen1IS+9\nIoFdkJCoLU+rXmPDAXBVCMr59tKnxDjpX/aHbxQLX+k0VCeghoTJkNR8BQolSoBb\n9TZXJYjzDsGxpKkCM8xenwt8xhFHmsIUiyMyIerppllenl27bbm3AIlYMKzr4a3v\nwLd+P93cyc3bJ0yZHGeNCgwZSZZ6U8TmnVUQQWud5A5j5El7AHinlS6nrkvSrvMR\nMU8VorQjBucSWCJw2Rhs5k5QUpBB4f6c8xagLkC2NeOCNAZtxTt6FkwHbAIBJCrW\nACoLHbBgFIf+m1NIPV3T7l2WdGhT6n6DSVvasWvowoHkMwScJHea0rrgOzomaMO1\nGBKadI9Emdri2tP/jq4a\n=zvpb\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree f2752a386c3087b4456cb5efdbf1d98596d3d7e8\nparent 1b68108dec2a4ced31f0f76bb315bc43a4531235\nauthor bbvv77 <mvc@li.cm> 1783610931 +0800\ncommitter GitHub <noreply@github.com> 1783610931 +0800\n\nCreate deploy-x64.sh",
+          "verified_at": "2026-07-09T15:28:52Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+      "html_url": "https://github.com/3899/SimAdmin/commit/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/3f634f4a03143bbae93d297ead4750ffdf818aaa/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "1b68108dec2a4ced31f0f76bb315bc43a4531235",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/1b68108dec2a4ced31f0f76bb315bc43a4531235",
+          "html_url": "https://github.com/3899/SimAdmin/commit/1b68108dec2a4ced31f0f76bb315bc43a4531235"
+        }
+      ]
+    },
+    {
+      "sha": "4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+      "node_id": "C_kwDOSQqFM9oAKDQ3MDE3MzljNWQ5NWYxZWQxMmZkMTExZmY4YjMxMjQ2MGQ5ZDc4YTc",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:29:21Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:29:21Z"
+        },
+        "message": "Create pack-ota-x64.sh",
+        "tree": {
+          "sha": "4a60f64a2b2a75946f01e0fb6a9aecb43831c3b7",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/4a60f64a2b2a75946f01e0fb6a9aecb43831c3b7"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT75RCRC1aQ7uu5UhlAAAjNEQAEj0sEoI8BHkx4xgxgYqYihk\nuOAd1Sy2uNQKkrOXIh+A2It9L3vU09Vsfr2PIYOqJj6lfQjyhtsP9LbKy8+m/l2T\n1s/YM6imqqAlulBu8GyrmlMwfmtdHCCrGasYzHGg+tc+dd0xhH3yd5MjBtHnUQNl\npvZZeWIium+sMu96YHTNhu17M6ngOUb5bT3zN5FGlYK+rQA+hBtdo8cf5i8IFUUq\nLfzRnGAx6a2d3zmJ4TEci350pHUrG/QH9kuB3AhIQFTPNfYzXqPm1x1aRAF97yY1\naF/nbK0nwQ7XDU1MionDTgddcI3L9PSN5FkJCdtB6Ok33pYWe7zNq0ZzNowOLf/t\nlFgeIalhADFgI0ZH7YkQjTIIEu4Y+uGj+T5j6u80JeuSAH/vJO2IObQYwOIqel2/\n8/pVynwPT1iDET1XjATZhRVwoYj6iqvv1hyK5PzYQLKQC+2qmbK4TM8pNeVWaVdT\n3VD172Z1BSE/b1i8bUNJ5i9JEvJsdupKpGH+SRI/jzF0K0AyqN65HlPN7HfRk0FV\ntM9U8pcGAPOaHbJO8Bt3LBr3wwfJRIHtSIwXKdgo8OfRveJizkPOLwQxYe+/KBDz\n0gQwkaRvd8Ms1DzBf8iXzGfyLzIJMZsMiOQR0Sx8drBJK7omn58kmCm0Z+Fntp97\nTBsYZ2XbriKappRp/9LP\n=eBHm\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 4a60f64a2b2a75946f01e0fb6a9aecb43831c3b7\nparent 3f634f4a03143bbae93d297ead4750ffdf818aaa\nauthor bbvv77 <mvc@li.cm> 1783610961 +0800\ncommitter GitHub <noreply@github.com> 1783610961 +0800\n\nCreate pack-ota-x64.sh",
+          "verified_at": "2026-07-09T15:29:21Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+      "html_url": "https://github.com/3899/SimAdmin/commit/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/4701739c5d95f1ed12fd111ff8b312460d9d78a7/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "3f634f4a03143bbae93d297ead4750ffdf818aaa",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/3f634f4a03143bbae93d297ead4750ffdf818aaa",
+          "html_url": "https://github.com/3899/SimAdmin/commit/3f634f4a03143bbae93d297ead4750ffdf818aaa"
+        }
+      ]
+    },
+    {
+      "sha": "4ca5167c91891620002cf8ce15fd5ca533152e99",
+      "node_id": "C_kwDOSQqFM9oAKDRjYTUxNjdjOTE4OTE2MjAwMDJjZjhjZTE1ZmQ1Y2E1MzMxNTJlOTk",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:30:41Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:30:41Z"
+        },
+        "message": "Create build-lpac-compat-x64.yml",
+        "tree": {
+          "sha": "e494118dacc27b7192a8fd18ff741a5c05c8456f",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/e494118dacc27b7192a8fd18ff741a5c05c8456f"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/4ca5167c91891620002cf8ce15fd5ca533152e99",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT76hCRC1aQ7uu5UhlAAAWNoQAJgibvSyGhJRXuRk6CUWSiHy\nRYChDMmAxsGuEUfrm8WO+sdNSr2svkHCY7tC9Rm9aNAeZpj7Oh/gyP/L97IamJMs\n2ylALNuT6peRW0+bkPA8LC5TL0fxaqRX5ym80jQJHAdHCSgjZ6GJQ5KZogK6C31f\nJDWX0Eka/pKnqaZR9Ql9Vnv/+lqg2LNYn7OZFneKnQ/OiSpCAI7kNSaLjwZERzB0\nCYKF6zB+Rq63mDofTWisMl6sF+6ZvVEm2YadQHmpGfIAR0OUf4cNKKZeSZUiuqp9\nTNuUOMIliH4ZTXgUJTM3ExVq+sOJbnBMUeButoAh20kFPSI2zkFmyCt3FUxEi1qz\nA6BUld/rOCRd5fcY26G7Nq2qBzhSaPAeNhB6DwC9ZN8EDsfW3IR9FNVhRQZgdeGY\nVwnEeJzIJXueKluA9RTdEJyYk73umI9MJGkaqYSRJR7R4flZKR6aZUAovzuewymG\nBQ2dClpP87ycu1dQYA2h6OXosNSRKm+YJFk7K55/aMah6Wg20OiD2vs6EcSIvApx\n55EjJWY9DMT4UFH7GI5YbjICsPtjiydUvvvX5rB5y13UIemJwKXix3yWp9PSjjn7\nvmk4WlpLLzv59jUKOJJjYLPGTXAltolrboMtjKM6uXLYUPlmdZNjjhDDleB0vEyp\nkDJgWR8C5SH0j+ARpEjQ\n=To7Q\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e494118dacc27b7192a8fd18ff741a5c05c8456f\nparent 4701739c5d95f1ed12fd111ff8b312460d9d78a7\nauthor bbvv77 <mvc@li.cm> 1783611041 +0800\ncommitter GitHub <noreply@github.com> 1783611041 +0800\n\nCreate build-lpac-compat-x64.yml",
+          "verified_at": "2026-07-09T15:30:42Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/4ca5167c91891620002cf8ce15fd5ca533152e99",
+      "html_url": "https://github.com/3899/SimAdmin/commit/4ca5167c91891620002cf8ce15fd5ca533152e99",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/4ca5167c91891620002cf8ce15fd5ca533152e99/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/4701739c5d95f1ed12fd111ff8b312460d9d78a7",
+          "html_url": "https://github.com/3899/SimAdmin/commit/4701739c5d95f1ed12fd111ff8b312460d9d78a7"
+        }
+      ]
+    },
+    {
+      "sha": "06a9ea8897f5c8f61b6df631a510d6b74398beef",
+      "node_id": "C_kwDOSQqFM9oAKDA2YTllYTg4OTdmNWM4ZjYxYjZkZjYzMWE1MTBkNmI3NDM5OGJlZWY",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:30:58Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:30:58Z"
+        },
+        "message": "Create build-ota-package-x64.yml",
+        "tree": {
+          "sha": "54e39ace96f190f4767e96c0841ceb6b8436c560",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/54e39ace96f190f4767e96c0841ceb6b8436c560"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT76yCRC1aQ7uu5UhlAAAoYYQABYtETnlj8P6DdYkYBXjzqxy\nULtR7IEaPdZ/pVP6PUapQBJXgdWnkvHa3ndX2PIYSq46y+KxAMUzcHiJLvO19kyT\nFLBSYCbaDP2axkTL+JTRLDjhgAlt1G8TWEfcz6HgdQiG7KmvnIP7qC4cUHd525PK\n0rTaw7wPWvb42G5s+gi8FV7607EfVFEFan9UgvKUqbFcDR9vaNb9GLvTDjEFK3l2\no0CkD2Om63MRvfUSf9gQel2RA6E+7lM9s4i7ieEiE+Ra59tOtVLB5e3JQFH7PpaG\ntossIs4CwlnCYVhNUqociq2Y9nVWBRhV4lbQIp5QGHMZabasAB3ViqSSJ7Na/U0C\nM23BN4QYDqGerkFjtQCAS8FEw/BncnXgsi/JbH1EiEeAr8ts2ZxprSr85CoXRCfb\nj3XsVAJTw7LePt52Ll8KLiW9+bsY+RGhwjFyEKVrAO2QSFlV7LcQZDkGREHIoh62\nyTdNEo/u3++8ji1Noad9XlkVi0qwDoBckcdYU2jD4a+UcoJo4M/3yi3ASz5G9cRx\nYOkzyjrJ3lP9L+CDNs5fx9FeC0VsqO/gnVtumhV4wXf5gkuwRF1nHjLTZ7fOIP+4\ntK+uytkTodfgmhvn11SThCy+p5JgJ44iR37ZLUbI4uKUwmjlMTMwZSZRCMMIPRrd\nKTfJW0S7WyXeAwabe3sP\n=wJl4\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 54e39ace96f190f4767e96c0841ceb6b8436c560\nparent 4ca5167c91891620002cf8ce15fd5ca533152e99\nauthor bbvv77 <mvc@li.cm> 1783611058 +0800\ncommitter GitHub <noreply@github.com> 1783611058 +0800\n\nCreate build-ota-package-x64.yml",
+          "verified_at": "2026-07-09T15:30:59Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+      "html_url": "https://github.com/3899/SimAdmin/commit/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/06a9ea8897f5c8f61b6df631a510d6b74398beef/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4ca5167c91891620002cf8ce15fd5ca533152e99",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/4ca5167c91891620002cf8ce15fd5ca533152e99",
+          "html_url": "https://github.com/3899/SimAdmin/commit/4ca5167c91891620002cf8ce15fd5ca533152e99"
+        }
+      ]
+    },
+    {
+      "sha": "12b8e09cbf01d5495658190badc14e54b59e807d",
+      "node_id": "C_kwDOSQqFM9oAKDEyYjhlMDljYmYwMWQ1NDk1NjU4MTkwYmFkYzE0ZTU0YjU5ZTgwN2Q",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:39:50Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:39:50Z"
+        },
+        "message": "Update install_latest.sh",
+        "tree": {
+          "sha": "0ac0960dcfcaa73f54594485164938625bab198a",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/0ac0960dcfcaa73f54594485164938625bab198a"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/12b8e09cbf01d5495658190badc14e54b59e807d",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8DGCRC1aQ7uu5UhlAAAQKcQADEF6xh0A8pBwSUJTladDp1B\nMxrhn84Eluu23vgrgC3hSXQkS6WeECNbe0Qfsb47Ii3RD5TbBf/SmTWPfxJNX5kY\n2pBOXcYdbp6U9TR6ByJ1SOzftdu5QaP++IOD4L4z/19AxwZl+oQAajY5WEBLS1JB\ne6n0Py6qIAIHEsSLIcuqXxJPZNr6OS/FptP2Hkrrfv+ImmNlP0qjr+Qe1Efn4oVM\npyKvhGwddc1ODKwiTn3r98APUvWbAZPPYCgDCcv5TeKGZ8xmdY8I7k9Y0yaDre6W\n4ysK7Dp84sdTkfkLgU1vABF1pz+7e7TN0eEDfASUbKzldrCuF2YG3YXIXxQJ7J2F\njfzbvPmHjAWol4EgWarf/jQBibQl6eM+VSjHdN54j3a3MTGfduW6AhU6AnTcZG3d\nO2rvvmLAUym+MN63OZ8BXEDE+OR+FQi3Bl1LKQExNnEVMA9Vk45ooMhs7+jyCgQb\nCgjKqea47yWOI38ysPWCTl7qS+3plmx0KlM+Dh7qpIDvJ2ImmOuRpcl7jI1ohQMW\no100YTjHau6Bn1xRcLg/XPRMhFXG/fCmNWIIJ8TgTJBVuR1cQKazQMXgaZCbtpMu\nxu/EJF3GFfMHKo7P+W5CujUMgvPx4QQPEdenMRFh9jdY1eM0SVj8vAzai/h2YC4T\nMPNzqovEf7Kn3ndY+y2d\n=Ka8r\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 0ac0960dcfcaa73f54594485164938625bab198a\nparent 06a9ea8897f5c8f61b6df631a510d6b74398beef\nauthor bbvv77 <mvc@li.cm> 1783611590 +0800\ncommitter GitHub <noreply@github.com> 1783611590 +0800\n\nUpdate install_latest.sh",
+          "verified_at": "2026-07-09T15:39:50Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/12b8e09cbf01d5495658190badc14e54b59e807d",
+      "html_url": "https://github.com/3899/SimAdmin/commit/12b8e09cbf01d5495658190badc14e54b59e807d",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/12b8e09cbf01d5495658190badc14e54b59e807d/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "06a9ea8897f5c8f61b6df631a510d6b74398beef",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/06a9ea8897f5c8f61b6df631a510d6b74398beef",
+          "html_url": "https://github.com/3899/SimAdmin/commit/06a9ea8897f5c8f61b6df631a510d6b74398beef"
+        }
+      ]
+    },
+    {
+      "sha": "7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+      "node_id": "C_kwDOSQqFM9oAKDczNTllMzg4M2Y5ZTRiMDk3MmI5ZDE5NGQzMDUyN2ZmOWVkMDFjNmY",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:41:02Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:41:02Z"
+        },
+        "message": "Update build-lpac-compat.yml",
+        "tree": {
+          "sha": "1960b7ce8085bb9e7ff4e2a0d25c9ddc8cdd4e87",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/1960b7ce8085bb9e7ff4e2a0d25c9ddc8cdd4e87"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8EOCRC1aQ7uu5UhlAAAi+oQAFiNx//Tvg5viV/wjqU5f66u\nxhj0HniUag8hkDy6CseGC0yyGmEIMUm1J4DJUW4eJkIO5RUNgDOf0riKrC0bMRIE\n2qsLA0YnS2yoaI5aYKQVAKS6IVai/FBl2+VEoTQumX4zikDPSfUw4MOQbidxD8Sh\nZGzPhVadT1dIJbMhh/wKm/Qpo1Z0fEfnBcTedqp9r+F+NBx9OufHi/hlPlCdnIKa\nGKznTIY67sdTC/6HWoEI/cOi8fcnyuR11lzyO1gYE3Eitjxpg0K+H/PuRy8xe8uc\no7/ziwiyFhuyxU07c5MT5lfeHRdmDtEjUUdunkNTrOH2uOH1cx8i/wT7VAJIHsOV\n7OTvjcbNxTC5mAOiPClA/6Zw4vSj+7NMaGMIUo4b3E2ztu+MXLAu+4Zdp7ToVcME\npcDXADlxODmuk8wwx9zzxHu34RZT3i8dsu6LS6kmy7xtrrRsDupxT9niMFnWinjJ\ndo7XK11fLXd03hz6jvJl2YVaij/PXFQ69dNtrpsrMNi0S3xkCR3uZxqEIwN4eMC7\nr2JGKIJJQ8HOONO2dMiwg9u+bwRpUcEkZEBsZ5GNNU/J6f9IfZ7RLc2/WxVxsRdr\nl8hA63PXrxwxvqv3gkeN3uUouV7DZaknjukxbODF9laxXK2SDVpVc/AfG49QsKAl\nK7n/wz1P0kDR7Sqwx76s\n=sogx\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 1960b7ce8085bb9e7ff4e2a0d25c9ddc8cdd4e87\nparent 12b8e09cbf01d5495658190badc14e54b59e807d\nauthor bbvv77 <mvc@li.cm> 1783611662 +0800\ncommitter GitHub <noreply@github.com> 1783611662 +0800\n\nUpdate build-lpac-compat.yml",
+          "verified_at": "2026-07-09T15:41:03Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+      "html_url": "https://github.com/3899/SimAdmin/commit/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/7359e3883f9e4b0972b9d194d30527ff9ed01c6f/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "12b8e09cbf01d5495658190badc14e54b59e807d",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/12b8e09cbf01d5495658190badc14e54b59e807d",
+          "html_url": "https://github.com/3899/SimAdmin/commit/12b8e09cbf01d5495658190badc14e54b59e807d"
+        }
+      ]
+    },
+    {
+      "sha": "29c22c914acb9cd14711090a48f0115f52d189b8",
+      "node_id": "C_kwDOSQqFM9oAKDI5YzIyYzkxNGFjYjljZDE0NzExMDkwYTQ4ZjAxMTVmNTJkMTg5Yjg",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T15:41:26Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T15:41:26Z"
+        },
+        "message": "Update build-lpac-compat-x64.yml",
+        "tree": {
+          "sha": "d27a511dee9d1226428430b192332421b0ea0992",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/d27a511dee9d1226428430b192332421b0ea0992"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/29c22c914acb9cd14711090a48f0115f52d189b8",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8EmCRC1aQ7uu5UhlAAAvu4QAKgiXah9PgcoOmQKHkNaikIJ\nF3si//ylmX2cwfeA+iKJmluy8Ngm0gg0ti6icS7RnUsnalA6XDUyyR2Jmk6FwasP\nCAIzcoLpLwqP9q6y2sdErcvpvJ6mabERrPfYp/qnS7puUv7dX/9GU9LpEYjwy3Mo\nOYqit/H4N8S2/rLUDuLTgph7RzEL433k0W9x9OMtdQcuOlzoEnNPFZVpM9mSxNDx\n1ti4QCK1wSRx7HhUoz51HdIJY8o20xyiiKqxr2ZJN1mpLdVkKBhWxQA6nGRBTGfY\naYTlHmNyu++K2Nl34IGBsl6J0IyBucFXs0G/SXaatJMV21pLKVJdwrpSxF0FEPvB\nLmYJPAkeePRCukhnpW2JUlBJUBGBZzoS0KM2ojupyTyregVAjQg1gLNMofVcQ72k\nfFrkf4Gof4wgmJChuoaVQg3AdSpjKIK46rt77bKGCRYWew1+yParWKxTD658gvQg\nfopYq8T1xbczV0SGc26fW27kQWrUQe5ugLbdJAoR3irSIQWk843ZZjrfqi9B0dNS\njSbNvJiqX3rj71TiAMvo82X+jxzeYw5ImOiq0OZE5KculTFnzPdFES8rMu1/3DoF\nmJ1Ke8EK5tTrS3EhJPBwyDy6XfgznvLNGLsg+LT9wxOBwLdkr3Y8J9dyrQ9T7Spx\n+W7WTNAcstMFS+GWLhC2\n=K8Cr\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree d27a511dee9d1226428430b192332421b0ea0992\nparent 7359e3883f9e4b0972b9d194d30527ff9ed01c6f\nauthor bbvv77 <mvc@li.cm> 1783611686 +0800\ncommitter GitHub <noreply@github.com> 1783611686 +0800\n\nUpdate build-lpac-compat-x64.yml",
+          "verified_at": "2026-07-09T15:41:27Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/29c22c914acb9cd14711090a48f0115f52d189b8",
+      "html_url": "https://github.com/3899/SimAdmin/commit/29c22c914acb9cd14711090a48f0115f52d189b8",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/29c22c914acb9cd14711090a48f0115f52d189b8/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/7359e3883f9e4b0972b9d194d30527ff9ed01c6f",
+          "html_url": "https://github.com/3899/SimAdmin/commit/7359e3883f9e4b0972b9d194d30527ff9ed01c6f"
+        }
+      ]
+    },
+    {
+      "sha": "d944e385aa8762b0b46d1eef55309529a1e47e71",
+      "node_id": "C_kwDOSQqFM9oAKGQ5NDRlMzg1YWE4NzYyYjBiNDZkMWVlZjU1MzA5NTI5YTFlNDdlNzE",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-09T16:01:00Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-09T16:01:00Z"
+        },
+        "message": "aarch64/arm64 or x86_64/amd64",
+        "tree": {
+          "sha": "e7b01567312156f06aede80b71555a3b3d000a1f",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/e7b01567312156f06aede80b71555a3b3d000a1f"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/d944e385aa8762b0b46d1eef55309529a1e47e71",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqT8W8CRC1aQ7uu5UhlAAAB0oQAHzJcQlgKoYUkzSS/xmx4yL+\nmFPloF3J3/Oc075tEJr884QGr7nx4bn1LF507lffgHZdvfIKDR9HGEIRHaz5sA6j\nDzYWE26ivqAULegl7juTdMPj/UoDjrk6fqbhs67fjmjXhdlwdnXsIOJDiODwePye\nunlzfWc+BlvHb2iF7TIlR6CgppNz+A+Gq45kaDDbCdi4WjPbbAy5PeQ0JNVBGhca\nymNmUA4v6SaObWpYkR2vkOF7MQY9xyPzVjc/sy15jsBqutNzsoZojXEeQd3vTmIQ\nJJ8WPrLV/zJvSnKFUQiyDhVKTfXoCHoAcEZr7LwB6rWmyJmLnYOPfPIWB1byI2wI\nHW68x3tHenxQ7DV50eol+m0wuq1JWS4dG1LlirXOFsudEZxI7KcdqZqMS7Nq6ReY\nmnvMXjtgL4SvF+hC6jXDW8poiRWdHDNtfXO2njuU6CmXc7Vc5p7WtEZK6iT/rwxR\nHGwP7BsLUvSClkiAWYQ6ea6PxlrIINvX885031Sl1E2ZV62v9Vm0BvWY2JFIhsAA\n8vCoFY2nwESpqPelAyyX1juQsYxsVp135o6jWtglrUSRZdIzTldFyVQxP3fD+zHv\nJ00HtSzuCCZTiIFK8otapIjDETvjkEV8+pzFPV/8UP03sGpT+7+oSBQnXWZGvVqN\nAj3WV2VXBW4Z/4gKXjq/\n=LG6X\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree e7b01567312156f06aede80b71555a3b3d000a1f\nparent 29c22c914acb9cd14711090a48f0115f52d189b8\nauthor bbvv77 <mvc@li.cm> 1783612860 +0800\ncommitter GitHub <noreply@github.com> 1783612860 +0800\n\naarch64/arm64 or x86_64/amd64",
+          "verified_at": "2026-07-09T16:01:01Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/d944e385aa8762b0b46d1eef55309529a1e47e71",
+      "html_url": "https://github.com/3899/SimAdmin/commit/d944e385aa8762b0b46d1eef55309529a1e47e71",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/d944e385aa8762b0b46d1eef55309529a1e47e71/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "29c22c914acb9cd14711090a48f0115f52d189b8",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/29c22c914acb9cd14711090a48f0115f52d189b8",
+          "html_url": "https://github.com/3899/SimAdmin/commit/29c22c914acb9cd14711090a48f0115f52d189b8"
+        }
+      ]
+    },
+    {
+      "sha": "1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "node_id": "C_kwDOSQqFM9oAKDFiM2Y1NzYwYTBjOWVjMWQzZWNjOTNmMGFjNTMzZmEwNzRlMjQwNDk",
+      "commit": {
+        "author": {
+          "name": "bbvv77",
+          "email": "mvc@li.cm",
+          "date": "2026-07-17T19:02:44Z"
+        },
+        "committer": {
+          "name": "GitHub",
+          "email": "noreply@github.com",
+          "date": "2026-07-17T19:02:44Z"
+        },
+        "message": "Merge pull request #1 from 3899/main\n\nup",
+        "tree": {
+          "sha": "3708c85c6cb83f2c3f690255843e5d78acb2fcba",
+          "url": "https://api.github.com/repos/3899/SimAdmin/git/trees/3708c85c6cb83f2c3f690255843e5d78acb2fcba"
+        },
+        "url": "https://api.github.com/repos/3899/SimAdmin/git/commits/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+        "comment_count": 0,
+        "verification": {
+          "verified": true,
+          "reason": "valid",
+          "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqWnxUCRC1aQ7uu5UhlAAA5aQQAEGC2QIkN2O3dZ7efSdyhb33\nXEn+vlER9qgZ/D+wk0tluCPrrF3joJemA2rDNaHH4SIHBAVgmRlbD7CLDlIPtoIu\naaF5D14YZVd60UikvL/UscIX6axAw1/yXkRLMYaKLcNf7W9akC3Wd4mrlDLdCVmr\nxaE29VdGEpRQnTmDES2mrUnKz2GLmb4hnYcire21xfG6ImbigkxwnEghJXyRjAQS\nUJ4ibP+OIirNtZ9xbKXX41gfie/8HJDJA+bBSLuLc+CzqALAxB32mlWi3A7wJAvd\nqMvSOCQcUHorpv3iUV4/pcB7X/2vEUbr1h41SQ87bVDiZtTEkGg5T43abtc+xAbe\nZVhpho9QXQ4GSQ1VIkbKT15Y3vTb+Ux1cGlOHI9nP43ka1DEdX1bAfrMiUWRBgZG\ncr/5vK2TPWh26eUNpZscsp8eS31L2kE8ZExKZdJ2xZnqLuHaEfFdXrp9rk+xNcTQ\nLg3qIh2TnSQ+SxDpDj1XQh5MK61/OUiotT6iMwIJuGhJ+Sjb/F7gC3xxGzs1uTyl\nIYJH5f/eEheR458gR02MN3XQhKkrtaT1UiXC3O7plHvLd5rSxMdaFUa/76BCz1/E\nIORdwxCHQlg6g8FpTHdj89uJvnwe395bEWUh+J9QKx3PNzkoteaWaPb07OWTrbya\nqhNPqu5IKwBS2vP/p9bk\n=dYSG\n-----END PGP SIGNATURE-----\n",
+          "payload": "tree 3708c85c6cb83f2c3f690255843e5d78acb2fcba\nparent d944e385aa8762b0b46d1eef55309529a1e47e71\nparent 8a32bc932c831205b3ca375e6d5e1ed371942f0a\nauthor bbvv77 <mvc@li.cm> 1784314964 +0800\ncommitter GitHub <noreply@github.com> 1784314964 +0800\n\nMerge pull request #1 from 3899/main\n\nup",
+          "verified_at": "2026-07-17T19:02:45Z"
+        }
+      },
+      "url": "https://api.github.com/repos/3899/SimAdmin/commits/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "html_url": "https://github.com/3899/SimAdmin/commit/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049",
+      "comments_url": "https://api.github.com/repos/3899/SimAdmin/commits/1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049/comments",
+      "author": {
+        "login": "bbvv77",
+        "id": 8171486,
+        "node_id": "MDQ6VXNlcjgxNzE0ODY=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8171486?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/bbvv77",
+        "html_url": "https://github.com/bbvv77",
+        "followers_url": "https://api.github.com/users/bbvv77/followers",
+        "following_url": "https://api.github.com/users/bbvv77/following{/other_user}",
+        "gists_url": "https://api.github.com/users/bbvv77/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/bbvv77/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/bbvv77/subscriptions",
+        "organizations_url": "https://api.github.com/users/bbvv77/orgs",
+        "repos_url": "https://api.github.com/users/bbvv77/repos",
+        "events_url": "https://api.github.com/users/bbvv77/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/bbvv77/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "web-flow",
+        "id": 19864447,
+        "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+        "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/web-flow",
+        "html_url": "https://github.com/web-flow",
+        "followers_url": "https://api.github.com/users/web-flow/followers",
+        "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+        "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+        "organizations_url": "https://api.github.com/users/web-flow/orgs",
+        "repos_url": "https://api.github.com/users/web-flow/repos",
+        "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/web-flow/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "d944e385aa8762b0b46d1eef55309529a1e47e71",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/d944e385aa8762b0b46d1eef55309529a1e47e71",
+          "html_url": "https://github.com/3899/SimAdmin/commit/d944e385aa8762b0b46d1eef55309529a1e47e71"
+        },
+        {
+          "sha": "8a32bc932c831205b3ca375e6d5e1ed371942f0a",
+          "url": "https://api.github.com/repos/3899/SimAdmin/commits/8a32bc932c831205b3ca375e6d5e1ed371942f0a",
+          "html_url": "https://github.com/3899/SimAdmin/commit/8a32bc932c831205b3ca375e6d5e1ed371942f0a"
+        }
+      ]
+    }
+  ]
+}

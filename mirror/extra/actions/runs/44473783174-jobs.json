@@ -1,0 +1,769 @@
+{
+  "total_count": 5,
+  "jobs": [
+    {
+      "id": 135389310365,
+      "run_id": 44473783174,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/44473783174",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAfhdTtnQ",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/135389310365",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/44473783174/job/135389310365",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T06:39:41Z",
+      "started_at": "2026-11-19T06:39:43Z",
+      "completed_at": "2026-11-19T06:39:48Z",
+      "name": "Resolve version & build matrix",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T06:39:44Z",
+          "completed_at": "2026-11-19T06:39:44Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T06:39:44Z",
+          "completed_at": "2026-11-19T06:39:46Z"
+        },
+        {
+          "name": "Resolve version and dynamic matrix",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T06:39:46Z",
+          "completed_at": "2026-11-19T06:39:46Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-19T06:39:46Z",
+          "completed_at": "2026-11-19T06:39:46Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-19T06:39:46Z",
+          "completed_at": "2026-11-19T06:39:46Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/135389310365",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000868,
+      "runner_name": "GitHub Actions 1000000868",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135389357341,
+      "run_id": 44473783174,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/44473783174",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAfhdWlHQ",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/135389357341",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/44473783174/job/135389357341",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T06:39:48Z",
+      "started_at": "2026-11-19T06:39:50Z",
+      "completed_at": "2026-11-19T06:46:09Z",
+      "name": "Build standard (x86_64)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T06:39:51Z",
+          "completed_at": "2026-11-19T06:39:53Z"
+        },
+        {
+          "name": "Checkout repository (main)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T06:39:53Z",
+          "completed_at": "2026-11-19T06:39:55Z"
+        },
+        {
+          "name": "Sync version numbers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T06:39:55Z",
+          "completed_at": "2026-11-19T06:39:55Z"
+        },
+        {
+          "name": "Install Rust toolchain",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T06:39:55Z",
+          "completed_at": "2026-11-19T06:40:07Z"
+        },
+        {
+          "name": "Install native build tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T06:40:07Z",
+          "completed_at": "2026-11-19T06:42:21Z"
+        },
+        {
+          "name": "Verify ARMv7 helper scripts",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-11-19T06:42:21Z",
+          "completed_at": "2026-11-19T06:42:21Z"
+        },
+        {
+          "name": "Install cross",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-11-19T06:42:21Z",
+          "completed_at": "2026-11-19T06:42:21Z"
+        },
+        {
+          "name": "Clean previous build outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-19T06:42:21Z",
+          "completed_at": "2026-11-19T06:42:21Z"
+        },
+        {
+          "name": "Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-11-19T06:42:21Z",
+          "completed_at": "2026-11-19T06:42:21Z"
+        },
+        {
+          "name": "Build backend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-19T06:42:21Z",
+          "completed_at": "2026-11-19T06:45:12Z"
+        },
+        {
+          "name": "ARMv7 QEMU startup smoke test",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-11-19T06:45:12Z",
+          "completed_at": "2026-11-19T06:45:12Z"
+        },
+        {
+          "name": "Compress backend with UPX",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-11-19T06:45:12Z",
+          "completed_at": "2026-11-19T06:45:17Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-19T06:45:17Z",
+          "completed_at": "2026-11-19T06:45:18Z"
+        },
+        {
+          "name": "Setup pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-19T06:45:18Z",
+          "completed_at": "2026-11-19T06:45:19Z"
+        },
+        {
+          "name": "Build frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-19T06:45:19Z",
+          "completed_at": "2026-11-19T06:46:00Z"
+        },
+        {
+          "name": "Package OTA",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-11-19T06:46:00Z",
+          "completed_at": "2026-11-19T06:46:00Z"
+        },
+        {
+          "name": "Upload OTA artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-11-19T06:46:00Z",
+          "completed_at": "2026-11-19T06:46:02Z"
+        },
+        {
+          "name": "Post Setup pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-11-19T06:46:02Z",
+          "completed_at": "2026-11-19T06:46:03Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-11-19T06:46:03Z",
+          "completed_at": "2026-11-19T06:46:03Z"
+        },
+        {
+          "name": "Post Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-11-19T06:46:03Z",
+          "completed_at": "2026-11-19T06:46:07Z"
+        },
+        {
+          "name": "Post Checkout repository (main)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-11-19T06:46:07Z",
+          "completed_at": "2026-11-19T06:46:07Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-11-19T06:46:07Z",
+          "completed_at": "2026-11-19T06:46:07Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/135389357341",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000870,
+      "runner_name": "GitHub Actions 1000000870",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135389357380,
+      "run_id": 44473783174,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/44473783174",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAfhdWlRA",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/135389357380",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/44473783174/job/135389357380",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T06:39:48Z",
+      "started_at": "2026-11-19T06:39:50Z",
+      "completed_at": "2026-11-19T06:43:43Z",
+      "name": "Build standard (armv7)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T06:39:51Z",
+          "completed_at": "2026-11-19T06:39:53Z"
+        },
+        {
+          "name": "Checkout repository (main)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T06:39:53Z",
+          "completed_at": "2026-11-19T06:39:55Z"
+        },
+        {
+          "name": "Sync version numbers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T06:39:55Z",
+          "completed_at": "2026-11-19T06:39:55Z"
+        },
+        {
+          "name": "Install Rust toolchain",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T06:39:55Z",
+          "completed_at": "2026-11-19T06:40:03Z"
+        },
+        {
+          "name": "Install native build tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T06:40:03Z",
+          "completed_at": "2026-11-19T06:40:06Z"
+        },
+        {
+          "name": "Verify ARMv7 helper scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-19T06:40:06Z",
+          "completed_at": "2026-11-19T06:40:06Z"
+        },
+        {
+          "name": "Install cross",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-19T06:40:06Z",
+          "completed_at": "2026-11-19T06:40:27Z"
+        },
+        {
+          "name": "Clean previous build outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-19T06:40:27Z",
+          "completed_at": "2026-11-19T06:40:27Z"
+        },
+        {
+          "name": "Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-11-19T06:40:27Z",
+          "completed_at": "2026-11-19T06:40:28Z"
+        },
+        {
+          "name": "Build backend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-19T06:40:28Z",
+          "completed_at": "2026-11-19T06:43:03Z"
+        },
+        {
+          "name": "ARMv7 QEMU startup smoke test",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-11-19T06:43:03Z",
+          "completed_at": "2026-11-19T06:43:09Z"
+        },
+        {
+          "name": "Compress backend with UPX",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-11-19T06:43:09Z",
+          "completed_at": "2026-11-19T06:43:09Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-19T06:43:09Z",
+          "completed_at": "2026-11-19T06:43:09Z"
+        },
+        {
+          "name": "Setup pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-19T06:43:09Z",
+          "completed_at": "2026-11-19T06:43:10Z"
+        },
+        {
+          "name": "Build frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-19T06:43:10Z",
+          "completed_at": "2026-11-19T06:43:35Z"
+        },
+        {
+          "name": "Package OTA",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-11-19T06:43:35Z",
+          "completed_at": "2026-11-19T06:43:36Z"
+        },
+        {
+          "name": "Upload OTA artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-11-19T06:43:36Z",
+          "completed_at": "2026-11-19T06:43:38Z"
+        },
+        {
+          "name": "Post Setup pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-11-19T06:43:38Z",
+          "completed_at": "2026-11-19T06:43:38Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-11-19T06:43:38Z",
+          "completed_at": "2026-11-19T06:43:38Z"
+        },
+        {
+          "name": "Post Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-11-19T06:43:38Z",
+          "completed_at": "2026-11-19T06:43:41Z"
+        },
+        {
+          "name": "Post Checkout repository (main)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-11-19T06:43:41Z",
+          "completed_at": "2026-11-19T06:43:41Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-11-19T06:43:41Z",
+          "completed_at": "2026-11-19T06:43:41Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/135389357380",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000869,
+      "runner_name": "GitHub Actions 1000000869",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135389357402,
+      "run_id": 44473783174,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/44473783174",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAfhdWlWg",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/135389357402",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/44473783174/job/135389357402",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T06:39:48Z",
+      "started_at": "2026-11-19T06:39:53Z",
+      "completed_at": "2026-11-19T06:43:38Z",
+      "name": "Build standard (aarch64)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T06:39:53Z",
+          "completed_at": "2026-11-19T06:39:54Z"
+        },
+        {
+          "name": "Checkout repository (main)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T06:39:54Z",
+          "completed_at": "2026-11-19T06:39:56Z"
+        },
+        {
+          "name": "Sync version numbers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T06:39:56Z",
+          "completed_at": "2026-11-19T06:39:56Z"
+        },
+        {
+          "name": "Install Rust toolchain",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T06:39:56Z",
+          "completed_at": "2026-11-19T06:39:58Z"
+        },
+        {
+          "name": "Install native build tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T06:39:58Z",
+          "completed_at": "2026-11-19T06:40:13Z"
+        },
+        {
+          "name": "Verify ARMv7 helper scripts",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-11-19T06:40:13Z",
+          "completed_at": "2026-11-19T06:40:13Z"
+        },
+        {
+          "name": "Install cross",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-11-19T06:40:13Z",
+          "completed_at": "2026-11-19T06:40:13Z"
+        },
+        {
+          "name": "Clean previous build outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-19T06:40:13Z",
+          "completed_at": "2026-11-19T06:40:13Z"
+        },
+        {
+          "name": "Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-11-19T06:40:13Z",
+          "completed_at": "2026-11-19T06:40:14Z"
+        },
+        {
+          "name": "Build backend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-19T06:40:14Z",
+          "completed_at": "2026-11-19T06:42:48Z"
+        },
+        {
+          "name": "ARMv7 QEMU startup smoke test",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-11-19T06:42:48Z",
+          "completed_at": "2026-11-19T06:42:48Z"
+        },
+        {
+          "name": "Compress backend with UPX",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-11-19T06:42:48Z",
+          "completed_at": "2026-11-19T06:42:54Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-11-19T06:42:54Z",
+          "completed_at": "2026-11-19T06:42:55Z"
+        },
+        {
+          "name": "Setup pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-19T06:42:55Z",
+          "completed_at": "2026-11-19T06:42:56Z"
+        },
+        {
+          "name": "Build frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-19T06:42:56Z",
+          "completed_at": "2026-11-19T06:43:32Z"
+        },
+        {
+          "name": "Package OTA",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-11-19T06:43:32Z",
+          "completed_at": "2026-11-19T06:43:32Z"
+        },
+        {
+          "name": "Upload OTA artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-11-19T06:43:32Z",
+          "completed_at": "2026-11-19T06:43:33Z"
+        },
+        {
+          "name": "Post Setup pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-11-19T06:43:33Z",
+          "completed_at": "2026-11-19T06:43:33Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-11-19T06:43:33Z",
+          "completed_at": "2026-11-19T06:43:33Z"
+        },
+        {
+          "name": "Post Cache Rust dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-11-19T06:43:33Z",
+          "completed_at": "2026-11-19T06:43:36Z"
+        },
+        {
+          "name": "Post Checkout repository (main)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-11-19T06:43:36Z",
+          "completed_at": "2026-11-19T06:43:36Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-11-19T06:43:36Z",
+          "completed_at": "2026-11-19T06:43:36Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/135389357402",
+      "labels": [
+        "ubuntu-24.04-arm"
+      ],
+      "runner_id": 1000000871,
+      "runner_name": "GitHub Actions 1000000871",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 135391930107,
+      "run_id": 44473783174,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/44473783174",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAAfhfzm-w",
+      "head_sha": "df53ef8ca899ea5ebcdd62d70615f09d484e37aa",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/135391930107",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/44473783174/job/135391930107",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-19T06:46:10Z",
+      "started_at": "2026-11-19T06:46:11Z",
+      "completed_at": "2026-11-19T06:46:22Z",
+      "name": "Publish and mount release",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-19T06:46:12Z",
+          "completed_at": "2026-11-19T06:46:13Z"
+        },
+        {
+          "name": "Checkout repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-19T06:46:13Z",
+          "completed_at": "2026-11-19T06:46:15Z"
+        },
+        {
+          "name": "Download all OTA artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-19T06:46:15Z",
+          "completed_at": "2026-11-19T06:46:16Z"
+        },
+        {
+          "name": "Publish OTA packages and sync release notes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-19T06:46:16Z",
+          "completed_at": "2026-11-19T06:46:20Z"
+        },
+        {
+          "name": "Build step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-19T06:46:20Z",
+          "completed_at": "2026-11-19T06:46:20Z"
+        },
+        {
+          "name": "Post Checkout repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-19T06:46:20Z",
+          "completed_at": "2026-11-19T06:46:20Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-11-19T06:46:20Z",
+          "completed_at": "2026-11-19T06:46:20Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/135391930107",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000882,
+      "runner_name": "GitHub Actions 1000000882",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

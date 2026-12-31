@@ -1,0 +1,65 @@
+{
+  "total_count": 3,
+  "artifacts": [
+    {
+      "id": 11602503540,
+      "node_id": "MDg6QXJ0aWZhY3QxMTYwMjUwMzU0MA==",
+      "name": "ota-standard-x86_64",
+      "size_in_bytes": 4757779,
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/artifacts/11602503540",
+      "archive_download_url": "https://api.github.com/repos/3899/SimAdmin/actions/artifacts/11602503540/zip",
+      "expired": false,
+      "digest": "sha256:1969eab1d9669d093e043a21610115f8c8668182c0edf193b430d1b892982bb2",
+      "created_at": "2026-10-09T07:54:21Z",
+      "updated_at": "2026-10-09T07:54:21Z",
+      "expires_at": "2027-01-07T07:51:08Z",
+      "workflow_run": {
+        "id": 37901397495,
+        "repository_id": 1225426227,
+        "head_repository_id": 1225426227,
+        "head_branch": "main",
+        "head_sha": "79744e2bbf515d967084a8f027157ff6f88bb5b7"
+      }
+    },
+    {
+      "id": 11602408888,
+      "node_id": "MDg6QXJ0aWZhY3QxMTYwMjQwODg4OA==",
+      "name": "ota-standard-armv7",
+      "size_in_bytes": 5327720,
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/artifacts/11602408888",
+      "archive_download_url": "https://api.github.com/repos/3899/SimAdmin/actions/artifacts/11602408888/zip",
+      "expired": false,
+      "digest": "sha256:9852790018261319f0025e0014accae27c95a44f1398c5aedc1c0f5c04260550",
+      "created_at": "2026-10-09T07:55:15Z",
+      "updated_at": "2026-10-09T07:55:15Z",
+      "expires_at": "2027-01-07T07:51:08Z",
+      "workflow_run": {
+        "id": 37901397495,
+        "repository_id": 1225426227,
+        "head_repository_id": 1225426227,
+        "head_branch": "main",
+        "head_sha": "79744e2bbf515d967084a8f027157ff6f88bb5b7"
+      }
+    },
+    {
+      "id": 11602393719,
+      "node_id": "MDg6QXJ0aWZhY3QxMTYwMjM5MzcxOQ==",
+      "name": "ota-standard-aarch64",
+      "size_in_bytes": 4424405,
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/artifacts/11602393719",
+      "archive_download_url": "https://api.github.com/repos/3899/SimAdmin/actions/artifacts/11602393719/zip",
+      "expired": false,
+      "digest": "sha256:326e6677f347408b700556aff8c19af56f769de8df38827cb1d258eb44989fb6",
+      "created_at": "2026-10-09T07:54:19Z",
+      "updated_at": "2026-10-09T07:54:19Z",
+      "expires_at": "2027-01-07T07:51:08Z",
+      "workflow_run": {
+        "id": 37901397495,
+        "repository_id": 1225426227,
+        "head_repository_id": 1225426227,
+        "head_branch": "main",
+        "head_sha": "79744e2bbf515d967084a8f027157ff6f88bb5b7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 77374157862,
+      "run_id": 26286143123,
+      "workflow_name": "Build-OTA-Package",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/26286143123",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAASA9v0Jg",
+      "head_sha": "0681e20297b458825548c13c609d6aada092566d",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/77374157862",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/26286143123/job/77374157862",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-05-22T11:51:43Z",
+      "started_at": "2026-05-22T11:51:45Z",
+      "completed_at": "2026-05-22T11:54:48Z",
+      "name": "Build OTA Package",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/77374157862",
+      "labels": [
+        "ubuntu-24.04-arm"
+      ],
+      "runner_id": 1000000183,
+      "runner_name": "GitHub Actions 1000000183",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

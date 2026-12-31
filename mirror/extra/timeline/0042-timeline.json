@@ -1,0 +1,35 @@
+[
+  {
+    "id": 38587931143,
+    "node_id": "CE_lADOSQqFM88AAAABmAZH888AAAAI_AUaBw",
+    "url": "https://api.github.com/repos/3899/SimAdmin/issues/events/38587931143",
+    "actor": {
+      "login": "yuehun",
+      "id": 24507941,
+      "node_id": "MDQ6VXNlcjI0NTA3OTQx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24507941?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yuehun",
+      "html_url": "https://github.com/yuehun",
+      "followers_url": "https://api.github.com/users/yuehun/followers",
+      "following_url": "https://api.github.com/users/yuehun/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yuehun/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yuehun/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yuehun/subscriptions",
+      "organizations_url": "https://api.github.com/users/yuehun/orgs",
+      "repos_url": "https://api.github.com/users/yuehun/repos",
+      "events_url": "https://api.github.com/users/yuehun/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yuehun/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-12-08T07:22:56Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

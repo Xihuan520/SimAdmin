@@ -1,0 +1,853 @@
+{
+  "generated_at": "2026-12-31T20:11:13.874640+00:00",
+  "releases": 30,
+  "assets": [
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-aarch64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "fe81d6ff8a0bf4a95ea4dbacabe3769f1fd3badf0da452178251f7e3226421c2"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-armv7-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "1815e5e50f7ed834cf6ff3b260f36ac0ad0fbe0e749ae3981dd09999d84db305"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-full-aarch64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "017e31bd32b1b78021e53e859f015ab4ba422b032fe27183feaf0e43445686ff"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-full-armv7-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "32b1068bcadc852c34ea0bb804db64d1cf59089684c28d369cfb0e277b8fdd29"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-full-x86_64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "bf4e1a7ab201724fb595bdab1b6a118d7b38778f70421494f9ea54eee04c3073"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-volte-aarch64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "f420819d65bfe9cb4d0292d3d13bfdd7fb93ec8984df6a7a28d54547b97a9c87"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-volte-armv7-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "478cddddd5b66481cf83559936e0c894971f23a5c864d05e917aa1004fba008e"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-volte-x86_64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "b9543ceaa3cf33e10a9ea283fece416e2f2e325870e75f7850a32c5d6ffc0631"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-vowifi-aarch64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "68385153918f05e6209031db75876c813ac189bde8d1ba0a261461b3babf1633"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-vowifi-armv7-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "29c3ce3b391ebbb292bf589779f496740e883d0f5d02dff0b17abbbc44ac984b"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-vowifi-x86_64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "5e84980d45730ef4b5a5e966dc0ca06c08079f36b1cbb4903a99f752713a297b"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "simadmin-x86_64-v1.2.5.tar.gz",
+      "action": "uploaded",
+      "sha256": "f0347682a17a503e1104c6eb58e17a7e4a2c5b023009b901cdb1e2ba27e46c82"
+    },
+    {
+      "tag": "v1.2.5",
+      "name": "mirror-source-v1.2.5.tar.gz",
+      "action": "source",
+      "sha256": "a7bb16b7cbc5989350b506e985172a925d92452bdc6dfcb96f27a5b73bd968bd"
+    },
+    {
+      "tag": "v1.2.4",
+      "name": "simadmin-aarch64-v1.2.4.tar.gz",
+      "action": "uploaded",
+      "sha256": "1a7ad529039ad04f924da9f7fbf1dc02258d58c2cbccbbfc0244e376050f3b7a"
+    },
+    {
+      "tag": "v1.2.4",
+      "name": "simadmin-armv7-v1.2.4.tar.gz",
+      "action": "uploaded",
+      "sha256": "cb79c325102ffdd48e343ccc0489b3063c04ff1a3d7f82d996229bbfe4f2d292"
+    },
+    {
+      "tag": "v1.2.4",
+      "name": "simadmin-x86_64-v1.2.4.tar.gz",
+      "action": "uploaded",
+      "sha256": "a9b4d8273eeb503bfb5651a40c74048ecf90f99de66972b8a1fd721074ba349d"
+    },
+    {
+      "tag": "v1.2.4",
+      "name": "mirror-source-v1.2.4.tar.gz",
+      "action": "source",
+      "sha256": "c5a3d935fdfaa2d527b691bdab0c3593ba5efc8432df950c94ef14c63f9e0d91"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-aarch64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "677d1b949aa44dbd02980012829b32b6965b098b9909b4f3758011bbd6aa3a3b"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-armv7-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "ae281e3e9e4faa82bcb560114e08d7d48f948119084f3bddec5dbdb6c8585e72"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-full-aarch64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "62987a46264bc9f2178cdc2294ea3d8418a40fca218051723f5ae82841510579"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-full-armv7-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "8ea621deb72245fac725e568b8ad50b88be8b8b31a6dfa7afa91a152954d32bd"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-full-x86_64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "098e9693a09b2a78cd517e26788fb68c73c44c85fd69ae09f29e1a3028a8cacc"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-volte-aarch64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "61d81f5b5f68d8df338d3eb48cd8de0d16fe92e4515bcdcd337cb3e6cb5a4bf8"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-volte-armv7-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "c9158715d4e8bce890762a5e66f0e5766671607e522d804a286048992a8e0185"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-volte-x86_64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "3fb5553947251a65faec552b80b86ffb316ea490b4af748e7b9a821d29cf3b33"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-vowifi-aarch64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "29c0309616faa274eb06c4e60aa844f952aaf29b99418818467bf5c09eab045e"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-vowifi-armv7-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "d138483b2a5cb302c9119d818079de7546f9c33c1a84c9467ed4c03cf6ea6144"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-vowifi-x86_64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "2e048765d14ad580856a20dd639e2a4df9d745821aaaebb37a250eb750bf8670"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "simadmin-x86_64-v1.2.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "e8c99b1be367cc7ae8ed0e70e26458d094791bbb61d0e7022fdab765a45779e8"
+    },
+    {
+      "tag": "v1.2.3",
+      "name": "mirror-source-v1.2.3.tar.gz",
+      "action": "source",
+      "sha256": "61ab2442aada4e67f43c9e35b472fbde9690b6b8cadbe8036d1a38b4189b4132"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-aarch64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "d0fa199aecb0b7a394a7b48c31d8dbf97d09099ebc591edb17f0853771f54e8d"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-armv7-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "5156bf254797046b89efd9ba4467fa420e45c6fc7505a7b51011709ed9c6ea3f"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-full-aarch64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "5c4c379edd729203f884616a5ca92e061b168ce66682e1219c63cc5f48257428"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-full-armv7-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "133625758a2beea5f9d5f27d7d38d5fabb8b0a9632440c3a0c3c70e171dac062"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-full-x86_64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "b655022a27c2db9cb3b8309732682a5fdd34320271d6d6b8dbe6317a798424ed"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-volte-aarch64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "c1fa8cbc03a324c3e7e891a27bb200538afd4ef9e780875c102039085cc5916c"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-volte-armv7-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "2dab7e396100e0db091136d395a9787ff96cccff23cdc4a1199b0bdf2f25d75f"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-volte-x86_64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "34a18bb493a4b235c98c8a4303f5ca9852c43acc5fb1d2d700b7ceb0b7a3f406"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-vowifi-aarch64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "68b46737cecb3a4a505a200eee2261691d13dfc3009880cfefdfb9a57913dfcb"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-vowifi-armv7-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "6db90d79d9c0bc8bd66d4a9cfa125c80675d6b4c027dad0d2b1d4c4cba1c6089"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-vowifi-x86_64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "09079b29b988a71538a58086a8a87e95ecb750d9fa184d54446c2ba03e50a029"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "simadmin-x86_64-v1.2.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "b6f45105667373a00bb9cac3a451e1d0a94bacc700c136b7312ae2725313233e"
+    },
+    {
+      "tag": "v1.2.2",
+      "name": "mirror-source-v1.2.2.tar.gz",
+      "action": "source",
+      "sha256": "dcd06501fcb04f8967fdeb6258d4808ec32a77b633e8d3903fee66ea764b9d96"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-aarch64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "33a1278811b2e05e611b1d00c80354a2c95736c7632c14c1ee2b9a31668bc243"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-armv7-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "28029716855d607d168371378746b2cce0282631f926b885baa165bfddde8d86"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-full-aarch64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "d91370cf3673cd15e84ef109c697a20aa80872320e0d711166c7e9317ca02c1c"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-full-armv7-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "a529cf8a4a980cffb3603585d2a3c8fb000055cd6e604bde6b30f2f1806990b6"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-full-x86_64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "c57a11a9184137b548ca721ec5be2cd8b6ad430bfbdc3d90a4025292151b8edc"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-volte-aarch64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "c88d13d32fc18f6bb843247b4f15f8da577ab1e9f22f223e56cc8a1a5128f9b6"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-volte-armv7-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "0cdebf9cb5326800ee4e2a3f84de6b0048be125bec36838468ab36ea0f75a9ef"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-volte-x86_64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "be7ffe457423718b10b1d18bf1ff0da79a5f6ca328bdbd03cd023a932d5557b3"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-vowifi-aarch64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "feb843de0fe362cba3c01d6142d0606eddd0b113590a3957d2e2de9c210361f7"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-vowifi-armv7-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "b9810951c00d7205012f78a852f53a11d0801fa6d8fc4743c677c333eea78e09"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-vowifi-x86_64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "8c5628a23abe74c5623359afea2a2ab0384986da8eae6192e821a7e2e3b43b98"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "simadmin-x86_64-v1.2.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "faff38ac5fe407bae0d4e025b7057d8dcfcee7bc3bf32c947a91dad7dca19a1d"
+    },
+    {
+      "tag": "v1.2.1",
+      "name": "mirror-source-v1.2.1.tar.gz",
+      "action": "source",
+      "sha256": "f0e1b6a458884b373ea51fb30232b40b8b35c6369dee762bec9181eb1e5faf82"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-aarch64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "f8a6dbfbda6fd0ac0f9bd86f553c78e3b489f2d0dc2803515006a70616886d56"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-armv7-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "49e86192f96566e8f91b33f15727f14e70bde3bb6af718b04a548d2c924c5e09"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-full-aarch64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "9e3bb7b7605e9ebe4089ca73443da82c664f98570e5d6a91a8946a13398aaabb"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-full-armv7-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "64817a6b4adda9808b0f4c2af0a2a750fb5f09ed6b32eb1ba763dfbbbbc86c41"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-full-x86_64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "1c94b0f754ccea9e3947502377e66648c2461f8ac09d86f14e6140a1e5ebc143"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-volte-aarch64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "8a55f77e7f2bddea6806eff5ed0467b557366a622808d5572a4df7ed82f45fc2"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-volte-armv7-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "97ff71ca9b5e32097318f0b57f343a0021c9ede362c7519990350f4da9d05894"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-volte-x86_64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "c36f408fc1e8c0f2a458163f8028de8d3f7b5ee57c14c4bdd54d89fe55a7209f"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-vowifi-aarch64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "b6cf37ef1626795860ad82deb2050a3c65c202cb778363c85ad12dbc5abf7a9a"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-vowifi-armv7-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "97d4c9abbdf558f2acb8628bd539c661d6f5fec0e833e148ae7c6003a5380ad9"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-vowifi-x86_64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "23b6a85a2d19b9ff7886441a68c1b9a476b8e8457d86d51a19b52fc3ef2421f9"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "simadmin-x86_64-v1.2.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "25d784c6c41e0fc4174b98e8205a33b9919b32ca04a83adf3ac31932106c2295"
+    },
+    {
+      "tag": "v1.2.0",
+      "name": "mirror-source-v1.2.0.tar.gz",
+      "action": "source",
+      "sha256": "b7ee6541c4f525ac27ee5865904d09dafa5b80c1d74c1cf76ae86027823c9126"
+    },
+    {
+      "tag": "v1.1.12",
+      "name": "simadmin-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "d8b75d444ef14a44d905d0f35507d744ab0b7d3d4c84af2e063e8cf847848175"
+    },
+    {
+      "tag": "v1.1.12",
+      "name": "simadmin-wfc-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "230488a535c7eb5181b1d811b63315b641b9711370eaadad266ab2cdda572d29"
+    },
+    {
+      "tag": "v1.1.12",
+      "name": "simadmin-wfc-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "62ecadf97de9bb5d8fad3b4330ce313e93a32be469a196b4a9c85c14302880a9"
+    },
+    {
+      "tag": "v1.1.12",
+      "name": "simadmin-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "2f65f4bdf1a1010d718ad0dbc85c125b33171429c0fb9fbc8b4fce0f2738763b"
+    },
+    {
+      "tag": "v1.1.12",
+      "name": "mirror-source-v1.1.12.tar.gz",
+      "action": "source",
+      "sha256": "bfaff6a8a96967b1c04fed4fd383435b0285c7084e6d1f899a003d87e4081e82"
+    },
+    {
+      "tag": "v1.1.11",
+      "name": "simadmin-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "1335cd9927636b210c4b9de1841036ac2867b48e23d972e97c86f2a7949047be"
+    },
+    {
+      "tag": "v1.1.11",
+      "name": "simadmin-wfc-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "a234786c2c1391e499a782a5b602ae4caa2954c08905a6b7b126579d9c3c60ef"
+    },
+    {
+      "tag": "v1.1.11",
+      "name": "simadmin-wfc-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "3a5bfc4103bc5b34cf8529342bd58d060b74741702835e203fa52622d8bdc7b2"
+    },
+    {
+      "tag": "v1.1.11",
+      "name": "simadmin-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "2e7be5089f456d28a10939dd27fd0ae54bdc9b4212617912c6cb15e0e15bdd32"
+    },
+    {
+      "tag": "v1.1.11",
+      "name": "mirror-source-v1.1.11.tar.gz",
+      "action": "source",
+      "sha256": "a2414bdb6ad9c507b084336d70279f655858058c026619e9525846fcaed63cc2"
+    },
+    {
+      "tag": "v1.1.10",
+      "name": "simadmin-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "dcffccf465aea540348a5492b215f4622dfc1c618c539d7ffe0818a07cd91d87"
+    },
+    {
+      "tag": "v1.1.10",
+      "name": "simadmin-wfc-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "b7e759b28e93b509dee219663fd7d47fc8fd60eae7e388945be7d3335517e7d7"
+    },
+    {
+      "tag": "v1.1.10",
+      "name": "simadmin-wfc-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "8e5710271761401c56117da96786c1a168c84def0b0bfb39d2634f1c588988d8"
+    },
+    {
+      "tag": "v1.1.10",
+      "name": "simadmin-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "cca82901b09b39901837e584478e511c65f800c82874a1f8123d2f21838c1a23"
+    },
+    {
+      "tag": "v1.1.10",
+      "name": "mirror-source-v1.1.10.tar.gz",
+      "action": "source",
+      "sha256": "95ebb82f343bc2addc900961ddfc9ed8bbaab9ce1d14fbafaf37d2e227775d87"
+    },
+    {
+      "tag": "v1.1.9",
+      "name": "simadmin-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "d8f8985402702baa406d1763f56c982fec106dd706c5ba8ec83d1b564e471b38"
+    },
+    {
+      "tag": "v1.1.9",
+      "name": "simadmin-wfc-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "16b299d5dbfadc373947e75e592240c7afed57bb765be944426db84b94dd1f2a"
+    },
+    {
+      "tag": "v1.1.9",
+      "name": "simadmin-wfc-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "5cbfc857b212e901506cce472d3379e5eef5af2e2ce2e0b815ed1f0cc04efa65"
+    },
+    {
+      "tag": "v1.1.9",
+      "name": "simadmin-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "7b5735ae73bbd30827ff3759abef66605eba069b714588dd7019972e9e214075"
+    },
+    {
+      "tag": "v1.1.9",
+      "name": "mirror-source-v1.1.9.tar.gz",
+      "action": "source",
+      "sha256": "fc0c897102a250f4e494d96b3bbcde80867f33c21654467fbd9c29f96da41b53"
+    },
+    {
+      "tag": "v1.1.8",
+      "name": "simadmin-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "94d508ba1a374832360d6bf3c3640505f8925ed0b31e71698215530541267fa9"
+    },
+    {
+      "tag": "v1.1.8",
+      "name": "simadmin-wfc-aarch64.tar.gz",
+      "action": "uploaded",
+      "sha256": "93971c81179089b998201c97ca1b20bdd43399a971e785c6530057ce9769dd08"
+    },
+    {
+      "tag": "v1.1.8",
+      "name": "simadmin-wfc-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "4ffde3f9a4b157219793c89e58f59085660d2bcdbe9f7ebfab81f6a199bb49f9"
+    },
+    {
+      "tag": "v1.1.8",
+      "name": "simadmin-x86_64.tar.gz",
+      "action": "uploaded",
+      "sha256": "38852cc9148e3f46a05ad82b997a1e75c522b0b3cc6b4035fe552fdfba66981d"
+    },
+    {
+      "tag": "v1.1.8",
+      "name": "mirror-source-v1.1.8.tar.gz",
+      "action": "source",
+      "sha256": "b6cb26c800816b6d8cf11b40732e2f6c011194408e40c99b54814716022157f2"
+    },
+    {
+      "tag": "v1.1.7",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "a4cbd8daaffde4d4cfc5a69af7cbc5c0d1ddf15b04299d593cc14d1906bf4830"
+    },
+    {
+      "tag": "v1.1.7",
+      "name": "mirror-source-v1.1.7.tar.gz",
+      "action": "source",
+      "sha256": "df1c678ba442cec61ea0e75989e0d2e70020c65bf50d8cb708a2ad07846ad8d7"
+    },
+    {
+      "tag": "v1.1.6",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "3ae8ab90e39324f8e254a9618be79b62439acc7b4da14d516c1ff4857f8d35c7"
+    },
+    {
+      "tag": "v1.1.6",
+      "name": "mirror-source-v1.1.6.tar.gz",
+      "action": "source",
+      "sha256": "b94cf60b652ea4b15055387e19f5d987218da6faddd67302e261da3be8bdc962"
+    },
+    {
+      "tag": "v1.1.5",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "876ab55ba1f1692d7c5ecf389f8c7048b1bee5a6a60169b5a9a00a6075f48bd7"
+    },
+    {
+      "tag": "v1.1.5",
+      "name": "mirror-source-v1.1.5.tar.gz",
+      "action": "source",
+      "sha256": "e30184a8803beeaa1c3a1d38d43c4e4c3fc3bd432769c1b171b92891acafb450"
+    },
+    {
+      "tag": "v1.1.4",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "5cd42ef5818fb9bb0ffc5abea6b3b7e0011f331e3884840d4459d48d4b8de3b2"
+    },
+    {
+      "tag": "v1.1.4",
+      "name": "mirror-source-v1.1.4.tar.gz",
+      "action": "source",
+      "sha256": "d3aa65ac964067041ec5d050c9bb823d77e5e261a4a90d1f0a024f905eaf54ef"
+    },
+    {
+      "tag": "v1.1.3",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "08dd4d882a4e2dc784d4560b49d16cb8e3241d942f414d79851033082f64f265"
+    },
+    {
+      "tag": "v1.1.3",
+      "name": "simadmin_wificalling_v1.1.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "7b2b853eb46d617a5ae6a6846c62fa8fcb430405bc1546b525428449f681f8d3"
+    },
+    {
+      "tag": "v1.1.3",
+      "name": "mirror-source-v1.1.3.tar.gz",
+      "action": "source",
+      "sha256": "52b2c9de0c23a481041b66e23c83863f7b77537111c9db1779ad402a4845d639"
+    },
+    {
+      "tag": "v1.1.2",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "25262bb24825f6dd7ae5f883094a3aa1b5a29cdfc6a1c5731bf04f4e916a63ef"
+    },
+    {
+      "tag": "v1.1.2",
+      "name": "mirror-source-v1.1.2.tar.gz",
+      "action": "source",
+      "sha256": "166c223b8f48f6b195b907d2bb00fcbc3ccc56bb5402429daf52810cc02ae3eb"
+    },
+    {
+      "tag": "v1.1.1",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "a936a4b0aa5fcdb7a85ff476fd174976b29e3173433d442de548be30183d9957"
+    },
+    {
+      "tag": "v1.1.1",
+      "name": "mirror-source-v1.1.1.tar.gz",
+      "action": "source",
+      "sha256": "eea9cd23ce4679ce34d4d83d0075f21054ded2621e167b7b03260cc9b61b6097"
+    },
+    {
+      "tag": "v1.1.0",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "09f59ca670d270275ce2475c49ca1d00f1021256473ff2c5661ac8b40d20a774"
+    },
+    {
+      "tag": "v1.1.0",
+      "name": "mirror-source-v1.1.0.tar.gz",
+      "action": "source",
+      "sha256": "77737434cfdcb9b8dfc007a635b47189bbee7dba823ca98a3b1aa47745abc5e9"
+    },
+    {
+      "tag": "v1.0.9",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "eaa440e7850732b8cc481359967338f32d9e5e2508642b55f3f32d4fa14e8e2d"
+    },
+    {
+      "tag": "v1.0.9",
+      "name": "mirror-source-v1.0.9.tar.gz",
+      "action": "source",
+      "sha256": "bc7394e633b552527a3a51962bed015a1260ab337857d0a7ee0155ea4a74b47f"
+    },
+    {
+      "tag": "v1.0.8",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "aff2aa71a2f42277045f383f28b86ecb2afb70aa755ccfff111d07de90a56f87"
+    },
+    {
+      "tag": "v1.0.8",
+      "name": "mirror-source-v1.0.8.tar.gz",
+      "action": "source",
+      "sha256": "a4f4abd12d7be3372d022358ebb8f7abae27b0893cb90337f6baaeb2de0f0501"
+    },
+    {
+      "tag": "v1.0.7",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "3e4742b848e26d08fd3bb83c596955463f4e42dbe6d9b3b116d8cadf99229176"
+    },
+    {
+      "tag": "v1.0.7",
+      "name": "mirror-source-v1.0.7.tar.gz",
+      "action": "source",
+      "sha256": "89b08b0481e0485fab5fb63f0b13585f8a92e73629076cd5164caf2b88db8045"
+    },
+    {
+      "tag": "v1.0.6",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "56b51b1702e75321bed7e8d6796e915e8736e174eb9d4f5105a8b56e68834618"
+    },
+    {
+      "tag": "v1.0.6",
+      "name": "mirror-source-v1.0.6.tar.gz",
+      "action": "source",
+      "sha256": "2b540abfcb6d8bcbb0bd217577dc328ab0eb8200dd27592ae0e9dd643ff5670f"
+    },
+    {
+      "tag": "v1.0.5",
+      "name": "simadmin.tar.gz",
+      "action": "uploaded",
+      "sha256": "01cadd1a1e2ffd3bb266a180bfb6a3f55a2ace9cd5a8e2ebc05775c065117c96"
+    },
+    {
+      "tag": "v1.0.5",
+      "name": "mirror-source-v1.0.5.tar.gz",
+      "action": "source",
+      "sha256": "7f1f08f521a8946835dc862561aa1f28489669c53cad59b34e8c51d4644150c3"
+    },
+    {
+      "tag": "lpac",
+      "name": "lpac-linux-aarch64-glibc2.31.zip",
+      "action": "uploaded",
+      "sha256": "ffa4151f834adee9678b98a74329a635819f920441ae9d1c22312c5c4ac159ab"
+    },
+    {
+      "tag": "lpac",
+      "name": "lpac-linux-x86_64-glibc2.31.zip",
+      "action": "uploaded",
+      "sha256": "4184e129b85a99fd095e04f3b6948ded773b628a09f99476da093dcd280f50d3"
+    },
+    {
+      "tag": "lpac",
+      "name": "lpac.json",
+      "action": "uploaded",
+      "sha256": "2c597ad4bd575ad1e81c3a10836ba246d473e08d05e8fff1344f5fd7e2a8b291"
+    },
+    {
+      "tag": "lpac",
+      "name": "SHA256SUMS",
+      "action": "uploaded",
+      "sha256": "7dee9e7f8112cefd6a33bc5a9353355326c2e2023d61f9e85b12111360adb689"
+    },
+    {
+      "tag": "lpac",
+      "name": "mirror-source-lpac.tar.gz",
+      "action": "source",
+      "sha256": "59b8ae4a83ecc676ccd821930a68a9252e82093d15a2613f0bf2cedb0322db21"
+    },
+    {
+      "tag": "v1.0.4",
+      "name": "simadmin_1.0.4.tar.gz",
+      "action": "uploaded",
+      "sha256": "583802a712f83451f2f8d380737e7721960e042d40eca2744feda644269e2131"
+    },
+    {
+      "tag": "v1.0.4",
+      "name": "simadmin_latest.tar.gz",
+      "action": "uploaded",
+      "sha256": "583802a712f83451f2f8d380737e7721960e042d40eca2744feda644269e2131"
+    },
+    {
+      "tag": "v1.0.4",
+      "name": "mirror-source-v1.0.4.tar.gz",
+      "action": "source",
+      "sha256": "af6b23f2245f89010a5fd0d417a72af4b001ccec953972de5019a47c9abf73ff"
+    },
+    {
+      "tag": "v1.0.3",
+      "name": "simadmin_1.0.3.tar.gz",
+      "action": "uploaded",
+      "sha256": "07faaaa69904c1531fc8bf171ae0a784b9d2b7d99e5c93b2856b7b6e260b0a90"
+    },
+    {
+      "tag": "v1.0.3",
+      "name": "simadmin_latest.tar.gz",
+      "action": "uploaded",
+      "sha256": "07faaaa69904c1531fc8bf171ae0a784b9d2b7d99e5c93b2856b7b6e260b0a90"
+    },
+    {
+      "tag": "v1.0.3",
+      "name": "mirror-source-v1.0.3.tar.gz",
+      "action": "source",
+      "sha256": "cccb113aadda6c4822dd73b22244efbd1ae0e34d5b7f8c336a5bd6867ea2425e"
+    },
+    {
+      "tag": "v1.0.2",
+      "name": "simadmin_1.0.2.tar.gz",
+      "action": "uploaded",
+      "sha256": "44fd6699e0c4243d065649572f60f8d62466d124bf530a3da82abfd9a66df7df"
+    },
+    {
+      "tag": "v1.0.2",
+      "name": "simadmin_latest.tar.gz",
+      "action": "uploaded",
+      "sha256": "44fd6699e0c4243d065649572f60f8d62466d124bf530a3da82abfd9a66df7df"
+    },
+    {
+      "tag": "v1.0.2",
+      "name": "mirror-source-v1.0.2.tar.gz",
+      "action": "source",
+      "sha256": "86d5ff9c4cec5d2dd4d8fe2f87fd3518df794c20a2aea0e0e96b3eba696c18fb"
+    },
+    {
+      "tag": "v1.0.1",
+      "name": "simadmin_1.0.1.tar.gz",
+      "action": "uploaded",
+      "sha256": "63f8ea0c69bd279ca00d38405b7886679c822d66c64237ce58ee20e0fcaba1ba"
+    },
+    {
+      "tag": "v1.0.1",
+      "name": "simadmin_latest.tar.gz",
+      "action": "uploaded",
+      "sha256": "63f8ea0c69bd279ca00d38405b7886679c822d66c64237ce58ee20e0fcaba1ba"
+    },
+    {
+      "tag": "v1.0.1",
+      "name": "mirror-source-v1.0.1.tar.gz",
+      "action": "source",
+      "sha256": "cdf3c1d898b88a6029c0f48986504e38dc68a90bc7e54fb71511d0af9f126fe6"
+    },
+    {
+      "tag": "v1.0.0",
+      "name": "simadmin_1.0.0.tar.gz",
+      "action": "uploaded",
+      "sha256": "576a2db3ece5b74e1ba5b4ad8f964d14eb5e1f0cdd67bb3d5454174863e447fa"
+    },
+    {
+      "tag": "v1.0.0",
+      "name": "simadmin_latest.tar.gz",
+      "action": "uploaded",
+      "sha256": "576a2db3ece5b74e1ba5b4ad8f964d14eb5e1f0cdd67bb3d5454174863e447fa"
+    },
+    {
+      "tag": "v1.0.0",
+      "name": "mirror-source-v1.0.0.tar.gz",
+      "action": "source",
+      "sha256": "673a0fc482f830185bb3cef619e85bbe6554ad194a74d75f295b4eed675a3396"
+    }
+  ],
+  "pypi": []
+}

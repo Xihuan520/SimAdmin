@@ -1,0 +1,97 @@
+# 3899/SimAdmin 完整镜像说明
+
+- 生成时间：2027-01-01 04:11:17 +0800（CST）
+- 上游：https://github.com/3899/SimAdmin
+- 目标仓库：https://github.com/Xihuan520/SimAdmin
+- 镜像提交：`df53ef8ca899ea5ebcdd62d70615f09d484e37aa`
+- 归档 Release：https://github.com/Xihuan520/SimAdmin/releases
+
+## 1. 采集结果
+
+| 项目 | 数量 |
+| --- | ---: |
+| 分支 | 2 |
+| 标签 | 30 |
+| Issue | 31 |
+| PR | 13 |
+| 评论 | 63 |
+| PR Review | 1 |
+| Review 评论 | 2 |
+| 时间线事件 | 173 |
+| Release | 30 |
+| Release 资产 | 111 |
+| Fork | 301 |
+| Contributor | 6 |
+| Label | 9 |
+| Milestone | 0 |
+| Commit 评论 | 0 |
+| Actions 运行 | 30 |
+
+## 2. 附件与外部链接
+
+- 扫描源码/Wiki/协作 JSON 文件：176 个。
+- 提取 URL：17307 条；可下载附件候选：10 个。
+- 成功或缓存：10 个；失败：0 个。
+- 下载附件总大小：3.76MiB。
+- 所有 URL、分类、来源文件和失败原因见 `mirror/attachments/links.json`、`mirror/attachments/manifest.json` 与 `mirror/attachments/failures.json`。
+- 第三方普通网页链接不会被当作仓库附件整体抓取；GitHub 托管图片、Release 资产、仓库文件、Issue/PR 附件和 API 资产会尝试下载。
+
+## 3. Wiki 与其他功能
+
+- Wiki 克隆状态：`absent-or-disabled`。
+
+Wiki 错误摘要：
+```text
+remote: Repository not found.
+fatal: repository 'https://github.com/3899/SimAdmin.wiki.git/' not found
+
+```
+- GitHub Pages：未启用或无权限访问。
+- Discussions：上游仓库元数据显示未启用。
+- 原始 Git 引用（含可能存在的 `refs/pull/*`）保存在本地 bare 仓库和全量 bundle 中；GitHub 不允许直接推送 `refs/pull/*`，因此若有 PR，会额外映射为 `pr/N` 与 `pr/N-merge` 分支。
+
+## 4. 完整性校验
+
+- 远端下载校验将在 Release 上传后写入 `mirror/VERIFY.json`。
+
+## 5. 元数据目录
+
+```text
+mirror/
+├── repository.json, releases.json, labels.json, ...
+├── issues/、pulls/、comments/、reviews/、timeline/
+├── attachments/（links/manifest/failures/files）
+├── actions-runs.json、actions-workflows.json
+├── wiki/（若 Wiki 已初始化）
+├── STATS.json、collection-errors.json、remote-refs.txt
+└── VERIFY.json（上传后的远端校验）
+```
+
+## 6. 复跑与恢复
+
+```bash
+bash scripts/extend_full_mirror.sh
+sha256sum -c SHA256SUMS.txt
+git bundle verify SimAdmin-all-refs-*.bundle
+```
+
+## 7. 说明
+
+本归档仅用于开源项目备份、审计和离线恢复；源代码、许可证和版权归原作者所有。脚本不执行 `git push --force`、`git push --mirror`、`git prune`、Release 资产删除或旧文件清理。若上游内容已被删除、附件签名过期或 Actions 日志超过保留期，会保留 HTTP 状态与错误信息，不伪造文件。
+
+## 归档执行摘要（自动生成）
+
+- 运行编号：`20261231T194806Z`
+- 生成时间：2026-12-31T20:11:17.548527+00:00
+- Issue/PR 线程：44（Issue 31 / PR 13）
+- 评论：63；时间线事件：173；Review：1
+- Release：30；原始 Release 资产：111
+- 附件候选/成功/失败：10/10/0
+- Release 本地/远端校验：检查 141 个；缺失 0；大小不一致 0
+- 元数据采集错误：0
+
+完整机器可读结果见 `mirror/full-metadata/`、`mirror/metadata/release-assets-manifest.json`、
+`mirror/metadata/release-asset-verification.json`、`mirror/metadata/attachments/` 与 `mirror/INDEX.md`。
+
+> 为避免在目标仓库制造重复 Issue/PR 编号，本流程完整归档讨论与评审 JSON/Markdown；
+> 未把源 Issue/PR 自动复制为目标仓库新 Issue。需要在线导入时可使用归档 JSON 另行生成。

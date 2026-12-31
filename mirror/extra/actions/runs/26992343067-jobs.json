@@ -1,0 +1,32 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 79654882578,
+      "run_id": 26992343067,
+      "workflow_name": "Build-Lpac-Compat",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/3899/SimAdmin/actions/runs/26992343067",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOSQqFM88AAAASi80NEg",
+      "head_sha": "4f7de70b02e061e6e21ed12b43974d350df1b2d2",
+      "url": "https://api.github.com/repos/3899/SimAdmin/actions/jobs/79654882578",
+      "html_url": "https://github.com/3899/SimAdmin/actions/runs/26992343067/job/79654882578",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-06-05T02:50:22Z",
+      "started_at": "2026-06-05T02:50:28Z",
+      "completed_at": "2026-06-05T02:50:35Z",
+      "name": "Build lpac (glibc 2.31, aarch64)",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/3899/SimAdmin/check-runs/79654882578",
+      "labels": [
+        "ubuntu-24.04-arm"
+      ],
+      "runner_id": 1000000197,
+      "runner_name": "GitHub Actions 1000000197",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
