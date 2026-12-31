@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-31T20:14:07.871717+00:00",
+  "git": {
+    "local_count": 46,
+    "remote_count": 47,
+    "mismatches": [],
+    "missing_remote": [],
+    "extra_remote": []
+  },
+  "checksums": {
+    "ok": 4,
+    "failed": [],
+    "missing": [
+      "./SimAdmin-release-assets-20261231T194806Z.tar",
+      "./SimAdmin-source-9c9eef402840a9bbb87af83d7a2407dc77402080.tar.gz",
+      "./SimAdmin-source-archives-20261231T194806Z.tar.gz"
+    ]
+  },
+  "release_assets": {
+    "local_count": 9,
+    "remote_count": 0,
+    "size_mismatches": [],
+    "missing_remote": [
+      "ARCHIVE-MANIFEST-20261231T194806Z.txt",
+      "RELEASE-NOTES.md",
+      "SHA256SUMS-20261231T194806Z.txt",
+      "SHA256SUMS.txt",
+      "SimAdmin-all-refs-20261231T194806Z.bundle",
+      "SimAdmin-mirror-metadata-20261231T194806Z.tar.gz",
+      "SimAdmin-release-assets-20261231T194806Z.tar",
+      "SimAdmin-source-9c9eef402840a9bbb87af83d7a2407dc77402080.tar.gz",
+      "SimAdmin-source-archives-20261231T194806Z.tar.gz"
+    ]
+  },
+  "bundle_verify": {
+    "ok": true,
+    "output": "The bundle contains these 63 refs:\ndf53ef8ca899ea5ebcdd62d70615f09d484e37aa refs/heads/dev\n9c9eef402840a9bbb87af83d7a2407dc77402080 refs/heads/main\nb126fd7a3668afc5c7da542d3a63bd7414489e0d refs/heads/pr/13\nef384c5af047291abee8e813c5129a044975937a refs/heads/pr/14\n7ea004b2fb227dfc9f126c5ece33cf4370dcf530 refs/heads/pr/17\nf2663117a737de03eab14fe6b85d86274b5e1d0f refs/heads/pr/18\n9953944dd0fade54d94cbe19290ca252fba10deb refs/heads/pr/22\ne177441b86c950cd9e0290388e4cf572583f413c refs/heads/pr/23\n3dac34935be76bf03a7ce6d733f3b5a4444f6cbe refs/heads/pr/24\nbdddc691639adb06153becfd399d029149ecd396 refs/heads/pr/26\n1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049 refs/heads/pr/30\n98962e1e8feaeb689f96034af78fdfb7f8ab44f5 refs/heads/pr/32\n98c8b7d4cbd2ccd588ee0d201f3553ec025e056e refs/heads/pr/33\nc3a48ce5796d900e64e29dfa08e5ed1faee34ac3 refs/heads/pr/37\na874d33d028e7f89ec49393076646633b196b076 refs/heads/pr/37-merge\n9ba1c137b1588dc29b116e83b3af6b285a4dbcb5 refs/heads/pr/9\nb126fd7a3668afc5c7da542d3a63bd7414489e0d refs/pull/13/head\nef384c5af047291abee8e813c5129a044975937a refs/pull/14/head\n7ea004b2fb227dfc9f126c5ece33cf4370dcf530 refs/pull/17/head\nf2663117a737de03eab14fe6b85d86274b5e1d0f refs/pull/18/head\n9953944dd0fade54d94cbe19290ca252fba10deb refs/pull/22/head\ne177441b86c950cd9e0290388e4cf572583f413c refs/pull/23/head\n3dac34935be76bf03a7ce6d733f3b5a4444f6cbe refs/pull/24/head\nbdddc691639adb06153becfd399d029149ecd396 refs/pull/26/head\n1b3f5760a0c9ec1d3ecc93f0ac533fa074e24049 refs/pull/30/head\n98962e1e8feaeb689f96034af78fdfb7f8ab44f5 refs/pull/32/head\n98c8b7d4cbd2ccd588ee0d201f3553ec025e056e refs/pull/33/head\nc3a48ce5796d900e64e29dfa08e5ed1faee34ac3 refs/pull/37/head\na874d33d028e7f89ec49393076646633b196b076 refs/pull/37/merge\n9ba1c137b1588dc29b116e83b3af6b285a4dbcb5 refs/pull/9/head\ndf53ef8ca899ea5ebcdd62d70615f09d484e37aa refs/remotes/origin/dev\ndf53ef8ca899ea5ebcdd62d70615f09d484e37aa refs/remotes/origin/main\n7900e26c4a8c97771032f10242c2a372145c98f6 refs/tags/lpac\nabddf845fd9665e52f56a916738bfbb3dab35950 refs/tags/v1.0.0\nfe72445a4018b30f2c6ef5819186324ef7305555 refs/tags/v1.0.1\n8bf6e153e05b1314fd9b0a9ed9d17df600b44992 refs/tags/v1.0.2\na0c23021cbe8dca2e0edf388bf9b6cd069773b23 refs/tags/v1.0.3\n1510fe9b1077e043ca06b03ac57910963ac1cb9e refs/tags/v1.0.4\n7900e26c4a8c97771032f10242c2a372145c98f6 refs/tags/v1.0.5\n738330dce886b3045f8ab49661ff9b664b6917aa refs/tags/v1.0.6\n0681e20297b458825548c13c609d6aada092566d refs/tags/v1.0.7\n70da2416920d9705d5b17592f03c5ea7a3ca70ac refs/tags/v1.0.8\n24ec532e7a88877183dc59ee8a694bfe0e13e68f refs/tags/v1.0.9\n209d15dfb091a403ac469c6a3449222b2c05e421 refs/tags/v1.1.0\n9a8ae4f80cf9d633ff3e6c1aecce7be07a895565 refs/tags/v1.1.1\nd53526ae3f9bec8d5d93ec40c621983a304857e3 refs/tags/v1.1.10\na5b237187da92ea91489b022e4905b1bb1fa951e refs/tags/v1.1.11\n306ac71ad7a5b04a66dcd14d6aac5641bda8a14a refs/tags/v1.1.12\na23a1e30112a91f6d38dc06254f166f88cceee84 refs/tags/v1.1.2\n664141967b17384870042a6a6265ba77798c0784 refs/tags/v1.1.3\n41184ddd1bdf6ac3e5e72b44bcc4dd85e8eeac5d refs/tags/v1.1.4\n58e220411d6599609f0eeda01eb7016e9212f970 refs/tags/v1.1.5\n8a32bc932c831205b3ca375e6d5e1ed371942f0a refs/tags/v1.1.6\nad05d8e0784a1bd5dfaf2f5e942e695a427c63f2 refs/tags/v1.1.7\n53d3fbb36d3123c5126ee12053951c801d1f0ded refs/tags/v1.1.8\nd16cd5bcb9184b712ca494d7ac26ebf55813c1a8 refs/tags/v1.1.9\na976b8272f3331c8ac98a45b43bced4a19fb1e8c refs/tags/v1.2.0\n349787565706667621480788e47f83cea0825041 refs/tags/v1.2.1\n834928cb6e464520fc2618a413fdf2549a006a94 refs/tags/v1.2.2\n79744e2bbf515d967084a8f027157ff6f88bb5b7 refs/tags/v1.2.3\ne23311d14c63ca529273486cece67adad37b0311 refs/tags/v1.2.4\ndf53ef8ca899ea5ebcdd62d70615f09d484e37aa refs/tags/v1.2.5\n9c9eef402840a9bbb87af83d7a2407dc77402080 HEAD\nThe bundle records a complete history.\n/home/user/SimAdmin-mirror-20270101/archive/20261231T194806Z/SimAdmin-all-refs-20261231T194806Z.bundle is okay"
+  },
+  "ok": false
+}

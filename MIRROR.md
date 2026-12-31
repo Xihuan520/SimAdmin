@@ -95,3 +95,13 @@ git bundle verify SimAdmin-all-refs-*.bundle
 
 > 为避免在目标仓库制造重复 Issue/PR 编号，本流程完整归档讨论与评审 JSON/Markdown；
 > 未把源 Issue/PR 自动复制为目标仓库新 Issue。需要在线导入时可使用归档 JSON 另行生成。
+
+
+## 最终上传校验
+
+- 校验时间：2026-12-31T20:14:09.971124+00:00
+- Git 引用：本地 46 / 远端 47；不一致 0，仅本地 0，仅远端 0。
+- 离线文件 SHA256：通过 4，失败 0，缺失 3。
+- 归档 Release 资产：本地 9 / 远端 0；缺失 9，大小不一致 0。
+- Git bundle：通过。
+- 总体验证：**存在需复核项，详见 VERIFY.json**。
