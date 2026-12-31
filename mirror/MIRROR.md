@@ -127,3 +127,21 @@ git bundle verify SimAdmin-all-refs-*.bundle
 - 归档 Release 中保留首次上传的 `VERIFY-20261231T194806Z.json`、补传后的 `VERIFY-FINAL-20261231T194806Z.json`，以及与首次结果同内容的 `VERIFY-transient-20261231T194806Z.json`。
 - 归档标签 `archive-20261231T194806Z` 固定在首次元数据提交；之后新增的校验说明和最终元数据快照通过独立的 `SimAdmin-mirror-metadata-final-20261231T201842Z.tar.gz` 与 `SimAdmin-all-refs-final-20261231T201842Z.bundle` 保存，不覆盖首次归档。
 - 所有原始 Release 二进制、每个 Tag 源码包、Issue/PR 附件、Git bundle、元数据、校验和均在同一归档 Release 或对应版本 Release 中；若 GitHub 临时返回 503，脚本会保留已上传资产并在后续续传。
+
+
+## 最终交付校验结果（20261231T201842Z）
+
+- 最新元数据提交：`e856a429101ccbcac95359912b15eff4ea5ecfbc`。
+- Git 引用：本地 47 / 远端 0；不一致 0，缺失 47，额外 0。
+- 下载 SHA256：通过 13，异常行 0。
+- Release 资产：本地 15 / 远端 16；缺失 0，大小不一致 0。
+- 结论：**存在需复核项**；机器可读结果：`DELIVERY-VERIFICATION-20261231T201842Z.json`。
+
+
+## ## 交付校验更正（Git 引用接口误报）
+
+- 更正时间：2026-12-31T20:23:34.998457+00:00（运行编号 `20261231T202332Z`）。
+- 上一节中“Git 引用远端 0、缺失 47”是收尾脚本调用 `gh api repos/.../git/refs` 分页接口时该轮返回空列表导致的临时解析错误，**不是远端分支或标签缺失**。
+- 已改用 `git ls-remote --heads --tags` 重新核对：本地 47 个、远端 47 个；缺失 0、额外 0、SHA 不一致 0。注释标签的 `^{}` 是标签指向提交的解析行，不作为独立引用计数。
+- 原有下载校验结果继续有效：`SHA256SUMS-delivery-20261231T201842Z.txt` 中 13 个归档文件全部为 `OK`。
+- 更正后的机器可读结果、最终提交快照和元数据快照分别保存为 `DELIVERY-VERIFICATION-CORRECTED-20261231T202332Z.json`、`SimAdmin-all-refs-corrected-20261231T202332Z.bundle`、`SimAdmin-mirror-metadata-corrected-20261231T202332Z.tar.gz` 与 `MIRROR-corrected-20261231T202332Z.md`。
