@@ -119,3 +119,11 @@ git bundle verify SimAdmin-all-refs-*.bundle
 - Git bundle：通过。
 - 最终结论：**存在需复核项**。
 - 机器可读文件：`mirror/metadata/VERIFY.json` 与归档 Release 中的 `VERIFY-FINAL-20261231T194806Z.json`。
+
+
+## 最终交付复核（第三次）
+
+- 最终补充快照时间：2026-12-31T20:18:57.229309+00:00。
+- 归档 Release 中保留首次上传的 `VERIFY-20261231T194806Z.json`、补传后的 `VERIFY-FINAL-20261231T194806Z.json`，以及与首次结果同内容的 `VERIFY-transient-20261231T194806Z.json`。
+- 归档标签 `archive-20261231T194806Z` 固定在首次元数据提交；之后新增的校验说明和最终元数据快照通过独立的 `SimAdmin-mirror-metadata-final-20261231T201842Z.tar.gz` 与 `SimAdmin-all-refs-final-20261231T201842Z.bundle` 保存，不覆盖首次归档。
+- 所有原始 Release 二进制、每个 Tag 源码包、Issue/PR 附件、Git bundle、元数据、校验和均在同一归档 Release 或对应版本 Release 中；若 GitHub 临时返回 503，脚本会保留已上传资产并在后续续传。
