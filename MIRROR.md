@@ -145,3 +145,11 @@ git bundle verify SimAdmin-all-refs-*.bundle
 - 已改用 `git ls-remote --heads --tags` 重新核对：本地 47 个、远端 47 个；缺失 0、额外 0、SHA 不一致 0。注释标签的 `^{}` 是标签指向提交的解析行，不作为独立引用计数。
 - 原有下载校验结果继续有效：`SHA256SUMS-delivery-20261231T201842Z.txt` 中 13 个归档文件全部为 `OK`。
 - 更正后的机器可读结果、最终提交快照和元数据快照分别保存为 `DELIVERY-VERIFICATION-CORRECTED-20261231T202332Z.json`、`SimAdmin-all-refs-corrected-20261231T202332Z.bundle`、`SimAdmin-mirror-metadata-corrected-20261231T202332Z.tar.gz` 与 `MIRROR-corrected-20261231T202332Z.md`。
+
+
+## ## Actions 日志与产物补抓（20270101）
+
+- 已遍历源仓库 Actions：原始运行清单 **43** 次；当前 Runs API 返回 **42** 次，缺失运行 `25647796709` 的 Jobs 元数据、Artifacts 清单和错误响应均保留。
+- Actions 日志：成功下载 **9** 个；**33** 个返回 HTTP 410（日志已过期/不可用），另 1 个当前返回 HTTP 404；错误文本保存在 `mirror/extra/actions/logs/`。
+- 全部已保存的 Artifacts 清单均为 `total_count: 0`，没有遗漏的 Actions 构建产物。
+- 机器可读汇总：`mirror/extra/actions/actions-logs-manifest.json`；当前 API 与原始清单差异：`metadata/actions-runs-reconciliation.json`。
