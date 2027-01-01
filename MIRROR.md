@@ -153,3 +153,10 @@ git bundle verify SimAdmin-all-refs-*.bundle
 - Actions 日志：成功下载 **9** 个；**33** 个返回 HTTP 410（日志已过期/不可用），另 1 个当前返回 HTTP 404；错误文本保存在 `mirror/extra/actions/logs/`。
 - 全部已保存的 Artifacts 清单均为 `total_count: 0`，没有遗漏的 Actions 构建产物。
 - 机器可读汇总：`mirror/extra/actions/actions-logs-manifest.json`；当前 API 与原始清单差异：`metadata/actions-runs-reconciliation.json`。
+
+
+## ## 全量本地目录快照上传（20270101T013246Z）
+
+- 本轮将把镜像工作目录的完整本地快照（含源码、Release 原始资产、标签源码、Actions 日志与 410/404 错误证据、元数据、脚本、校验和、Git 引用及已下载校验副本）分卷上传。
+- 新 Release 标签：`20270101T013246Z` 对应的 `full-local-snapshot-20270101T013246Z`；旧 `archive-20261231T194806Z` Release 与全部历史资产保持不变。
+- 分卷可按 `SHA256SUMS-full-local-20270101T013246Z.txt` 校验，并用 `RECONSTRUCT-full-local-20270101T013246Z.sh` 合并、解压。
