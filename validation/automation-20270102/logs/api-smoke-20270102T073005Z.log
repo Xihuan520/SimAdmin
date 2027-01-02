@@ -1,0 +1,3 @@
+[api-smoke] 2027-01-02T07:30:05Z data=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T073005Z binary=/home/user/SimAdmin-test-automation-20270102/target/debug/simadmin
+[api-smoke] dbus=unix:path=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T073005Z/system-bus.sock,guid=70e012550513ae7f04a1e8876b38a77d
+[api-smoke] status=passed failures=0 result=/home/user/SimAdmin-test-automation-20270102/results/api-smoke-latest.json

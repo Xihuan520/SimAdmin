@@ -1,0 +1,9 @@
+{
+  "status":"passed",
+  "failures":0,
+  "base_url":"http://127.0.0.1:18125",
+  "data_dir":"/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T074101Z",
+  "log":"/home/user/SimAdmin-test-automation-20270102/logs/api-smoke-20270102T074101Z.log",
+  "server_log":"/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T074101Z/server.log",
+  "checked":["health","frontend_index","frontend_javascript_asset","auth_status","setup_401_before_setup","setup_cookie","authenticated_status","notification_config","network_interfaces","wrong_login_401","correct_login_cookie"]
+}

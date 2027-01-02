@@ -1,0 +1,11 @@
+[api-smoke] 2027-01-02T07:28:06Z data=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T072805Z binary=/home/user/SimAdmin-test-automation-20270102/target/debug/simadmin
+server exited early
+[2m2027-01-02T07:28:06.221759Z[0m [32m INFO[0m Applying ModemManager debug override (with silent logging)...
+[2m2027-01-02T07:28:06.225747Z[0m [33m WARN[0m Failed to write MM debug override: No such file or directory (os error 2)
+[2m2027-01-02T07:28:06.237168Z[0m [33m WARN[0m Failed to install /usr/local/bin/simadmin-modem-recovery.sh [3merror[0m[2m=[0mPermission denied (os error 13)
+[2m2027-01-02T07:28:06.237240Z[0m [33m WARN[0m Failed to install /etc/systemd/system/simadmin-modem-recovery.service [3merror[0m[2m=[0mPermission denied (os error 13)
+[2m2027-01-02T07:28:06.237271Z[0m [33m WARN[0m Failed to install /etc/systemd/system/simadmin-modem-recovery.timer [3merror[0m[2m=[0mPermission denied (os error 13)
+Error: I/O error: No such file or directory (os error 2)
+
+Caused by:
+    No such file or directory (os error 2)

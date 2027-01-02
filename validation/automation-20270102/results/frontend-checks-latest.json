@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "log": "/home/user/SimAdmin-test-automation-20270102/logs/frontend-checks-20270102T072418Z.log",
+  "commit": "287d17dd4d1e0ff60dc6ff6e1619e4d6c161a36e",
+  "exit_codes": {
+    "install": 0,
+    "lint": 0,
+    "typecheck": 0,
+    "build": 0
+  }
+}

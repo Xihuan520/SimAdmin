@@ -1,0 +1,50 @@
+{
+  "status": "passed_with_known_format_gap_and_hardware_limitations",
+  "generated_utc": "2027-01-02T07:45:00Z",
+  "source_commit": "287d17dd4d1e0ff60dc6ff6e1619e4d6c161a36e",
+  "tests": {
+    "shell_installer": {"status": "passed", "exit_code": 0},
+    "shell_armv7": {"status": "passed", "exit_code": 0},
+    "rust_workspace": {
+      "status": "passed",
+      "exit_code": 0,
+      "total_passed": 224,
+      "total_failed": 0,
+      "initial_run": {"passed": 222, "failed": 2, "exit_code": 101},
+      "fix": "prefer cellular default route over non-default wired bridge/interface"
+    },
+    "frontend_install": {"status": "passed", "exit_code": 0, "packages": 373},
+    "frontend_lint": {"status": "passed", "exit_code": 0},
+    "frontend_typecheck": {"status": "passed", "exit_code": 0},
+    "frontend_build": {"status": "passed", "exit_code": 0, "modules_transformed": 12463},
+    "api_smoke": {"status": "passed", "exit_code": 0, "checks": 11}
+  },
+  "known_non_blocking_or_limited": [
+    {
+      "item": "rustfmt",
+      "status": "failed_check",
+      "detail": "Current Rust 1.101.0 reports pre-existing formatting differences in multiple untouched files; no whole-repo formatting write was performed."
+    },
+    {
+      "item": "real_modem_and_operator_acceptance",
+      "status": "not_covered",
+      "detail": "No physical modem, SIM/eSIM, carrier network, SMS center, voice path, OTA hardware recovery or systemd/udev device validation in cloud host."
+    }
+  ],
+  "isolation": {
+    "physical_partition_created": false,
+    "system_disk_modified": false,
+    "rustup_home": "/home/user/SimAdmin-test-automation-20270102/toolchains/rustup",
+    "cargo_home": "/home/user/SimAdmin-test-automation-20270102/cargo-cache",
+    "cargo_target_dir": "/home/user/SimAdmin-test-automation-20270102/target",
+    "frontend_pnpm_home": "/home/user/SimAdmin-test-automation-20270102/pnpm-home",
+    "frontend_store": "/home/user/SimAdmin-test-automation-20270102/pnpm-store",
+    "runtime_data_root": "/home/user/SimAdmin-test-automation-20270102/runtime"
+  },
+  "artifacts": {
+    "report": "/home/user/SimAdmin-test-automation-20270102/VALIDATION-REPORT.md",
+    "patch": "/home/user/SimAdmin-test-automation-20270102/patches/0001-ddns-prefer-default-route-over-bridge.patch",
+    "logs_dir": "/home/user/SimAdmin-test-automation-20270102/logs",
+    "results_dir": "/home/user/SimAdmin-test-automation-20270102/results"
+  }
+}

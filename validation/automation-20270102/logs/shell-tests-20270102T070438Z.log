@@ -1,0 +1,57 @@
+=== run start 2027-01-02T15:04:38+08:00 ===
+warning: apt-get encountered errors while installing: unzip
+warning: optional packages are missing but core requirements are satisfied: unzip
+warning: release asset checksum verification is disabled
+warning: ELF architecture verification is disabled
+warning: post-install HTTP health check is disabled
+warning: release asset checksum verification is disabled
+warning: ELF architecture verification is disabled
+warning: post-install HTTP health check is disabled
+==> removing stale install lock
+PASS: installer and uninstaller regression checks
+==> installing SimAdmin
+    version: latest
+    install dir: /tmp/tmp.BDWRSjRgrd/install
+    service name: simadmin-smoke
+==> downloading release asset
+    file:///tmp/tmp.BDWRSjRgrd/package.tar.gz
+warning: release asset checksum verification is disabled
+==> extracting package
+warning: ELF architecture verification is disabled
+==> service sources: main
+==> downloading systemd and recovery sources
+    file:///tmp/tmp.BDWRSjRgrd/service
+    file:///tmp/tmp.BDWRSjRgrd/recovery.sh
+    file:///tmp/tmp.BDWRSjRgrd/recovery.service
+==> skipping system dependency installation
+warning: unsupported device arch for lpac: armv7l, skipping lpac install
+==> leaving NetworkManager state unchanged (SIMADMIN_ENABLE_NETWORKMANAGER=0)
+    nmcli-dependent WLAN and cellular data features are not guaranteed by this installation
+==> skipping modem udev refresh (SIMADMIN_REFRESH_MODEM_DEVICES=0)
+==> stopping existing SimAdmin service
+==> activating application files
+warning: post-install HTTP health check is disabled
+==> done
+    service: simadmin-smoke.service
+    modem recovery: simadmin-modem-recovery.service
+    install dir: /tmp/tmp.BDWRSjRgrd/install
+==> installing SimAdmin
+    version: latest
+    install dir: /tmp/tmp.BDWRSjRgrd/install
+    service name: simadmin-smoke
+==> downloading release asset
+    file:///tmp/tmp.BDWRSjRgrd/bad-package.tar.gz
+warning: release asset checksum verification is disabled
+==> extracting package
+error: package architecture mismatch: expected armv7-unknown-linux-musleabihf, got aarch64-unknown-linux-musl
+==> installing SimAdmin
+    version: latest
+    install dir: /tmp/tmp.BDWRSjRgrd/install
+    service name: simadmin-smoke
+==> downloading release asset
+    file:///tmp/tmp.BDWRSjRgrd/no-meta-package.tar.gz
+warning: release asset checksum verification is disabled
+==> extracting package
+error: ARMv7 package has no meta.json; refusing unverified installation
+PASS: ARMv7 architecture and lpac boundary checks
+=== run end 2027-01-02T15:04:52+08:00 ===

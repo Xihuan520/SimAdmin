@@ -1,0 +1,31 @@
+[api-smoke] 2027-01-02T07:29:05Z data=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T072905Z binary=/home/user/SimAdmin-test-automation-20270102/target/debug/simadmin
+[api-smoke] dbus=unix:path=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T072905Z/system-bus.sock,guid=cb4d9acfc8070661fbdcdbe26b38a741
+server exited early
+[2m2027-01-02T07:29:05.485216Z[0m [32m INFO[0m Applying ModemManager debug override (with silent logging)...
+[2m2027-01-02T07:29:05.486141Z[0m [33m WARN[0m Failed to write MM debug override: No such file or directory (os error 2)
+[2m2027-01-02T07:29:05.486772Z[0m [33m WARN[0m Failed to install /usr/local/bin/simadmin-modem-recovery.sh [3merror[0m[2m=[0mPermission denied (os error 13)
+[2m2027-01-02T07:29:05.486838Z[0m [33m WARN[0m Failed to install /etc/systemd/system/simadmin-modem-recovery.service [3merror[0m[2m=[0mPermission denied (os error 13)
+[2m2027-01-02T07:29:05.486912Z[0m [33m WARN[0m Failed to install /etc/systemd/system/simadmin-modem-recovery.timer [3merror[0m[2m=[0mPermission denied (os error 13)
+[2m2027-01-02T07:29:06.148549Z[0m [32m INFO[0m Loading config [3mpath[0m[2m=[0m"/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T072905Z/config.json"
+System has not been booted with systemd as init system (PID 1). Can't operate.
+Failed to connect to bus: Host is down
+[2m2027-01-02T07:29:06.167764Z[0m [32m INFO[0m NetworkManager modem profile setup completed [3mresult[0m[2m=[0mNetworkManager is not active, NM modem profile setup skipped
+[2m2027-01-02T07:29:06.175502Z[0m [32m INFO[0m Starting SMS listener (ModemManager mode)
+[2m2027-01-02T07:29:06.176206Z[0m [32m INFO[0m Starting automation center scheduler...
+[2m2027-01-02T07:29:06.176984Z[0m [33m WARN[0m SMS listener waiting for modem [3merror[0m[2m=[0morg.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files [3mconsecutive_failures[0m[2m=[0m1 [3mretry_after_secs[0m[2m=[0m5
+[2m2027-01-02T07:29:06.184313Z[0m [32m INFO[0m SimAdmin - Debian SIM Management Service [3mversion[0m[2m=[0m"1.2.5" [3mbranch[0m[2m=[0m"main" [3mcommit[0m[2m=[0m"287d17d"
+[2m2027-01-02T07:29:06.184357Z[0m [32m INFO[0m Copyright © 2026 GitHub 3899 - SimAdmin
+[2m2027-01-02T07:29:06.184580Z[0m [33m WARN[0m Port busy, waiting for release... [3maddr[0m[2m=[0m127.0.0.1:18080
+[2m2027-01-02T07:29:08.188242Z[0m [32m INFO[0m Auto-connect completed [3mresult[0m[2m=[0mCellular data disabled by user; disconnect skipped: org.freedesktop.DBus.Error.Failed: 找不到 NM modem 连接 profile: failed to run nmcli: No such file or directory (os error 2)
+[2m2027-01-02T07:29:11.180415Z[0m [32m INFO[0m Watchdog started [3minterval[0m[2m=[0m15
+[2m2027-01-02T07:29:11.181209Z[0m [33m WARN[0m SMS listener waiting for modem [3merror[0m[2m=[0morg.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files [3mconsecutive_failures[0m[2m=[0m2 [3mretry_after_secs[0m[2m=[0m5
+[2m2027-01-02T07:29:16.182836Z[0m [33m WARN[0m SMS listener waiting for modem [3merror[0m[2m=[0morg.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files [3mconsecutive_failures[0m[2m=[0m3 [3mretry_after_secs[0m[2m=[0m5
+[2m2027-01-02T07:29:21.184572Z[0m [33m WARN[0m SMS listener waiting for modem [3merror[0m[2m=[0morg.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files [3mconsecutive_failures[0m[2m=[0m4 [3mretry_after_secs[0m[2m=[0m5
+[2m2027-01-02T07:29:26.186717Z[0m [33m WARN[0m SMS listener waiting for modem [3merror[0m[2m=[0morg.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files [3mconsecutive_failures[0m[2m=[0m5 [3mretry_after_secs[0m[2m=[0m5
+[2m2027-01-02T07:29:26.205529Z[0m [32m INFO[0m Watchdog: data connection [3mstatus[0m[2m=[0mModem unavailable: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files
+[2m2027-01-02T07:29:31.189877Z[0m [33m WARN[0m SMS listener waiting for modem [3merror[0m[2m=[0morg.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.ModemManager1 was not provided by any .service files [3mconsecutive_failures[0m[2m=[0m6 [3mretry_after_secs[0m[2m=[0m5
+[2m2027-01-02T07:29:31.189945Z[0m [33m WARN[0m Triggering active modem recovery pipeline [3mreason[0m[2m=[0mSMS listener persistently missing modem
+[2m2027-01-02T07:29:31.191649Z[0m [32m INFO[0m Restarting ModemManager to re-enumerate modem devices
+[2m2027-01-02T07:29:31.206856Z[0m [33m WARN[0m Failed to restart ModemManager during recovery [3merror[0m[2m=[0mSystem has not been booted with systemd as init system (PID 1). Can't operate.
+Failed to connect to bus: Host is down
+Error: Failed to bind to 127.0.0.1:18080: Address already in use (os error 98)

@@ -1,0 +1,5 @@
+[api-smoke] 2027-01-02T07:29:44Z data=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T072944Z binary=/home/user/SimAdmin-test-automation-20270102/target/debug/simadmin
+[api-smoke] dbus=unix:path=/home/user/SimAdmin-test-automation-20270102/runtime/api-smoke-20270102T072944Z/system-bus.sock,guid=f053be2f4257ed7a53a7ba806b38a769
+ASSERT_FAIL protected_before_setup expected=401 actual=404
+ASSERT_FAIL notification_config expected=200 actual=404
+[api-smoke] status=failed failures=2 result=/home/user/SimAdmin-test-automation-20270102/results/api-smoke-latest.json

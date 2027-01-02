@@ -1,0 +1,209 @@
+[frontend] node=v22.24.0 npm=10.9.9 pnpm=11.7.0
+[frontend] dir=/home/user/SimAdmin-mirror-20270101/work/frontend
+[frontend] commit=287d17dd4d1e0ff60dc6ff6e1619e4d6c161a36e
+
+===== install 2027-01-02T07:24:20Z =====
+? Verifying lockfile against supply-chain policies (420 entries)...
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +373
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 373, reused 0, downloaded 0, added 0
+Progress: resolved 373, reused 0, downloaded 19, added 0
+Progress: resolved 373, reused 0, downloaded 21, added 0
+
+   ╭──────────────────────────────────────────╮
+   │                                          │
+   │   Update available! 11.7.0 → 12.31.0.    │
+   │   Changelog: https://pnpm.io/v/12.31.0   │
+   │     To update, run: pnpm self-update     │
+   │                                          │
+   ╰──────────────────────────────────────────╯
+
+Progress: resolved 373, reused 0, downloaded 22, added 0
+Progress: resolved 373, reused 0, downloaded 40, added 0
+✓ Lockfile passes supply-chain policies (420 entries in 13.5s)
+Progress: resolved 373, reused 0, downloaded 40, added 1
+Progress: resolved 373, reused 0, downloaded 104, added 4
+Progress: resolved 373, reused 0, downloaded 164, added 9
+Progress: resolved 373, reused 0, downloaded 168, added 11
+Progress: resolved 373, reused 0, downloaded 223, added 13
+Progress: resolved 373, reused 0, downloaded 232, added 15
+Progress: resolved 373, reused 0, downloaded 285, added 17
+Progress: resolved 373, reused 0, downloaded 285, added 18
+Progress: resolved 373, reused 0, downloaded 296, added 19
+Progress: resolved 373, reused 0, downloaded 296, added 20
+Progress: resolved 373, reused 0, downloaded 349, added 21
+Progress: resolved 373, reused 0, downloaded 349, added 22
+Progress: resolved 373, reused 0, downloaded 349, added 23
+Progress: resolved 373, reused 0, downloaded 373, added 27
+Progress: resolved 373, reused 0, downloaded 373, added 33
+Progress: resolved 373, reused 0, downloaded 373, added 34
+Progress: resolved 373, reused 0, downloaded 373, added 35
+Progress: resolved 373, reused 0, downloaded 373, added 36
+Progress: resolved 373, reused 0, downloaded 373, added 37
+Progress: resolved 373, reused 0, downloaded 373, added 38
+Progress: resolved 373, reused 0, downloaded 373, added 39
+Progress: resolved 373, reused 0, downloaded 373, added 42
+Progress: resolved 373, reused 0, downloaded 373, added 48
+Progress: resolved 373, reused 0, downloaded 373, added 57
+Progress: resolved 373, reused 0, downloaded 373, added 58
+Progress: resolved 373, reused 0, downloaded 373, added 60
+Progress: resolved 373, reused 0, downloaded 373, added 62
+Progress: resolved 373, reused 0, downloaded 373, added 63
+Progress: resolved 373, reused 0, downloaded 373, added 72
+Progress: resolved 373, reused 0, downloaded 373, added 73
+Progress: resolved 373, reused 0, downloaded 373, added 83
+Progress: resolved 373, reused 0, downloaded 373, added 90
+Progress: resolved 373, reused 0, downloaded 373, added 98
+Progress: resolved 373, reused 0, downloaded 373, added 99
+Progress: resolved 373, reused 0, downloaded 373, added 102
+Progress: resolved 373, reused 0, downloaded 373, added 105
+Progress: resolved 373, reused 0, downloaded 373, added 108
+Progress: resolved 373, reused 0, downloaded 373, added 114
+Progress: resolved 373, reused 0, downloaded 373, added 116
+Progress: resolved 373, reused 0, downloaded 373, added 117
+Progress: resolved 373, reused 0, downloaded 373, added 121
+Progress: resolved 373, reused 0, downloaded 373, added 127
+Progress: resolved 373, reused 0, downloaded 373, added 128
+Progress: resolved 373, reused 0, downloaded 373, added 137
+Progress: resolved 373, reused 0, downloaded 373, added 140
+Progress: resolved 373, reused 0, downloaded 373, added 142
+Progress: resolved 373, reused 0, downloaded 373, added 143
+Progress: resolved 373, reused 0, downloaded 373, added 149
+Progress: resolved 373, reused 0, downloaded 373, added 153
+Progress: resolved 373, reused 0, downloaded 373, added 154
+Progress: resolved 373, reused 0, downloaded 373, added 155
+Progress: resolved 373, reused 0, downloaded 373, added 156
+Progress: resolved 373, reused 0, downloaded 373, added 158
+Progress: resolved 373, reused 0, downloaded 373, added 159
+Progress: resolved 373, reused 0, downloaded 373, added 161
+Progress: resolved 373, reused 0, downloaded 373, added 162
+Progress: resolved 373, reused 0, downloaded 373, added 165
+Progress: resolved 373, reused 0, downloaded 373, added 166
+Progress: resolved 373, reused 0, downloaded 373, added 178
+Progress: resolved 373, reused 0, downloaded 373, added 184
+Progress: resolved 373, reused 0, downloaded 373, added 186
+Progress: resolved 373, reused 0, downloaded 373, added 188
+Progress: resolved 373, reused 0, downloaded 373, added 189
+Progress: resolved 373, reused 0, downloaded 373, added 194
+Progress: resolved 373, reused 0, downloaded 373, added 204
+Progress: resolved 373, reused 0, downloaded 373, added 214
+Progress: resolved 373, reused 0, downloaded 373, added 226
+Progress: resolved 373, reused 0, downloaded 373, added 240
+Progress: resolved 373, reused 0, downloaded 373, added 247
+Progress: resolved 373, reused 0, downloaded 373, added 252
+Progress: resolved 373, reused 0, downloaded 373, added 254
+Progress: resolved 373, reused 0, downloaded 373, added 255
+Progress: resolved 373, reused 0, downloaded 373, added 261
+Progress: resolved 373, reused 0, downloaded 373, added 269
+Progress: resolved 373, reused 0, downloaded 373, added 275
+Progress: resolved 373, reused 0, downloaded 373, added 282
+Progress: resolved 373, reused 0, downloaded 373, added 283
+Progress: resolved 373, reused 0, downloaded 373, added 289
+Progress: resolved 373, reused 0, downloaded 373, added 295
+Progress: resolved 373, reused 0, downloaded 373, added 302
+Progress: resolved 373, reused 0, downloaded 373, added 308
+Progress: resolved 373, reused 0, downloaded 373, added 314
+Progress: resolved 373, reused 0, downloaded 373, added 321
+Progress: resolved 373, reused 0, downloaded 373, added 328
+Progress: resolved 373, reused 0, downloaded 373, added 332
+Progress: resolved 373, reused 0, downloaded 373, added 335
+Progress: resolved 373, reused 0, downloaded 373, added 338
+Progress: resolved 373, reused 0, downloaded 373, added 339
+Progress: resolved 373, reused 0, downloaded 373, added 340
+Progress: resolved 373, reused 0, downloaded 373, added 346
+Progress: resolved 373, reused 0, downloaded 373, added 348
+Progress: resolved 373, reused 0, downloaded 373, added 349
+Progress: resolved 373, reused 0, downloaded 373, added 354
+Progress: resolved 373, reused 0, downloaded 373, added 355
+Progress: resolved 373, reused 0, downloaded 373, added 356
+Progress: resolved 373, reused 0, downloaded 373, added 358
+Progress: resolved 373, reused 0, downloaded 373, added 359
+Progress: resolved 373, reused 0, downloaded 373, added 360
+Progress: resolved 373, reused 0, downloaded 373, added 366
+Progress: resolved 373, reused 0, downloaded 373, added 368
+Progress: resolved 373, reused 0, downloaded 373, added 370
+Progress: resolved 373, reused 0, downloaded 373, added 373, done
+.../esbuild@0.27.2/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.27.2/node_modules/esbuild postinstall: Done
+
+dependencies:
++ @emotion/react 11.14.0
++ @emotion/styled 11.14.1
++ @mui/icons-material 7.3.6
++ @mui/material 7.3.6
++ @mui/x-charts 8.22.1
++ @mui/x-data-grid 8.22.1
++ @tanstack/react-query 5.90.12
++ jsqr 1.4.0
++ react 19.2.3
++ react-dom 19.2.3
++ react-router-dom 7.11.0
++ swr 2.3.8
+
+devDependencies:
++ @eslint/js 9.39.2
++ @types/node 24.10.4
++ @types/react 19.2.7
++ @types/react-dom 19.2.3
++ @vitejs/plugin-react 5.1.2
++ eslint 9.39.2
++ eslint-plugin-react 7.37.5
++ eslint-plugin-react-hooks 7.0.1
++ eslint-plugin-react-refresh 0.4.26
++ globals 16.5.0
++ typescript 5.9.3
++ typescript-eslint 8.50.0
++ vite 7.3.0
+
+Done in 12m 39.9s using pnpm v11.7.0
+[install] exit=0
+
+===== lint 2027-01-02T07:37:00Z =====
+$ eslint . --max-warnings 0
+[lint] exit=0
+
+===== typecheck 2027-01-02T07:37:59Z =====
+$ tsc -b --noEmit
+[typecheck] exit=0
+
+===== build 2027-01-02T07:38:20Z =====
+$ pnpm lint && tsc -b && vite build
+$ eslint . --max-warnings 0
+vite v7.3.0 building client environment for production...
+transforming...
+✓ 12463 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                  0.64 kB │ gzip:   0.34 kB
+dist/assets/alipay-BS3GPv4h.png                169.08 kB
+dist/assets/wechat-CeJxlklC.png                226.01 kB
+dist/assets/QQGroup_Light-DyrfibzW.png         266.90 kB
+dist/assets/TG_Chat-CnYDE8Zm.png               308.12 kB
+dist/assets/modemErrors-0pB4FU_P.js              0.85 kB │ gzip:   0.51 kB
+dist/assets/ErrorSnackbar-CayC9M7h.js            1.33 kB │ gzip:   0.74 kB
+dist/assets/BackupStorageSelector-CVvGrIlu.js    1.73 kB │ gzip:   0.90 kB
+dist/assets/carriers-BeN6DzLX.js                 3.30 kB │ gzip:   0.80 kB
+dist/assets/PasswordStrengthHint-Du_cGyW-.js     3.46 kB │ gzip:   1.57 kB
+dist/assets/DateRangePicker-DMEWrFEc.js          3.75 kB │ gzip:   1.70 kB
+dist/assets/Phone-C3-UXQwl.js                    9.03 kB │ gzip:   3.31 kB
+dist/assets/Login-DcF0OLGW.js                   12.79 kB │ gzip:   4.19 kB
+dist/assets/vendor-query-3NTVetSa.js            24.00 kB │ gzip:   7.21 kB
+dist/assets/Configuration-Dp9WrmJ0.js           26.18 kB │ gzip:   8.24 kB
+dist/assets/SMS-BG1R-oA8.js                     28.16 kB │ gzip:   9.80 kB
+dist/assets/index-uTr0NgKf.js                   30.14 kB │ gzip:   8.84 kB
+dist/assets/DeviceNetwork-C8Fm37Av.js           30.89 kB │ gzip:  10.47 kB
+dist/assets/Network-DM1xYm3F.js                 32.64 kB │ gzip:   9.43 kB
+dist/assets/AutomationCenter-B7nTnS82.js        33.97 kB │ gzip:  10.58 kB
+dist/assets/OtaUpdate-CfAq92Ne.js               35.58 kB │ gzip:  10.99 kB
+dist/assets/BackupRestore-B7qUgX6r.js           44.30 kB │ gzip:  13.15 kB
+dist/assets/vendor-react-CYq3-Frw.js            47.99 kB │ gzip:  17.12 kB
+dist/assets/NotificationCenter-SOsIGA_I.js      81.73 kB │ gzip:  22.84 kB
+dist/assets/SimCard-xWqMLClu.js                186.15 kB │ gzip:  64.13 kB
+dist/assets/index-C8Szvyn5.js                  248.19 kB │ gzip:  76.29 kB
+dist/assets/vendor-charts-DEJ--Y1F.js          254.00 kB │ gzip:  76.36 kB
+dist/assets/vendor-mui-C6HlaC2u.js             402.32 kB │ gzip: 122.91 kB
+✓ built in 46.85s
+[build] exit=0
+[frontend] status=passed result=/home/user/SimAdmin-test-automation-20270102/results/frontend-checks-latest.json

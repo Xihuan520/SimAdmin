@@ -1,0 +1,2105 @@
+[run] 2027-01-02T07:15:35Z rustfmt check from /home/user/SimAdmin-mirror-20270101/work
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/db.rs:2170:
+                 params![eid],
+             )?;
+         } else {
+-            let placeholders: Vec<String> =
+-                (2..=valid_iccids.len() + 1).map(|i| format!("?{i}")).collect();
++            let placeholders: Vec<String> = (2..=valid_iccids.len() + 1)
++                .map(|i| format!("?{i}"))
++                .collect();
+             let sql = format!(
+                 "DELETE FROM esim_profile_cache WHERE (eid = ?1 OR eid IS NULL OR eid = '') AND iccid NOT IN ({})",
+                 placeholders.join(", ")
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/db.rs:2744:
+         let list_a_after = db.list_esim_profile_cache_by_eid(eid_a).unwrap();
+         assert_eq!(list_a_after.len(), 1);
+         assert_eq!(list_a_after[0].iccid, "894401");
+-        assert_eq!(list_a_after[0].name.as_deref(), Some("Card A Profile 1 Updated"));
++        assert_eq!(
++            list_a_after[0].name.as_deref(),
++            Some("Card A Profile 1 Updated")
++        );
+ 
+         // Verify Card B's cache was NOT affected by reconciling Card A
+         let list_b_after = db.list_esim_profile_cache_by_eid(eid_b).unwrap();
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/db.rs:2798:
+             "test",
+         )
+         .unwrap();
+-        assert_eq!(db.get_latest_smsc().unwrap().as_deref(), Some("+8613800100500"));
++        assert_eq!(
++            db.get_latest_smsc().unwrap().as_deref(),
++            Some("+8613800100500")
++        );
+ 
+         db.upsert_smsc_cache(
+             "iccid:89860000000000000002",
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/db.rs:2809:
+             "test",
+         )
+         .unwrap();
+-        assert_eq!(db.get_latest_smsc().unwrap().as_deref(), Some("+8613800200500"));
++        assert_eq!(
++            db.get_latest_smsc().unwrap().as_deref(),
++            Some("+8613800200500")
++        );
+     }
+ }
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:29:
+         cached_smsc_for_identity, current_sim_identity, find_nm_modem_connection_pub,
+         get_airplane_mode, get_band_lock_status, get_baseband_restart_progress, get_call_by_path,
+         get_call_settings, get_cell_location, get_cells_data, get_cellular_data_path_health,
+-        get_data_connection_status, get_device_info_data, get_is_roaming_mm,
+-        get_network_info_data, get_operators_list,
+-        get_radio_mode, get_signal_strength, get_sim_info_data_with_cache, hangup_all_calls,
+-        hangup_call, list_apn_contexts, list_current_calls, make_call, nm_set_autoconnect_pub,
+-        power_cycle_sim_for_profile_switch, refresh_sim_details_background, register_operator_auto,
+-        register_operator_manual, restart_baseband, scan_operators, send_sms, set_airplane_mode,
+-        set_apn_on_bearer, set_band_lock, set_call_waiting, set_data_connection_with_apn,
+-        set_radio_mode, sim_details_cache_missing, start_cell_monitoring, stop_cell_monitoring,
++        get_data_connection_status, get_device_info_data, get_is_roaming_mm, get_network_info_data,
++        get_operators_list, get_radio_mode, get_signal_strength, get_sim_info_data_with_cache,
++        hangup_all_calls, hangup_call, list_apn_contexts, list_current_calls, make_call,
++        nm_set_autoconnect_pub, power_cycle_sim_for_profile_switch, refresh_sim_details_background,
++        register_operator_auto, register_operator_manual, restart_baseband, scan_operators,
++        send_sms, set_airplane_mode, set_apn_on_bearer, set_band_lock, set_call_waiting,
++        set_data_connection_with_apn, set_radio_mode, sim_details_cache_missing,
++        start_cell_monitoring, stop_cell_monitoring,
+     },
+     state::AppState,
+     system_event::{
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:241:
+ fn profile_cache_entry(profile: &EsimProfile, eid: Option<&str>) -> EsimProfileCacheEntry {
+     EsimProfileCacheEntry {
+         iccid: profile.iccid.trim().to_string(),
+-        eid: eid.map(|s| s.trim().to_string()).or_else(|| profile.eid.clone()),
++        eid: eid
++            .map(|s| s.trim().to_string())
++            .or_else(|| profile.eid.clone()),
+         name: profile_cache_value(&profile.name),
+         provider: profile_cache_value(&profile.provider),
+         state: profile_cache_value(&profile.state),
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:1472:
+             )),
+         );
+     }
+-    match app.esim_supervisor.rename_profile(iccid.clone(), name.clone()).await {
++    match app
++        .esim_supervisor
++        .rename_profile(iccid.clone(), name.clone())
++        .await
++    {
+         Ok(data) => {
+             if esim_command_succeeded(&data) {
+                 if let Ok(Some(mut entry)) = app.database.get_esim_profile_cache(&iccid) {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:1568:
+     match app.esim_supervisor.download_profile(payload.clone()).await {
+         Ok(data) => {
+             if esim_command_succeeded(&data) {
+-                let current_eid = app.database.latest_esim_euicc_cache().ok().flatten().map(|e| e.eid);
++                let current_eid = app
++                    .database
++                    .latest_esim_euicc_cache()
++                    .ok()
++                    .flatten()
++                    .map(|e| e.eid);
+                 let downloaded_iccid;
+                 // Attempt to recursively find the downloaded profile details in lpac's response
+                 let profile_val = data.data.clone().unwrap_or(serde_json::Value::Null);
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:1748:
+ 
+                 if is_refused {
+                     info!("MatchingID is refused, attempting to bind matching info to the profile if it exists");
+-                    let current_eid = app.database.latest_esim_euicc_cache().ok().flatten().map(|e| e.eid);
++                    let current_eid = app
++                        .database
++                        .latest_esim_euicc_cache()
++                        .ok()
++                        .flatten()
++                        .map(|e| e.eid);
+                     let mut cached_fallback_iccid = None;
+                     if let Ok(profiles_resp) = app.esim_supervisor.get_profiles().await {
+                         for p in profiles_resp.profiles {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:3259:
+             let _ = db.enqueue_sms_deleted(&[format!("sms-local-{}", id)]);
+             crate::hub_agent::hub_business_wakeup().notify_one();
+             (
+-            StatusCode::OK,
+-            Json(ApiResponse::success_with_message(
+-                "SMS deleted",
+-                json!({ "deleted": deleted }),
+-            )),
+-        )
++                StatusCode::OK,
++                Json(ApiResponse::success_with_message(
++                    "SMS deleted",
++                    json!({ "deleted": deleted }),
++                )),
++            )
+         }
+         Err(e) => (
+             StatusCode::OK,
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:3278:
+     State(app): State<AppState>,
+     Path(phone_number): Path<String>,
+ ) -> (StatusCode, Json<ApiResponse<serde_json::Value>>) {
+-    let phone_ids = app.database.get_sms_ids_by_phone(&phone_number).unwrap_or_default();
++    let phone_ids = app
++        .database
++        .get_sms_ids_by_phone(&phone_number)
++        .unwrap_or_default();
+     match app.database.delete_sms_conversation(&phone_number) {
+         Ok(deleted) => {
+             schedule_sms_db_maintenance(&app, deleted);
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:3285:
+             if !phone_ids.is_empty() {
+-                let items: Vec<String> = phone_ids.into_iter().map(|id| format!("sms-local-{}", id)).collect();
++                let items: Vec<String> = phone_ids
++                    .into_iter()
++                    .map(|id| format!("sms-local-{}", id))
++                    .collect();
+                 let _ = app.database.enqueue_sms_deleted(&items);
+                 crate::hub_agent::hub_business_wakeup().notify_one();
+             }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/handlers.rs:3324:
+         Ok(deleted) => {
+             schedule_sms_db_maintenance(&app, deleted);
+             if !all_ids.is_empty() {
+-                let items: Vec<String> = all_ids.into_iter().map(|id| format!("sms-local-{}", id)).collect();
++                let items: Vec<String> = all_ids
++                    .into_iter()
++                    .map(|id| format!("sms-local-{}", id))
++                    .collect();
+                 let _ = app.database.enqueue_sms_deleted(&items);
+                 crate::hub_agent::hub_business_wakeup().notify_one();
+             }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/hub_agent.rs:42:
+     modem_manager::{
+         apply_roaming_policy, get_airplane_mode, get_cellular_data_path_health,
+         get_data_connection_status, get_device_info_data, get_network_info_data, get_radio_mode,
+-        get_sim_info_data_with_cache, hangup_all_calls,
+-        make_call, restart_baseband, send_sms, set_airplane_mode, set_data_connection_with_apn,
+-        set_radio_mode,
++        get_sim_info_data_with_cache, hangup_all_calls, make_call, restart_baseband, send_sms,
++        set_airplane_mode, set_data_connection_with_apn, set_radio_mode,
+     },
+     state::AppState,
+     utils::{read_cpu_load_sync, read_disk_info, read_memory_info, read_system_info, read_uptime},
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/hub_agent.rs:304:
+                     "apn": self.app.config_manager.get_apn_config(),
+                 }),
+                 device_network: {
+-                    let mut net_val = serde_json::to_value(self.app.config_manager.get_device_network())
+-                        .unwrap_or_default();
++                    let mut net_val =
++                        serde_json::to_value(self.app.config_manager.get_device_network())
++                            .unwrap_or_default();
+                     if let Some(obj) = net_val.as_object_mut() {
+                         let conn_addrs = simadmin_device_runtime::connection_addresses();
+                         if let Some(first_v4) = conn_addrs.ipv4.first() {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/hub_agent.rs:312:
+-                            obj.insert("lan_ip".to_string(), serde_json::Value::String(first_v4.clone()));
++                            obj.insert(
++                                "lan_ip".to_string(),
++                                serde_json::Value::String(first_v4.clone()),
++                            );
+                         }
+                     }
+                     net_val
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/hub_agent.rs:635:
+         Ok(vec![self.snapshot(self.device_id(device_ids)?).await])
+     }
+ 
+-    async fn deleted_sms_items(&self, device_ids: &[String]) -> AgentResult<Vec<simadmin_protocol::SmsDeletedItem>> {
++    async fn deleted_sms_items(
++        &self,
++        device_ids: &[String],
++    ) -> AgentResult<Vec<simadmin_protocol::SmsDeletedItem>> {
+         let device_id = self.device_id(device_ids)?.to_owned();
+         Ok(self
+             .app
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:89:
+ static MODEM_DISCOVERY_LOCK: tokio::sync::Mutex<()> = tokio::sync::Mutex::const_new(());
+ static MODEM_DISCOVERY_FAILURE: std::sync::Mutex<Option<(Instant, String)>> =
+     std::sync::Mutex::new(None);
+-static LAST_MODEM_AUTO_RECOVERY: std::sync::Mutex<Option<Instant>> =
+-    std::sync::Mutex::new(None);
++static LAST_MODEM_AUTO_RECOVERY: std::sync::Mutex<Option<Instant>> = std::sync::Mutex::new(None);
+ const MODEM_AUTO_RECOVERY_COOLDOWN_SECS: u64 = 180;
+ static BASEBAND_RESTART_STEPS: std::sync::Mutex<Vec<BasebandRestartStep>> =
+     std::sync::Mutex::new(Vec::new());
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:1185:
+     false
+ }
+ 
+-
+ pub async fn find_modem_path(conn: &Connection) -> zbus::Result<String> {
+     if let Some(path) = list_modem_paths(conn).await?.into_iter().next() {
+         clear_modem_discovery_failure();
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:2793:
+         .unwrap();
+ 
+         // Current SIM does not match, but should fall back to latest historical SMSC
+-        assert_eq!(cached_smsc_or_latest(&db, Some(&identity)), "+8613800100500");
++        assert_eq!(
++            cached_smsc_or_latest(&db, Some(&identity)),
++            "+8613800100500"
++        );
+ 
+         // When identity is None, should also fall back to latest
+         assert_eq!(cached_smsc_or_latest(&db, None), "+8613800100500");
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:2808:
+             "test",
+         )
+         .unwrap();
+-        assert_eq!(cached_smsc_or_latest(&db, Some(&identity)), "+8613800200500");
++        assert_eq!(
++            cached_smsc_or_latest(&db, Some(&identity)),
++            "+8613800200500"
++        );
+     }
+ 
+     #[test]
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3517:
+             for line in resp.lines() {
+                 if let Some(pos) = line.find("+MUESTATS:") {
+                     let text = &line[pos + 10..];
+-                    let parts: Vec<&str> = text.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                    let parts: Vec<&str> = text
++                        .split(',')
++                        .map(|s| s.trim().trim_matches('"'))
++                        .collect();
+                     if parts.len() >= 2 && parts[0] == "sband" {
+                         let b = parts[1];
+                         if !b.is_empty() {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3540:
+         if let Some(resp) = send_mm_at_command(&proxy, "AT+QNWINFO").await {
+             if let Some(line) = resp.lines().find(|l| l.contains("+QNWINFO:")) {
+                 let text = line.split(':').nth(1).unwrap_or("");
+-                let parts: Vec<&str> = text.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                let parts: Vec<&str> = text
++                    .split(',')
++                    .map(|s| s.trim().trim_matches('"'))
++                    .collect();
+                 if parts.len() >= 4 {
+                     let band_str = parts[2];
+                     if serving.band.is_empty() {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3547:
+                         if let Some(pos) = band_str.find("BAND") {
+-                            let b_digits: String = band_str[pos + 4..].chars().filter(char::is_ascii_digit).collect();
++                            let b_digits: String = band_str[pos + 4..]
++                                .chars()
++                                .filter(char::is_ascii_digit)
++                                .collect();
+                             if !b_digits.is_empty() {
+                                 serving.band = format!("B{b_digits}");
+                             }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3553:
+                     }
+                     let earfcn = parts[3];
+                     if !earfcn.is_empty() {
+-                        if serving.earfcn.is_empty() { serving.earfcn = earfcn.to_string(); }
+-                        if serving.arfcn.is_empty() { serving.arfcn = earfcn.to_string(); }
++                        if serving.earfcn.is_empty() {
++                            serving.earfcn = earfcn.to_string();
++                        }
++                        if serving.arfcn.is_empty() {
++                            serving.arfcn = earfcn.to_string();
++                        }
+                     }
+                 }
+             }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3572:
+ 
+     // 6. Ensure neighbor cells have band populated if matching serving cell
+     for cell in extra_cells.iter_mut() {
+-        if cell.band.is_empty() && !serving.band.is_empty() && (cell.earfcn.is_empty() || cell.earfcn == serving.earfcn) {
++        if cell.band.is_empty()
++            && !serving.band.is_empty()
++            && (cell.earfcn.is_empty() || cell.earfcn == serving.earfcn)
++        {
+             cell.band = serving.band.clone();
+         }
+     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3636:
+     let mut extra_cells = Vec::new();
+ 
+     if serving.band.is_empty() || serving.pci.is_empty() || serving.arfcn.is_empty() {
+-        enrich_cells_via_at(conn, modem_path, &mut serving_cell, &mut serving, &mut extra_cells).await;
++        enrich_cells_via_at(
++            conn,
++            modem_path,
++            &mut serving_cell,
++            &mut serving,
++            &mut extra_cells,
++        )
++        .await;
+     }
+ 
+     if serving.cell_id == 0 && serving_cell.cell_id != 0 {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:3643:
+         serving.cell_id = serving_cell.cell_id;
+     }
+ 
+-    if serving_cell.tac == 0 && serving_cell.cell_id == 0 && serving.arfcn.is_empty() && extra_cells.is_empty() {
++    if serving_cell.tac == 0
++        && serving_cell.cell_id == 0
++        && serving.arfcn.is_empty()
++        && extra_cells.is_empty()
++    {
+         return Ok(CellsResponse::default());
+     }
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:4063:
+         match get_all_properties(conn, &path, MM_BEARER).await {
+             Ok(props) => {
+                 let settings = simple_connect_settings_from_bearer_props(&props);
+-                let is_special = settings
+-                    .apn
+-                    .as_deref()
+-                    .is_some_and(is_isolated_special_apn);
++                let is_special = settings.apn.as_deref().is_some_and(is_isolated_special_apn);
+                 if settings.has_apn() && !is_special {
+                     return settings;
+                 }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:4644:
+     is_modem_cellular_registered(conn).await
+ }
+ 
+-
+ /// 持久化「允许漫游」并若数据已连接则重连以使 Simple.Connect 的 allow-roaming 生效。
+ pub async fn apply_roaming_policy(
+     conn: &Connection,
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:4997:
+             .unwrap_or(0);
+         if matches!(reg_state, 1 | 5) {
+             poke_signal_quality_if_needed();
+-            let proxy = Proxy::new(
+-                conn,
+-                MM_SERVICE,
+-                modem_path.as_str(),
+-                MM_MODEM,
+-            )
+-            .await?;
++            let proxy = Proxy::new(conn, MM_SERVICE, modem_path.as_str(), MM_MODEM).await?;
+             if let Some(resp) = send_mm_at_command(&proxy, "AT+CSQ").await {
+                 if let Some(pct) = simadmin_device_runtime::parse_csq_percentage(&resp) {
+                     strength = pct as i32;
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:6551:
+         .lines()
+         .map(str::trim)
+         .filter(|value| !value.is_empty());
+-    let profile_active = values
+-        .next()
+-        .is_some_and(nm_connection_state_is_activated);
++    let profile_active = values.next().is_some_and(nm_connection_state_is_activated);
+     let mut devices: Vec<String> = values
+         .flat_map(|value| value.split(','))
+         .map(str::trim)
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:6870:
+             "running",
+             None,
+         );
+-        let path = initial_modem_path.unwrap_or_else(|| "/org/freedesktop/ModemManager1/Modem/0".to_string());
++        let path = initial_modem_path
++            .unwrap_or_else(|| "/org/freedesktop/ModemManager1/Modem/0".to_string());
+         if let Ok(proxy) = Proxy::new(conn, MM_SERVICE, path.as_str(), MM_MODEM).await {
+             let _ = send_mm_at_command(&proxy, "AT+CFUN=0").await;
+             tokio::time::sleep(Duration::from_millis(1500)).await;
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:7336:
+                                             "长时间 searching，watchdog 已执行深度射频复位",
+                                         )
+                                         .await;
+-                                    "Searching for too long, cycled radio state (deep reset)".to_string()
++                                    "Searching for too long, cycled radio state (deep reset)"
++                                        .to_string()
+                                 }
+                                 Err(err) => {
+-                                    format!(
+-                                        "Searching for too long, radio reset failed: {err}"
+-                                    )
++                                    format!("Searching for too long, radio reset failed: {err}")
+                                 }
+                             }
+                         } else if searching_count >= SEARCHING_REGISTER_THRESHOLD
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:7396:
+                         failed_state_count += 1;
+                         if failed_state_count >= FAILED_STATE_RECOVERY_THRESHOLD {
+                             failed_state_count = 0;
+-                            warn!(
+-                                "Modem permanently stuck in failed state, triggering recovery"
+-                            );
++                            warn!("Modem permanently stuck in failed state, triggering recovery");
+                             // 若存在 QMI 设备，尝试确保 SIM 卡处于上电状态
+                             if let Some(qmi_dev) = find_qmi_device_path() {
+                                 let _ = qmicli_sim_power(&qmi_dev, true).await;
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:7405:
+                             }
+-                            match run_recovery_command("systemctl", &["restart", "ModemManager"]).await {
++                            match run_recovery_command("systemctl", &["restart", "ModemManager"])
++                                .await
++                            {
+                                 Ok(_) => {
+                                     cellular_problem_active = true;
+                                     system_events
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:7418:
+                                     "Modem in failed state, restarted ModemManager".to_string()
+                                 }
+                                 Err(err) => {
+-                                    format!("Modem in failed state, restart ModemManager failed: {err}")
++                                    format!(
++                                        "Modem in failed state, restart ModemManager failed: {err}"
++                                    )
+                                 }
+                             }
+                         } else {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_manager.rs:7487:
+                                     )
+                                     .await
+                                     {
+-                                        Ok(_) => "Recovered cellular data path through NetworkManager".to_string(),
++                                        Ok(_) => {
++                                            "Recovered cellular data path through NetworkManager"
++                                                .to_string()
++                                        }
+                                         Err(err) => {
+                                             if !data_activation_failure_active {
+                                                 system_events
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:27:
+ #[cfg(unix)]
+ pub const TIMER_NAME: &str = "simadmin-modem-recovery.timer";
+ 
+-pub const EMBEDDED_SCRIPT: &str =
+-    include_str!("../../scripts/system/simadmin-modem-recovery.sh");
++pub const EMBEDDED_SCRIPT: &str = include_str!("../../scripts/system/simadmin-modem-recovery.sh");
+ pub const EMBEDDED_SERVICE: &str =
+     include_str!("../../scripts/system/simadmin-modem-recovery.service");
+-pub const EMBEDDED_TIMER: &str =
+-    include_str!("../../scripts/system/simadmin-modem-recovery.timer");
++pub const EMBEDDED_TIMER: &str = include_str!("../../scripts/system/simadmin-modem-recovery.timer");
+ 
+ #[cfg(unix)]
+ fn atomic_write_file(target_path: &Path, content: &str, mode: u32) -> std::io::Result<()> {
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:39:
+-    let parent = target_path
+-        .parent()
+-        .unwrap_or_else(|| Path::new("/"));
++    let parent = target_path.parent().unwrap_or_else(|| Path::new("/"));
+     if !parent.exists() {
+         fs::create_dir_all(parent)?;
+     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:71:
+                 if current != EMBEDDED_SCRIPT {
+                     match atomic_write_file(script_target, EMBEDDED_SCRIPT, 0o755) {
+                         Ok(()) => {
+-                            info!("Updated {} with latest embedded recovery logic", SCRIPT_PATH);
++                            info!(
++                                "Updated {} with latest embedded recovery logic",
++                                SCRIPT_PATH
++                            );
+                             script_updated = true;
+                         }
+                         Err(e) => warn!(error = %e, "Failed to update {}", SCRIPT_PATH),
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:79:
+                 } else if let Ok(metadata) = script_target.metadata() {
+                     let mode = metadata.permissions().mode();
+                     if mode & 0o111 != 0o111 {
+-                        let _ = fs::set_permissions(
+-                            script_target,
+-                            fs::Permissions::from_mode(0o755),
+-                        );
++                        let _ =
++                            fs::set_permissions(script_target, fs::Permissions::from_mode(0o755));
+                         info!("Restored executable permissions (0755) on {}", SCRIPT_PATH);
+                     }
+                 }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:120:
+     } else {
+         match atomic_write_file(service_target, EMBEDDED_SERVICE, 0o644) {
+             Ok(()) => {
+-                info!("Installed embedded recovery service unit to {}", SERVICE_PATH);
++                info!(
++                    "Installed embedded recovery service unit to {}",
++                    SERVICE_PATH
++                );
+                 service_updated = true;
+             }
+             Err(e) => warn!(error = %e, "Failed to install {}", SERVICE_PATH),
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:157:
+ 
+     // 若服务或定时器单元被创建或更新，触发 systemd 重载配置
+     if service_updated || timer_updated {
+-        let reload_status = Command::new("systemctl")
+-            .arg("daemon-reload")
+-            .status();
++        let reload_status = Command::new("systemctl").arg("daemon-reload").status();
+         match reload_status {
+             Ok(status) if status.success() => {
+                 info!("Reloaded systemd daemon configuration");
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:180:
+             .unwrap_or(false);
+ 
+         if !is_enabled {
+-            match Command::new("systemctl").args(["enable", SERVICE_NAME]).status() {
++            match Command::new("systemctl")
++                .args(["enable", SERVICE_NAME])
++                .status()
++            {
+                 Ok(status) if status.success() => {
+                     info!("Enabled {}", SERVICE_NAME);
+                 }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:218:
+     #[test]
+     fn embedded_recovery_assets_are_valid() {
+         use super::*;
+-        assert!(!EMBEDDED_SCRIPT.trim().is_empty(), "Recovery script should not be empty");
+-        assert!(!EMBEDDED_SERVICE.trim().is_empty(), "Recovery service should not be empty");
+-        assert!(!EMBEDDED_TIMER.trim().is_empty(), "Recovery timer should not be empty");
++        assert!(
++            !EMBEDDED_SCRIPT.trim().is_empty(),
++            "Recovery script should not be empty"
++        );
++        assert!(
++            !EMBEDDED_SERVICE.trim().is_empty(),
++            "Recovery service should not be empty"
++        );
++        assert!(
++            !EMBEDDED_TIMER.trim().is_empty(),
++            "Recovery timer should not be empty"
++        );
+ 
+         assert!(
+             EMBEDDED_SCRIPT.contains("SimAdmin-ModemRecovery"),
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/modem_recovery.rs:266:
+         let _ = fs::remove_dir_all(&temp_dir);
+     }
+ }
+-
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/notification.rs:14:
+ use crate::modem_manager::get_sim_info_data_with_cache;
+ use crate::system_event::SystemEvent;
+ use crate::verification_code::extract_verification_code;
+-use simadmin_sms_core::clean_empty_verification_code_template;
+-use simadmin_sms_core::template::clean_inline_verification_code_placeholder;
+ use chrono::{
+     DateTime, Datelike, Duration as ChronoDuration, FixedOffset, NaiveDateTime, Timelike, Utc,
+ };
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/notification.rs:22:
+ use serde::{Deserialize, Serialize};
+ use serde_json::{json, Value};
++use simadmin_sms_core::clean_empty_verification_code_template;
++use simadmin_sms_core::template::clean_inline_verification_code_placeholder;
+ use std::sync::Arc;
+ use tracing::warn;
+ use zbus::Connection;
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/sms_listener.rs:351:
+                         "SMS listener waiting for modem"
+                     );
+                     if consecutive_failures >= 6 {
+-                        if try_recover_stuck_modem("SMS listener persistently missing modem").await {
++                        if try_recover_stuck_modem("SMS listener persistently missing modem").await
++                        {
+                             consecutive_failures = 0;
+                         }
+                     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/utils.rs:1126:
+         return None;
+     };
+ 
+-    pool.into_iter().min_by_key(|iface| preferred_interface_priority(iface, family))
++    pool.into_iter()
++        .min_by_key(|iface| preferred_interface_priority(iface, family))
+ }
+ 
+ fn preferred_interface_priority(
+Diff in /home/user/SimAdmin-mirror-20270101/work/backend/src/utils.rs:1141:
+ 
+     let priority = if is_volte {
+         // VoLTE/IMS 专网承载置于最低优先级
+-        if is_default { 98 } else { 99 }
++        if is_default {
++            98
++        } else {
++            99
++        }
+     } else if iface.is_wireless && is_default {
+         // WLAN 默认出口 -> 最高优先级
+         0
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent/src/lib.rs:221:
+     }
+     pub fn realign_outbox_agent_id(&self, target_agent_id: &str) -> AgentResult<usize> {
+         let connection = self.connection.lock().unwrap();
+-        let mut statement = connection
+-            .prepare("SELECT message_id, envelope_json FROM agent_outbox")?;
++        let mut statement =
++            connection.prepare("SELECT message_id, envelope_json FROM agent_outbox")?;
+         let rows = statement
+-            .query_map([], |row| Ok((row.get::<_, String>(0)?, row.get::<_, String>(1)?)))?
++            .query_map([], |row| {
++                Ok((row.get::<_, String>(0)?, row.get::<_, String>(1)?))
++            })?
+             .collect::<Result<Vec<_>, _>>()?;
+         drop(statement);
+         let mut updated = 0;
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent/src/lib.rs:807:
+         }
+         let deleted_sms = self.store.retain_undelivered(
+             "sms_deleted_batch",
+-            self.executor.deleted_sms_items(&self.config.device_ids).await?,
++            self.executor
++                .deleted_sms_items(&self.config.device_ids)
++                .await?,
+             |item| item.item_id.as_str(),
+         )?;
+         for item in deleted_sms {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent/src/lib.rs:814:
+-            if !self.store.has_pending_item("sms_deleted_batch", &item.item_id)? {
++            if !self
++                .store
++                .has_pending_item("sms_deleted_batch", &item.item_id)?
++            {
+                 self.store.enqueue(&Envelope::new(
+                     "sms_deleted_batch",
+                     &agent_id,
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent/src/lib.rs:825:
+                 )?)?;
+             }
+         }
+-                let events = self.store.retain_undelivered(
++        let events = self.store.retain_undelivered(
+             "event_batch",
+             self.executor.event_items(&self.config.device_ids).await?,
+             |item| item.item_id.as_str(),
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent/src/lib.rs:1269:
+     fn outbox_realigns_agent_id_and_rejects_protocol_error() {
+         let temp = tempfile::tempdir().unwrap();
+         let store = AgentStore::open(temp.path().join("agent.db")).unwrap();
+-        let old_envelope =
+-            Envelope::new("sms_batch", "old-agent", None, None, serde_json::json!({"items":[]})).unwrap();
++        let old_envelope = Envelope::new(
++            "sms_batch",
++            "old-agent",
++            None,
++            None,
++            serde_json::json!({"items":[]}),
++        )
++        .unwrap();
+         store.enqueue(&old_envelope).unwrap();
+         assert_eq!(store.outbox().unwrap()[0].agent_id, "old-agent");
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent/src/lib.rs:1279:
+         assert_eq!(store.outbox().unwrap()[0].agent_id, "new-agent");
+ 
+         store
+-            .reject_message(&old_envelope.message_id, Some("protocol_error"), Some("unauthorized"))
++            .reject_message(
++                &old_envelope.message_id,
++                Some("protocol_error"),
++                Some("unauthorized"),
++            )
+             .unwrap();
+         assert!(store.outbox().unwrap().is_empty());
+     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/at.rs:588:
+             ("AT+CGSN=1".into(), "+CGSN: 868264000000001\r\nOK".into()),
+             ("AT+CPIN?".into(), "+CPIN: READY\r\nOK".into()),
+             ("AT+CCID".into(), "ERROR\r\n".into()),
+-            ("AT+MCCID".into(), "+MCCID: 8944300000000000001F\r\nOK".into()),
++            (
++                "AT+MCCID".into(),
++                "+MCCID: 8944300000000000001F\r\nOK".into(),
++            ),
+             ("AT+CIMI".into(), "460001234567890\r\nOK".into()),
+-            ("AT+COPS?".into(), "+COPS: 0,0,\"CHINA MOBILE\",7\r\nOK".into()),
++            (
++                "AT+COPS?".into(),
++                "+COPS: 0,0,\"CHINA MOBILE\",7\r\nOK".into(),
++            ),
+             ("AT+CEREG?".into(), "+CEREG: 0,1\r\nOK".into()),
+             ("AT+CSQ".into(), "+CSQ: 25,99\r\nOK".into()),
+             ("AT+CGATT?".into(), "+CGATT: 1\r\nOK".into()),
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:306:
+         }
+         Ok(NetworkInfoResponse {
+             operator_name,
+-            registration_status: registration_label(reg_state)
+-                .to_owned(),
++            registration_status: registration_label(reg_state).to_owned(),
+             technology_preference: access_technology_label(modem_u32(&modem, "AccessTechnologies")),
+             signal_strength: strength,
+             mcc,
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:363:
+         let access_tech = modem_u32(&modem, "AccessTechnologies");
+         let tech = access_technology_label(access_tech);
+ 
+-        let (tac, cell_id) = if let Ok(loc) = get_all_properties(self.connection, self.modem_path, "org.freedesktop.ModemManager1.Modem.Location").await {
+-            let loc_3gpp = loc.get("Location").and_then(|v| HashMap::<String, OwnedValue>::try_from(v.clone()).ok());
++        let (tac, cell_id) = if let Ok(loc) = get_all_properties(
++            self.connection,
++            self.modem_path,
++            "org.freedesktop.ModemManager1.Modem.Location",
++        )
++        .await
++        {
++            let loc_3gpp = loc
++                .get("Location")
++                .and_then(|v| HashMap::<String, OwnedValue>::try_from(v.clone()).ok());
+             if let Some(map) = loc_3gpp {
+-                let tac_str = map.get("tac").or_else(|| map.get("lac")).map(extract_string).unwrap_or_default();
++                let tac_str = map
++                    .get("tac")
++                    .or_else(|| map.get("lac"))
++                    .map(extract_string)
++                    .unwrap_or_default();
+                 let cid_str = map.get("cid").map(extract_string).unwrap_or_default();
+-                let tac = u32::from_str_radix(tac_str.trim_start_matches("0x"), 16).unwrap_or_else(|_| tac_str.parse().unwrap_or(0));
+-                let cid = u32::from_str_radix(cid_str.trim_start_matches("0x"), 16).unwrap_or_else(|_| cid_str.parse().unwrap_or(0));
++                let tac = u32::from_str_radix(tac_str.trim_start_matches("0x"), 16)
++                    .unwrap_or_else(|_| tac_str.parse().unwrap_or(0));
++                let cid = u32::from_str_radix(cid_str.trim_start_matches("0x"), 16)
++                    .unwrap_or_else(|_| cid_str.parse().unwrap_or(0));
+                 (tac, cid)
+             } else {
+                 (0, 0)
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:419:
+     }
+ 
+     pub async fn probe_modem_temperature(&self) -> Option<f64> {
+-        static TEMP_CACHE: std::sync::Mutex<Option<(std::time::Instant, f64)>> = std::sync::Mutex::new(None);
++        static TEMP_CACHE: std::sync::Mutex<Option<(std::time::Instant, f64)>> =
++            std::sync::Mutex::new(None);
+         if let Ok(guard) = TEMP_CACHE.lock() {
+             if let Some((inserted, temp)) = *guard {
+                 if inserted.elapsed() < std::time::Duration::from_secs(30) {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:431:
+         let props = self.modem_properties().await.ok()?;
+         let manufacturer = property_string(&props, "Manufacturer").to_ascii_lowercase();
+         let model = property_string(&props, "Model").to_ascii_lowercase();
+-        let is_quectel = manufacturer.contains("quectel") || model.starts_with("ec") || model.starts_with("bg") || model.starts_with("eg");
+-        let is_asr_cat1 = manufacturer.contains("asr") || manufacturer.contains("eigencomm") || model.contains("ml307") || model.contains("cat.1");
++        let is_quectel = manufacturer.contains("quectel")
++            || model.starts_with("ec")
++            || model.starts_with("bg")
++            || model.starts_with("eg");
++        let is_asr_cat1 = manufacturer.contains("asr")
++            || manufacturer.contains("eigencomm")
++            || model.contains("ml307")
++            || model.contains("cat.1");
+ 
+         let temp = if is_asr_cat1 {
+             None
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:441:
+                 let mut found = None;
+                 for line in resp.lines() {
+                     if line.contains("+QTEMP:") {
+-                        let parts: Vec<&str> = line.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                        let parts: Vec<&str> = line
++                            .split(',')
++                            .map(|s| s.trim().trim_matches('"'))
++                            .collect();
+                         if parts.len() >= 2 {
+                             if let Ok(temp) = parts[1].parse::<f64>() {
+                                 if temp > -50.0 && temp < 150.0 {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:500:
+         if let Ok(resp) = self.send_at_command("AT+CGDCONT?", 3).await {
+             for line in resp.lines() {
+                 if line.starts_with("+CGDCONT:") {
+-                    let parts: Vec<&str> = line.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                    let parts: Vec<&str> = line
++                        .split(',')
++                        .map(|s| s.trim().trim_matches('"'))
++                        .collect();
+                     if parts.len() >= 3 && !parts[2].is_empty() {
+                         current_apn = Some(parts[2].to_string());
+                         break;
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:538:
+             .and_then(|v| Vec::<u32>::try_from(v.clone()).ok())
+             .unwrap_or_default();
+ 
+-        let lte_bands: Vec<u32> = current_bands.iter().filter(|&&b| b > 0 && b < 100).copied().collect();
++        let lte_bands: Vec<u32> = current_bands
++            .iter()
++            .filter(|&&b| b > 0 && b < 100)
++            .copied()
++            .collect();
+         let supp_lte: Vec<u32> = if supported_bands.is_empty() {
+             vec![1, 3, 5, 8, 34, 38, 39, 40, 41]
+         } else {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:545:
+-            supported_bands.iter().filter(|&&b| b > 0 && b < 100).copied().collect()
++            supported_bands
++                .iter()
++                .filter(|&&b| b > 0 && b < 100)
++                .copied()
++                .collect()
+         };
+ 
+         Ok(BandLockStatus {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:549:
+             locked: !lte_bands.is_empty() && lte_bands.len() < supp_lte.len(),
+-            supported_lte_fdd_bands: supp_lte.iter().filter(|&&b| !matches!(b, 34 | 38 | 39 | 40 | 41)).copied().collect(),
+-            supported_lte_tdd_bands: supp_lte.iter().filter(|&&b| matches!(b, 34 | 38 | 39 | 40 | 41)).copied().collect(),
++            supported_lte_fdd_bands: supp_lte
++                .iter()
++                .filter(|&&b| !matches!(b, 34 | 38 | 39 | 40 | 41))
++                .copied()
++                .collect(),
++            supported_lte_tdd_bands: supp_lte
++                .iter()
++                .filter(|&&b| matches!(b, 34 | 38 | 39 | 40 | 41))
++                .copied()
++                .collect(),
+             supported_nr_fdd_bands: Vec::new(),
+             supported_nr_tdd_bands: Vec::new(),
+-            lte_fdd_bands: lte_bands.iter().filter(|&&b| !matches!(b, 34 | 38 | 39 | 40 | 41)).copied().collect(),
+-            lte_tdd_bands: lte_bands.iter().filter(|&&b| matches!(b, 34 | 38 | 39 | 40 | 41)).copied().collect(),
++            lte_fdd_bands: lte_bands
++                .iter()
++                .filter(|&&b| !matches!(b, 34 | 38 | 39 | 40 | 41))
++                .copied()
++                .collect(),
++            lte_tdd_bands: lte_bands
++                .iter()
++                .filter(|&&b| matches!(b, 34 | 38 | 39 | 40 | 41))
++                .copied()
++                .collect(),
+             nr_fdd_bands: Vec::new(),
+             nr_tdd_bands: Vec::new(),
+         })
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:607:
+                 });
+             }
+             Err(_) => {
+-                let proxy = Proxy::new(self.connection, MM_SERVICE, self.modem_path, MM_MODEM).await?;
++                let proxy =
++                    Proxy::new(self.connection, MM_SERVICE, self.modem_path, MM_MODEM).await?;
+                 let res: zbus::Result<()> = proxy.call("Reset", &()).await;
+                 steps.push(BasebandRestartStep {
+                     step: "mm_reset".to_string(),
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:614:
+-                    status: if res.is_ok() { "success".to_string() } else { "failed".to_string() },
++                    status: if res.is_ok() {
++                        "success".to_string()
++                    } else {
++                        "failed".to_string()
++                    },
+                     detail: Some("ModemManager 重置调用".to_string()),
+                 });
+             }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:636:
+     pub async fn set_airplane_mode(&self, enabled: bool) -> RuntimeResult<AirplaneModeResponse> {
+         let proxy = Proxy::new(self.connection, MM_SERVICE, self.modem_path, MM_MODEM).await?;
+         let power_state: u32 = if enabled { 2 } else { 3 };
+-        let _ = proxy.call::<_, _, ()>("SetPowerState", &(power_state,)).await;
++        let _ = proxy
++            .call::<_, _, ()>("SetPowerState", &(power_state,))
++            .await;
+         Ok(AirplaneModeResponse {
+             enabled,
+             powered: !enabled,
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:651:
+             _ => (MM_MODE_ANY, MM_MODE_NONE),
+         };
+         let proxy = Proxy::new(self.connection, MM_SERVICE, self.modem_path, MM_MODEM).await?;
+-        let _ = proxy.call::<_, _, ()>("SetCurrentModes", &((allowed, preferred),)).await;
++        let _ = proxy
++            .call::<_, _, ()>("SetCurrentModes", &((allowed, preferred),))
++            .await;
+         Ok(())
+     }
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:667:
+             ("POST", "/sim/cache") => ok_envelope(json!({})),
+             ("POST", "/sim/details/refresh") => ok_envelope(json!({})),
+             ("GET", "/network") => ok_envelope(self.network_info().await?),
+-            ("GET", "/cells") | ("GET", "/location/cell-info") => ok_envelope(self.cells_info().await?),
+-            ("POST", "/cell-monitor/start") | ("POST", "/cell-monitor/stop") => ok_envelope(json!({})),
++            ("GET", "/cells") | ("GET", "/location/cell-info") => {
++                ok_envelope(self.cells_info().await?)
++            }
++            ("POST", "/cell-monitor/start") | ("POST", "/cell-monitor/stop") => {
++                ok_envelope(json!({}))
++            }
+             ("GET", "/data") => ok_envelope(self.data_connection().await?),
+             ("POST", "/data") => {
+                 let active = request
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:712:
+                 ok_envelope(json!({}))
+             }
+             ("GET", "/cell-lock") => ok_envelope(self.cell_lock_info().await?),
+-            ("POST", "/cell-lock") | ("POST", "/cell-lock/unlock-all") => ok_envelope(CellLockResult {
+-                success: true,
+-                message: "OK".to_string(),
+-            }),
++            ("POST", "/cell-lock") | ("POST", "/cell-lock/unlock-all") => {
++                ok_envelope(CellLockResult {
++                    success: true,
++                    message: "OK".to_string(),
++                })
++            }
+             ("POST", "/baseband/restart") => ok_envelope(self.restart_baseband().await?),
+             ("GET", "/baseband/restart/status") => ok_envelope(BasebandRestartResponse {
+                 steps: Vec::new(),
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:730:
+                 let strength = self.network_info().await?.signal_strength;
+                 ok_envelope(json!({ "strength": strength }))
+             }
+-            ("GET", "/network/operators") | ("GET", "/network/operators/scan") => ok_envelope(json!([])),
+-            ("POST", "/network/register-manual") | ("POST", "/network/register-auto") => ok_envelope(json!({})),
++            ("GET", "/network/operators") | ("GET", "/network/operators/scan") => {
++                ok_envelope(json!([]))
++            }
++            ("POST", "/network/register-manual") | ("POST", "/network/register-auto") => {
++                ok_envelope(json!({}))
++            }
+             ("GET", "/roaming") => ok_envelope(RoamingResponse {
+                 roaming_allowed: true,
+                 is_roaming: false,
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:744:
+                 "mode": "sim",
+                 "worker_running": false,
+             })),
+-            ("GET", "/vowifi/status") => ok_envelope(json!({ "enabled": false, "running": false, "status": "disabled" })),
++            ("GET", "/vowifi/status") => {
++                ok_envelope(json!({ "enabled": false, "running": false, "status": "disabled" }))
++            }
+             ("GET", "/vowifi/control") => ok_envelope(json!({ "feature_enabled": false })),
+-            ("GET", "/volte/status") => ok_envelope(json!({ "enabled": false, "running": false, "status": "disabled" })),
++            ("GET", "/volte/status") => {
++                ok_envelope(json!({ "enabled": false, "running": false, "status": "disabled" }))
++            }
+             ("GET", "/volte/control") => ok_envelope(json!({ "enabled": true })),
+             ("GET", "/temperature") => {
+-                let temp = self.probe_modem_temperature().await.map(|t| t.to_string()).unwrap_or_default();
++                let temp = self
++                    .probe_modem_temperature()
++                    .await
++                    .map(|t| t.to_string())
++                    .unwrap_or_default();
+                 ok_envelope(json!({ "temperature": temp }))
+             }
+             ("GET", path) if path.starts_with("/device-network/ddns") => ok_envelope(json!({})),
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1255:
+         .trim()
+         .trim_matches(|character| matches!(character, '"' | '\'' | ',' | ';'))
+         .trim();
+-    if trimmed.len() >= 8 && trimmed.len() % 4 == 0 && trimmed.chars().all(|c| c.is_ascii_hexdigit()) {
++    if trimmed.len() >= 8
++        && trimmed.len() % 4 == 0
++        && trimmed.chars().all(|c| c.is_ascii_hexdigit())
++    {
+         let u16_chars: Vec<u16> = (0..trimmed.len())
+             .step_by(4)
+             .filter_map(|i| u16::from_str_radix(&trimmed[i..i + 4], 16).ok())
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1262:
+             .collect();
+         if u16_chars.len() == trimmed.len() / 4 {
+             if let Ok(decoded) = String::from_utf16(&u16_chars) {
+-                if decoded.chars().all(|c| c.is_ascii_graphic() || c.is_ascii_whitespace()) {
++                if decoded
++                    .chars()
++                    .all(|c| c.is_ascii_graphic() || c.is_ascii_whitespace())
++                {
+                     return decoded;
+                 }
+             }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1338:
+     response
+         .split(|character: char| !character.is_ascii_digit())
+         .find(|value| {
+-            (18..=22).contains(&value.len())
+-                && value.bytes().any(|b| b != value.as_bytes()[0])
++            (18..=22).contains(&value.len()) && value.bytes().any(|b| b != value.as_bytes()[0])
+         })
+         .map(|value| value.chars().take(20).collect())
+ }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1413:
+         {
+             return Some("中国电信".to_string());
+         }
+-        if upper.contains("联通")
+-            || upper.contains("CHINA UNICOM")
+-            || upper.contains("CHN-UNICOM")
++        if upper.contains("联通") || upper.contains("CHINA UNICOM") || upper.contains("CHN-UNICOM")
+         {
+             return Some("中国联通".to_string());
+         }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1754:
+     let manufacturer = property_string(&props, "Manufacturer").to_ascii_lowercase();
+     let model = property_string(&props, "Model").to_ascii_lowercase();
+ 
+-    let is_quectel = manufacturer.contains("quectel") || model.starts_with("ec") || model.starts_with("bg") || model.starts_with("eg");
+-    let is_asr_cat1 = manufacturer.contains("asr") || manufacturer.contains("eigencomm") || model.contains("ml307") || model.contains("cat.1") || model.contains("asr");
++    let is_quectel = manufacturer.contains("quectel")
++        || model.starts_with("ec")
++        || model.starts_with("bg")
++        || model.starts_with("eg");
++    let is_asr_cat1 = manufacturer.contains("asr")
++        || manufacturer.contains("eigencomm")
++        || model.contains("ml307")
++        || model.contains("cat.1")
++        || model.contains("asr");
+ 
+     if !is_quectel {
+         if let Ok(resp) = ctx.send_at_command("AT+CCED=0,1", 1).await {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1773:
+                 for line in resp.lines() {
+                     if let Some(pos) = line.find("+MUESTATS:") {
+                         let text = &line[pos + 10..];
+-                        let parts: Vec<&str> = text.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                        let parts: Vec<&str> = text
++                            .split(',')
++                            .map(|s| s.trim().trim_matches('"'))
++                            .collect();
+                         if parts.len() >= 2 && parts[0] == "sband" {
+                             let b = parts[1];
+                             if !b.is_empty() {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1796:
+             if let Ok(resp) = ctx.send_at_command("AT+QNWINFO", 1).await {
+                 if let Some(line) = resp.lines().find(|l| l.contains("+QNWINFO:")) {
+                     let text = line.split(':').nth(1).unwrap_or("");
+-                    let parts: Vec<&str> = text.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                    let parts: Vec<&str> = text
++                        .split(',')
++                        .map(|s| s.trim().trim_matches('"'))
++                        .collect();
+                     if parts.len() >= 4 {
+                         let band_str = parts[2];
+                         if serving.band.is_empty() {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1803:
+                             if let Some(pos) = band_str.find("BAND") {
+-                                let b_digits: String = band_str[pos + 4..].chars().filter(char::is_ascii_digit).collect();
++                                let b_digits: String = band_str[pos + 4..]
++                                    .chars()
++                                    .filter(char::is_ascii_digit)
++                                    .collect();
+                                 if !b_digits.is_empty() {
+                                     serving.band = format!("B{b_digits}");
+                                 }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1809:
+                         }
+                         let earfcn = parts[3];
+                         if !earfcn.is_empty() {
+-                            if serving.earfcn.is_empty() { serving.earfcn = earfcn.to_string(); }
+-                            if serving.arfcn.is_empty() { serving.arfcn = earfcn.to_string(); }
++                            if serving.earfcn.is_empty() {
++                                serving.earfcn = earfcn.to_string();
++                            }
++                            if serving.arfcn.is_empty() {
++                                serving.arfcn = earfcn.to_string();
++                            }
+                         }
+                     }
+                 }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1821:
+             if let Ok(resp) = ctx.send_at_command("AT+QENG=\"servingcell\"", 1).await {
+                 for line in resp.lines() {
+                     if line.contains("+QENG: \"servingcell\"") {
+-                        let parts: Vec<&str> = line.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                        let parts: Vec<&str> = line
++                            .split(',')
++                            .map(|s| s.trim().trim_matches('"'))
++                            .collect();
+                         if parts.len() >= 10 && parts.get(2) == Some(&"LTE") {
+-                            if serving_cell.tech.is_empty() { serving_cell.tech = "lte".to_string(); }
+-                            if serving.tech.is_empty() { serving.tech = "lte".to_string(); serving.cell_type = "LTE".to_string(); }
++                            if serving_cell.tech.is_empty() {
++                                serving_cell.tech = "lte".to_string();
++                            }
++                            if serving.tech.is_empty() {
++                                serving.tech = "lte".to_string();
++                                serving.cell_type = "LTE".to_string();
++                            }
+                             if let Some(cid_hex) = parts.get(6) {
+                                 if let Ok(cid) = u32::from_str_radix(cid_hex, 16) {
+                                     if cid != 0 {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1840:
+                             }
+                             if let Some(earfcn_str) = parts.get(8) {
+                                 if !earfcn_str.is_empty() {
+-                                    if serving.earfcn.is_empty() { serving.earfcn = earfcn_str.to_string(); }
+-                                    if serving.arfcn.is_empty() { serving.arfcn = earfcn_str.to_string(); }
++                                    if serving.earfcn.is_empty() {
++                                        serving.earfcn = earfcn_str.to_string();
++                                    }
++                                    if serving.arfcn.is_empty() {
++                                        serving.arfcn = earfcn_str.to_string();
++                                    }
+                                 }
+                             }
+                             if let Some(band_str) = parts.get(9) {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1848:
+                                 if !band_str.is_empty() && serving.band.is_empty() {
+-                                    let b_clean: String = band_str.chars().filter(char::is_ascii_digit).collect();
++                                    let b_clean: String =
++                                        band_str.chars().filter(char::is_ascii_digit).collect();
+                                     if !b_clean.is_empty() {
+                                         serving.band = format!("B{b_clean}");
+                                     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1862:
+             if let Ok(resp) = ctx.send_at_command("AT+QCSQ", 1).await {
+                 for line in resp.lines() {
+                     if line.contains("+QCSQ:") {
+-                        let parts: Vec<&str> = line.split(',').map(|s| s.trim().trim_matches('"')).collect();
++                        let parts: Vec<&str> = line
++                            .split(',')
++                            .map(|s| s.trim().trim_matches('"'))
++                            .collect();
+                         if parts.len() >= 5 {
+                             if serving.rsrp.is_empty() && !parts[2].is_empty() {
+                                 serving.rsrp = parts[2].to_string();
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1891:
+     }
+ 
+     for cell in extra_cells.iter_mut() {
+-        if cell.band.is_empty() && !serving.band.is_empty() && (cell.earfcn.is_empty() || cell.earfcn == serving.earfcn) {
++        if cell.band.is_empty()
++            && !serving.band.is_empty()
++            && (cell.earfcn.is_empty() || cell.earfcn == serving.earfcn)
++        {
+             cell.band = serving.band.clone();
+         }
+     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1927:
+         assert!(!is_valid_imei("000000000000000")); // all identical digits
+         assert!(!is_valid_imei("12345")); // too short
+ 
++        assert_eq!(extract_valid_imei("20219M0000000G000000\r\nOK"), None);
+         assert_eq!(
+-            extract_valid_imei("20219M0000000G000000\r\nOK"),
+-            None
+-        );
+-        assert_eq!(
+             extract_valid_imei("+CGSN: 868264000000001\r\nOK"),
+             Some("868264000000001".to_string())
+         );
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/lib.rs:1970:
+         assert_eq!(extract_smsc_from_csca_output(csca_ascii), "+8613800000000");
+ 
+         let cnum_resp = "+CNUM: \"\",\"+447000000002\",145\r\nOK";
+-        assert_eq!(extract_own_number_from_cnum_output(cnum_resp), "+447000000002");
++        assert_eq!(
++            extract_own_number_from_cnum_output(cnum_resp),
++            "+447000000002"
++        );
+     }
+ 
+     #[test]
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/qmi_uim.rs:1215:
+         assert_eq!(message.message_id, QMI_UIM_LOGICAL_CHANNEL);
+         assert_eq!(find_tlv(&message, TLV_UIM_SLOT), Some(&[1][..]));
+         assert_eq!(find_tlv(&message, TLV_UIM_CLOSE_CHANNEL_ID), Some(&[2][..]));
+-        assert_eq!(find_tlv(&message, TLV_UIM_CLOSE_TERMINATE_APP), Some(&[1][..]));
++        assert_eq!(
++            find_tlv(&message, TLV_UIM_CLOSE_TERMINATE_APP),
++            Some(&[1][..])
++        );
+         assert_eq!(find_tlv(&message, 0x10), None);
+     }
+ }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/system.rs:469:
+     };
+     let normalized = value.to_ascii_lowercase();
+     for (patterns, label) in [
+-        (&["baseband-chip", "modem-chip", "bb-chip", "基带芯片"][..], "基带芯片"),
++        (
++            &["baseband-chip", "modem-chip", "bb-chip", "基带芯片"][..],
++            "基带芯片",
++        ),
+         (&["modem", "baseband", "wwan", "qmi", "mhi"][..], "基带"),
+         (&["gpu", "adreno"][..], "GPU"),
+         (&["camera", "cam", "isp"][..], "摄像头"),
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/system.rs:661:
+     false
+ }
+ 
+-fn connection_interface_priority<'a>(iface: &'a NetworkInterfaceInfo, family: &str) -> (u8, &'a str) {
++fn connection_interface_priority<'a>(
++    iface: &'a NetworkInterfaceInfo,
++    family: &str,
++) -> (u8, &'a str) {
+     let is_volte = is_volte_or_ims_interface(&iface.name);
+     let is_default = if family.eq_ignore_ascii_case("ipv4") {
+         iface.is_default_ipv4
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/system.rs:671:
+ 
+     let priority = if is_volte {
+         // VoLTE/IMS 专网承载置于最低优先级
+-        if is_default { 98 } else { 99 }
++        if is_default {
++            98
++        } else {
++            99
++        }
+     } else if iface.is_wireless && is_default {
+         // WLAN 默认出口 -> 最高优先级
+         0
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/system.rs:728:
+         return None;
+     };
+ 
+-    pool.into_iter().min_by_key(|iface| connection_interface_priority(iface, family))
++    pool.into_iter()
++        .min_by_key(|iface| connection_interface_priority(iface, family))
+ }
+ 
+ pub fn connection_addresses() -> ConnectionAddressesResponse {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/system.rs:736:
+     let ipv4_pref = preferred_connection_interface(&interfaces, "ipv4");
+     let ipv6_pref = preferred_connection_interface(&interfaces, "ipv6");
+ 
+-    let ipv4_interface = ipv4_pref.map(|iface| iface.name.clone()).or_else(default_ipv4_interface);
+-    let ipv6_interface = ipv6_pref.map(|iface| iface.name.clone()).or_else(default_ipv6_interface);
++    let ipv4_interface = ipv4_pref
++        .map(|iface| iface.name.clone())
++        .or_else(default_ipv4_interface);
++    let ipv6_interface = ipv6_pref
++        .map(|iface| iface.name.clone())
++        .or_else(default_ipv6_interface);
+ 
+     let get_addrs = |pref: Option<&NetworkInterfaceInfo>, family: &str| -> Vec<String> {
+         if let Some(iface) = pref {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime/src/system.rs:913:
+ 
+ pub async fn connectivity() -> ConnectivityCheckResponse {
+     let interfaces = network_interfaces().interfaces;
+-    let ipv6_iface = preferred_connection_interface(&interfaces, "ipv6")
+-        .map(|iface| iface.name.clone());
++    let ipv6_iface =
++        preferred_connection_interface(&interfaces, "ipv6").map(|iface| iface.name.clone());
+     let (ipv4, ipv6) = tokio::join!(
+         ping_host("223.5.5.5", false),
+         ping_host_target("2400:3200::1", true, ipv6_iface.as_deref())
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/assembly.rs:100:
+     /// 从短信正文提取文本分片标记，如 `(1/3)`, `[2/2]`, `【1/2】`, `（1/3）`
+     pub fn parse_text_header(content: &str) -> Option<(SmsPartHeader, String)> {
+         let trimmed = content.trim();
+-        let prefixes = [('(', ')'), ('[', ']'), ('\u{3010}', '\u{3011}'), ('\u{ff08}', '\u{ff09}')];
++        let prefixes = [
++            ('(', ')'),
++            ('[', ']'),
++            ('\u{3010}', '\u{3011}'),
++            ('\u{ff08}', '\u{ff09}'),
++        ];
+         for (start_ch, end_ch) in prefixes {
+             if trimmed.starts_with(start_ch) {
+                 if let Some(end_idx) = trimmed.find(end_ch) {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/assembly.rs:107:
+                     let tag = &trimmed[start_ch.len_utf8()..end_idx];
+                     if let Some((seq_str, total_str)) = tag.split_once('/') {
+-                        if let (Ok(seq), Ok(total)) = (seq_str.trim().parse::<u8>(), total_str.trim().parse::<u8>()) {
++                        if let (Ok(seq), Ok(total)) =
++                            (seq_str.trim().parse::<u8>(), total_str.trim().parse::<u8>())
++                        {
+                             if total > 1 && seq >= 1 && seq <= total {
+                                 let rem = trimmed[end_idx + end_ch.len_utf8()..].trim().to_string();
+                                 return Some((
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/assembly.rs:152:
+             }));
+         };
+ 
+-        let session_key = format!("{}:{}:{}", part.device_id, part.sender, header.reference_number);
+-        let session = self.sessions.entry(session_key.clone()).or_insert_with(|| AssemblySession {
+-            device_id: part.device_id.clone(),
+-            sender: part.sender.clone(),
+-            timestamp_rfc3339: part.timestamp_rfc3339.clone(),
+-            total_parts: header.total_parts,
+-            parts: BTreeMap::new(),
+-            created_at: now,
+-        });
++        let session_key = format!(
++            "{}:{}:{}",
++            part.device_id, part.sender, header.reference_number
++        );
++        let session = self
++            .sessions
++            .entry(session_key.clone())
++            .or_insert_with(|| AssemblySession {
++                device_id: part.device_id.clone(),
++                sender: part.sender.clone(),
++                timestamp_rfc3339: part.timestamp_rfc3339.clone(),
++                total_parts: header.total_parts,
++                parts: BTreeMap::new(),
++                created_at: now,
++            });
+ 
+-        session.parts.insert(header.part_sequence, (part.content, part.pdu));
++        session
++            .parts
++            .insert(header.part_sequence, (part.content, part.pdu));
+ 
+         if session.parts.len() >= session.total_parts as usize {
+             let session = self.sessions.remove(&session_key).unwrap();
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/assembly.rs:261:
+         };
+ 
+         let res1 = assembler.ingest_part(part1, now);
+-        assert_eq!(res1, AssemblyResult::Pending { current: 1, total: 2 });
++        assert_eq!(
++            res1,
++            AssemblyResult::Pending {
++                current: 1,
++                total: 2
++            }
++        );
+ 
+         let res2 = assembler.ingest_part(part2, now);
+         match res2 {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/classifier.rs:1:
+ use crate::types::SmsCategory;
+ 
+ const MARKETING_KEYWORDS: &[&str] = &[
+-    "退订回", "退订请", "回复TD", "回复T", "回T退订", "回TD退订", "回N退订",
+-    "拒收请回复", "关注公众号", "戳链接", "点击链接", "领取优惠券", "立减",
+-    "限时特惠", "开门红", "秒杀", "首充",
++    "退订回",
++    "退订请",
++    "回复TD",
++    "回复T",
++    "回T退订",
++    "回TD退订",
++    "回N退订",
++    "拒收请回复",
++    "关注公众号",
++    "戳链接",
++    "点击链接",
++    "领取优惠券",
++    "立减",
++    "限时特惠",
++    "开门红",
++    "秒杀",
++    "首充",
+ ];
+ 
+ const NOTIFICATION_KEYWORDS: &[&str] = &[
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/classifier.rs:10:
+-    "尾号", "存入", "支出", "动账", "余额", "扣款", "快递", "包裹", "取件码",
+-    "派送", "已签收", "顺丰", "菜鸟", "驿站", "京东物流", "订单已发货", "运单号",
++    "尾号",
++    "存入",
++    "支出",
++    "动账",
++    "余额",
++    "扣款",
++    "快递",
++    "包裹",
++    "取件码",
++    "派送",
++    "已签收",
++    "顺丰",
++    "菜鸟",
++    "驿站",
++    "京东物流",
++    "订单已发货",
++    "运单号",
+ ];
+ 
+ pub fn classify_sms(content: &str) -> SmsCategory {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/classifier.rs:52:
+             classify_sms("【菜鸟驿站】您的包裹已到达，取件码 5-2-3001。"),
+             SmsCategory::Notification
+         );
+-        assert_eq!(
+-            classify_sms("今天晚上一起吃饭吗？"),
+-            SmsCategory::Personal
+-        );
++        assert_eq!(classify_sms("今天晚上一起吃饭吗？"), SmsCategory::Personal);
+     }
+ }
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/fingerprint.rs:54:
+ 
+     #[test]
+     fn test_compute_fingerprint() {
+-        let fp1 = compute_sms_fingerprint("dev-1", "13800000000", "2026-09-17T12:00:00Z", "hash1", "hash2");
+-        let fp2 = compute_sms_fingerprint("dev-1", "13800000000", "2026-09-17T12:00:00Z", "hash1", "hash2");
+-        let fp3 = compute_sms_fingerprint("dev-2", "13800000000", "2026-09-17T12:00:00Z", "hash1", "hash2");
++        let fp1 = compute_sms_fingerprint(
++            "dev-1",
++            "13800000000",
++            "2026-09-17T12:00:00Z",
++            "hash1",
++            "hash2",
++        );
++        let fp2 = compute_sms_fingerprint(
++            "dev-1",
++            "13800000000",
++            "2026-09-17T12:00:00Z",
++            "hash1",
++            "hash2",
++        );
++        let fp3 = compute_sms_fingerprint(
++            "dev-2",
++            "13800000000",
++            "2026-09-17T12:00:00Z",
++            "hash1",
++            "hash2",
++        );
+         assert_eq!(fp1, fp2);
+         assert_ne!(fp1, fp3);
+         assert!(fp1.starts_with("smfp:"));
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/normalization.rs:97:
+     #[test]
+     fn test_is_phone_number_match() {
+         assert!(is_phone_number_match("+8613800138000", "13800138000"));
+-        assert!(is_phone_number_match("008613800138000", "+86 138-0013-8000"));
++        assert!(is_phone_number_match(
++            "008613800138000",
++            "+86 138-0013-8000"
++        ));
+         assert!(is_phone_number_match("95588", "95588"));
+         assert!(!is_phone_number_match("95588", "95533"));
+     }
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/outbound.rs:14:
+ 
+ pub fn estimate_sms_segments(content: &str) -> SmsSegmentEstimate {
+     let char_count = content.chars().count();
+-    let is_gsm7 = content.chars().all(|c| {
+-        c.is_ascii() || matches!(c, '€' | '£' | '¥' | '§' | '¿' | '¡')
+-    });
++    let is_gsm7 = content
++        .chars()
++        .all(|c| c.is_ascii() || matches!(c, '€' | '£' | '¥' | '§' | '¿' | '¡'));
+ 
+     let (encoding, max_single, max_concat) = if is_gsm7 {
+         (SmsEncoding::Gsm7Bit, 160, 153)
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/rules.rs:30:
+     match operator {
+         MatcherOperator::Always => true,
+         MatcherOperator::Contains => {
+-            expected.is_empty() || field_value.to_lowercase().contains(&expected.to_lowercase())
++            expected.is_empty()
++                || field_value
++                    .to_lowercase()
++                    .contains(&expected.to_lowercase())
+         }
+         MatcherOperator::NotContains => {
+-            expected.is_empty() || !field_value.to_lowercase().contains(&expected.to_lowercase())
++            expected.is_empty()
++                || !field_value
++                    .to_lowercase()
++                    .contains(&expected.to_lowercase())
+         }
+         MatcherOperator::Equals => field_value.trim() == expected,
+         MatcherOperator::Regex => {
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/rules.rs:92:
+ 
+     #[test]
+     fn test_evaluate_matcher() {
+-        assert!(evaluate_rule_matcher("hello world", MatcherOperator::Contains, "WORLD"));
+-        assert!(evaluate_rule_matcher("hello world", MatcherOperator::NotContains, "foo"));
+-        assert!(evaluate_rule_matcher("test", MatcherOperator::Equals, "test"));
+-        assert!(evaluate_rule_matcher("code is 123456", MatcherOperator::Regex, r"\d{6}"));
++        assert!(evaluate_rule_matcher(
++            "hello world",
++            MatcherOperator::Contains,
++            "WORLD"
++        ));
++        assert!(evaluate_rule_matcher(
++            "hello world",
++            MatcherOperator::NotContains,
++            "foo"
++        ));
++        assert!(evaluate_rule_matcher(
++            "test",
++            MatcherOperator::Equals,
++            "test"
++        ));
++        assert!(evaluate_rule_matcher(
++            "code is 123456",
++            MatcherOperator::Regex,
++            r"\d{6}"
++        ));
+     }
+ }
+ 
+Diff in /home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core/src/verification_code.rs:323:
+ ];
+ 
+ const NEGATIVE_SUFFIXES: &[&str] = &[
+-    "年", "月", "日", "号", "时", "分", "秒", "点", "元", "角", "分", "块", "次", "折", "%",
+-    "gb", "mb", "kb", "tb", "g", "m", "k", "t", "bps",
++    "年", "月", "日", "号", "时", "分", "秒", "点", "元", "角", "分", "块", "次", "折", "%", "gb",
++    "mb", "kb", "tb", "g", "m", "k", "t", "bps",
+ ];
+ 
+ const SERVICE_HOTLINES: &[&str] = &[
+FMT_EXIT=1
+[run] workspace tests
+   Compiling proc-macro2 v1.0.103
+   Compiling unicode-ident v1.0.22
+   Compiling quote v1.0.42
+   Compiling syn v2.0.111
+   Compiling cfg-if v1.0.4
+   Compiling libc v0.2.178
+   Compiling serde v1.0.228
+   Compiling serde_derive v1.0.228
+   Compiling serde_core v1.0.228
+   Compiling version_check v0.9.5
+   Compiling memchr v2.7.6
+   Compiling once_cell v1.21.3
+   Compiling smallvec v1.15.1
+   Compiling itoa v1.0.15
+   Compiling pin-project-lite v0.2.16
+   Compiling shlex v1.3.0
+   Compiling find-msvc-tools v0.1.5
+   Compiling futures-core v0.3.31
+   Compiling log v0.4.28
+   Compiling cc v1.2.48
+   Compiling subtle v2.6.1
+   Compiling generic-array v0.14.7
+   Compiling scopeguard v1.2.0
+   Compiling typenum v1.20.1
+   Compiling bytes v1.11.1
+   Compiling lock_api v0.4.14
+   Compiling parking_lot_core v0.9.12
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling synstructure v0.13.2
+   Compiling thiserror v2.0.17
+   Compiling autocfg v1.5.0
+   Compiling digest v0.10.7
+   Compiling mio v1.1.0
+   Compiling thiserror-impl v2.0.17
+   Compiling parking_lot v0.12.5
+   Compiling zerofrom-derive v0.1.6
+   Compiling socket2 v0.6.1
+   Compiling signal-hook-registry v1.4.7
+   Compiling tokio-macros v2.6.0
+   Compiling ryu v1.0.20
+   Compiling cpufeatures v0.2.17
+   Compiling serde_json v1.0.145
+   Compiling getrandom v0.3.4
+   Compiling tokio v1.48.0
+   Compiling zerofrom v0.1.6
+   Compiling yoke-derive v0.8.1
+   Compiling ring v0.17.14
+   Compiling stable_deref_trait v1.2.1
+   Compiling futures-sink v0.3.31
+   Compiling yoke v0.8.1
+   Compiling tracing-core v0.1.35
+   Compiling futures-io v0.3.31
+   Compiling bitflags v2.10.0
+   Compiling zerovec-derive v0.11.2
+   Compiling tracing-attributes v0.1.31
+   Compiling hex v0.4.3
+   Compiling pin-utils v0.1.0
+   Compiling tracing v0.1.43
+   Compiling zerovec v0.11.5
+   Compiling sha2 v0.10.9
+   Compiling num-traits v0.2.19
+   Compiling aho-corasick v1.1.4
+   Compiling getrandom v0.2.16
+   Compiling displaydoc v0.2.5
+   Compiling futures-macro v0.3.31
+   Compiling futures-task v0.3.31
+   Compiling slab v0.4.11
+   Compiling regex-syntax v0.8.8
+   Compiling untrusted v0.9.0
+   Compiling regex-automata v0.4.13
+   Compiling futures-util v0.3.31
+   Compiling http v1.4.0
+   Compiling zerocopy v0.8.31
+   Compiling zeroize v1.8.2
+   Compiling rustls-pki-types v1.13.1
+   Compiling iana-time-zone v0.1.64
+   Compiling chrono v0.4.42
+   Compiling tinystr v0.8.2
+   Compiling fastrand v2.3.0
+   Compiling base64 v0.22.1
+   Compiling percent-encoding v2.3.2
+   Compiling litemap v0.8.1
+   Compiling writeable v0.6.2
+   Compiling httparse v1.10.1
+   Compiling winnow v0.7.14
+   Compiling icu_locale_core v2.1.1
+   Compiling http-body v1.0.1
+   Compiling zerotrie v0.2.3
+   Compiling potential_utf v0.1.4
+   Compiling icu_properties_data v2.1.1
+   Compiling rustls v0.23.35
+   Compiling icu_normalizer_data v2.1.1
+   Compiling icu_collections v2.1.1
+   Compiling icu_provider v2.1.1
+   Compiling simadmin-sms-core v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-sms-core)
+   Compiling rustls-webpki v0.103.8
+   Compiling uuid v1.19.0
+   Compiling hashbrown v0.16.1
+   Compiling tower-service v0.3.3
+   Compiling httpdate v1.0.3
+   Compiling equivalent v1.0.2
+   Compiling indexmap v2.12.1
+   Compiling toml_parser v1.0.4
+   Compiling mime v0.3.17
+   Compiling toml_datetime v0.7.3
+   Compiling try-lock v0.2.5
+   Compiling want v0.3.1
+   Compiling toml_edit v0.23.7
+   Compiling icu_normalizer v2.1.1
+   Compiling icu_properties v2.1.1
+   Compiling form_urlencoded v1.2.2
+   Compiling webpki-roots v1.0.4
+   Compiling sync_wrapper v1.0.2
+   Compiling futures-channel v0.3.31
+   Compiling ahash v0.8.12
+   Compiling async-trait v0.1.89
+   Compiling enumflags2_derive v0.7.12
+   Compiling tower-layer v0.3.3
+   Compiling unicase v2.8.1
+   Compiling atomic-waker v1.1.2
+   Compiling hyper v1.8.1
+   Compiling mime_guess v2.0.5
+   Compiling idna_adapter v1.2.1
+   Compiling proc-macro-crate v3.4.0
+   Compiling zvariant_utils v3.2.1
+   Compiling tokio-rustls v0.26.4
+   Compiling simadmin-protocol v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-protocol)
+   Compiling http-body-util v0.1.3
+   Compiling crossbeam-utils v0.8.21
+   Compiling pkg-config v0.3.32
+   Compiling utf8_iter v1.0.4
+   Compiling ipnet v2.11.0
+   Compiling vcpkg v0.2.15
+   Compiling libsqlite3-sys v0.30.1
+   Compiling hyper-util v0.1.18
+   Compiling idna v1.1.0
+   Compiling zvariant_derive v5.8.0
+   Compiling tower v0.5.2
+   Compiling endi v1.1.1
+   Compiling hashbrown v0.14.5
+   Compiling url v2.5.7
+   Compiling serde_urlencoded v0.7.1
+   Compiling tokio-util v0.7.17
+   Compiling http-range-header v0.4.2
+   Compiling iri-string v0.7.9
+   Compiling parking v2.2.1
+   Compiling tower-http v0.6.7
+   Compiling concurrent-queue v2.5.0
+   Compiling hashlink v0.9.1
+   Compiling hyper-rustls v0.27.7
+   Compiling enumflags2 v0.7.12
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_core v0.9.3
+   Compiling memoffset v0.9.1
+   Compiling fallible-iterator v0.3.0
+   Compiling fallible-streaming-iterator v0.1.9
+   Compiling cfg_aliases v0.2.1
+   Compiling static_assertions v1.1.0
+   Compiling rustix v1.1.2
+   Compiling nix v0.30.1
+   Compiling rusqlite v0.32.1
+   Compiling rand_chacha v0.9.0
+   Compiling zvariant v5.8.0
+   Compiling reqwest v0.12.24
+   Compiling event-listener v5.4.1
+   Compiling linux-raw-sys v0.11.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling zbus_names v4.2.0
+   Compiling rand v0.9.2
+   Compiling sha1 v0.10.7
+   Compiling anyhow v1.0.100
+   Compiling data-encoding v2.11.1
+   Compiling bitflags v1.3.2
+   Compiling nix v0.26.4
+   Compiling tungstenite v0.29.0
+   Compiling zbus_macros v5.12.0
+   Compiling async-broadcast v0.7.2
+   Compiling tempfile v3.23.0
+   Compiling futures-lite v2.6.1
+   Compiling webpki-roots v0.26.11
+   Compiling email-encoding v0.4.1
+   Compiling unescaper v0.1.10
+   Compiling ordered-stream v0.2.0
+   Compiling nom v8.0.0
+   Compiling hostname v0.4.2
+   Compiling serde_repr v0.1.20
+   Compiling crc32fast v1.5.0
+   Compiling utf8parse v0.2.2
+   Compiling quoted_printable v0.5.2
+   Compiling email_address v0.2.9
+   Compiling lettre v0.11.22
+   Compiling anstyle-parse v0.2.7
+   Compiling zbus v5.12.0
+   Compiling serialport v4.10.0
+   Compiling tokio-tungstenite v0.29.0
+   Compiling axum-core v0.5.5
+   Compiling hmac v0.12.1
+   Compiling serde_path_to_error v0.1.20
+   Compiling axum-macros v0.5.0
+   Compiling matchit v0.8.4
+   Compiling adler2 v2.0.1
+   Compiling simd-adler32 v0.3.9
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstyle v1.0.13
+   Compiling anstyle-query v1.1.5
+   Compiling colorchoice v1.0.4
+   Compiling anstream v0.6.21
+   Compiling miniz_oxide v0.8.9
+   Compiling axum v0.8.7
+   Compiling spin v0.9.9
+   Compiling heck v0.5.0
+   Compiling lazy_static v1.5.0
+   Compiling clap_lex v0.7.6
+   Compiling strsim v0.11.1
+   Compiling clap_builder v4.5.53
+   Compiling sharded-slab v0.1.7
+   Compiling clap_derive v4.5.49
+   Compiling flume v0.11.1
+   Compiling flate2 v1.1.9
+   Compiling simadmin-notify v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-notify)
+   Compiling simadmin-auth v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-auth)
+   Compiling simadmin-agent v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-agent)
+   Compiling simadmin-device-runtime v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-runtime)
+   Compiling matchers v0.2.0
+   Compiling tracing-log v0.2.0
+   Compiling if-addrs v0.13.4
+   Compiling socket2 v0.5.10
+   Compiling thread_local v1.1.9
+   Compiling nu-ansi-term v0.50.3
+   Compiling byteorder v1.5.0
+   Compiling simadmin v1.2.5 (/home/user/SimAdmin-mirror-20270101/work/backend)
+   Compiling zip v0.6.6
+   Compiling tracing-subscriber v0.3.22
+   Compiling mdns-sd v0.13.11
+   Compiling clap v4.5.53
+   Compiling simadmin-device-core v0.1.0 (/home/user/SimAdmin-mirror-20270101/work/crates/simadmin-device-core)
+   Compiling md5 v0.7.0
+warning: unreachable call
+   --> backend/src/hub_agent.rs:604:58
+    |
+604 |             .map_err(|error| AgentError::Execution(error.to_string()))?;
+    |                                                    ----- ^^^^^^^^^ unreachable call
+    |                                                    |
+    |                                                    any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `simadmin` (bin "simadmin" test) generated 1 warning
+warning: unused dependency `serde_json`
+  --> crates/simadmin-sms-core/Cargo.toml:12:1
+   |
+12 | serde_json = "1"
+   | ^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `serde_json`
+warning: `simadmin-sms-core` (manifest) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8m 04s
+     Running unittests src/main.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin/599561b7bbafa365/out/simadmin-599561b7bbafa365)
+
+running 143 tests
+test config::tests::email_config_accepts_legacy_receiver_address ... ok
+test config::tests::notification_channel_accepts_email_and_serverchan3_keys ... ok
+test config::tests::notification_channel_accepts_frontend_pushplus_key ... ok
+test config::tests::legacy_notification_config_migrates_channels_and_rules ... ok
+test config::tests::update_template_migration_removes_obsolete_commit_and_md5_lines ... ok
+test db::tests::esim_euicc_cache_persists_latest_snapshot ... ok
+test db::tests::esim_profile_cache_isolates_by_eid_and_reconciles_orphans ... ok
+test db::tests::esim_profile_cache_persists_state_permissions_and_updated_at ... ok
+test db::tests::own_number_cache_allows_empty_result ... ok
+test db::tests::reconnecting_to_a_new_hub_resets_all_sms_for_full_sync ... ok
+test device_network::tests::ddns_interface_selection_excludes_volte_ims_interface ... ok
+test device_network::tests::ddns_interface_selection_prefers_wireless_default_route ... ok
+test device_network::tests::ddns_interface_selection_prefers_wireless_ipv6_over_cellular_default_route ... ok
+test device_network::tests::ddns_interface_selection_uses_default_route_before_bridge_or_loopback ... ok
+test db::tests::smsc_cache_returns_latest_smsc ... ok
+test device_network::tests::ddns_interface_selection_uses_ipv6_default_route_per_record_family ... ok
+test device_network::tests::ddns_ipv6_interface_addresses_match_dashboard_public_scope ... ok
+test device_network::tests::parses_ip_from_api_text ... ok
+test device_network::tests::splits_common_two_part_public_suffix ... ok
+test device_network::tests::splits_nmcli_escaped_fields ... ok
+test device_network::tests::splits_regular_domain ... ok
+test esim::tests::keeps_armv7_lpac_explicitly_unsupported_for_mvp ... ok
+test esim::tests::normalizes_bundled_library_aliases_to_shared_files ... ok
+test esim::tests::parses_lpac_chip_info_aliases ... ok
+test esim::tests::parses_rsp_notification_list_and_sequence_aliases ... ok
+test esim::tests::qmi_device_selection_prefers_cdc_wdm ... ok
+test esim::tests::parses_lpac_profile_aliases ... ok
+test esim::tests::validates_required_lpac_drivers ... ok
+test handlers::tests::builds_profile_enable_fallbacks_in_compatibility_order ... ok
+test handlers::tests::enabled_profile_missing_sim_details_needs_enrichment ... ok
+test esim::tests::recommends_compatible_lpac_for_supported_architectures ... ok
+test handlers::tests::enriches_enabled_esim_profile_from_current_sim_identity ... ok
+test handlers::tests::enriches_unknown_cached_profile_states_from_current_sim_identity ... ok
+test handlers::tests::infers_a_single_download_iccid_and_deduplicates_sequences ... ok
+test handlers::tests::labels_temperature_sensors_with_dashboard_names ... ok
+test handlers::tests::omits_aid_fallback_when_profile_aid_is_missing_or_invalid ... ok
+test handlers::tests::refuses_to_guess_between_multiple_download_iccids ... ok
+test handlers::tests::reports_missing_target_enable_even_when_previous_disable_exists ... ok
+test handlers::tests::selects_only_new_enable_and_previous_disable_notifications_for_switch ... ok
+test handlers::tests::selects_only_new_install_notification_for_downloaded_profile ... ok
+test handlers::tests::sorts_esim_profiles_with_enabled_first_and_stable_fallback ... ok
+test handlers::tests::splits_five_digit_operator_codes_for_profile_enrichment ... ok
+test handlers::tests::enriches_current_esim_profile_with_sim_detail_cache ... ok
+test hub_agent::tests::independent_manager_does_not_create_agent_database ... ok
+test hub_agent::tests::lifecycle_changes_for_mode_url_and_fallback_updates ... ok
+test hub_agent::tests::local_automation_switches_between_hub_ownership_and_device_fallback ... ok
+test hub_agent::tests::local_fallback_waits_for_the_full_offline_timeout ... ok
+test hub_agent::tests::provisioning_requires_managed_unbound_mode_and_valid_hub_credentials ... ok
+test hub_agent::tests::manual_hub_url_accepts_only_an_origin ... ok
+test modem_manager::tests::binds_own_number_cache_to_iccid_only ... ok
+test modem_manager::tests::binds_smsc_cache_to_iccid_when_available ... ok
+test modem_manager::tests::cached_smsc_or_latest_falls_back_to_latest_history ... ok
+test modem_manager::tests::data_path_is_healthy_only_when_profile_device_is_up_with_an_address ... ok
+test modem_manager::tests::data_path_rejects_a_down_interface_even_if_a_stale_address_is_visible ... ok
+test modem_manager::tests::data_path_requires_an_active_networkmanager_profile ... ok
+test modem_manager::tests::data_path_uses_only_the_networkmanager_profile_device ... ok
+test modem_manager::tests::decodes_bcd_china_mobile_smsc ... ok
+test modem_manager::tests::decodes_bcd_uk_smsc ... ok
+test modem_manager::tests::decodes_smsc_from_ts_sca_empty ... ok
+test modem_manager::tests::decodes_smsc_from_ts_sca_international ... ok
+test modem_manager::tests::dedups_data_bearers_prefers_connected ... ok
+test modem_manager::tests::dedups_stale_data_bearers_keeps_attach ... ok
+test modem_manager::tests::derives_china_operator_code_from_imsi_with_two_digit_mnc ... ok
+test modem_manager::tests::derives_non_china_operator_code_with_three_digit_mnc_fallback ... ok
+test modem_manager::tests::empty_sim_detail_cache_counts_as_present_until_iccid_changes ... ok
+test modem_manager::tests::equivalent_interface_name_matches_qmi_control_and_data_netdev ... ok
+test modem_manager::tests::extracts_smsc_from_protocol_output ... ok
+test modem_manager::tests::isolates_special_apns_from_regular_cellular_data ... ok
+test modem_manager::tests::keeps_distinct_apn_contexts ... ok
+test modem_manager::tests::maps_apn_protocol_to_modemmanager_ip_type ... ok
+test modem_manager::tests::maps_earfcn_to_lte_bands ... ok
+test modem_manager::tests::maps_known_china_operator_codes_to_default_apn ... ok
+test modem_manager::tests::maps_supported_physical_band_selection_to_modemmanager_ids ... ok
+test modem_manager::tests::normalizes_and_rejects_invalid_own_numbers ... ok
+test modem_manager::tests::parses_crsm_fcp_record_length_austria_esim ... ok
+test modem_manager::tests::parses_crsm_fcp_record_length_china_sim ... ok
+test modem_manager::tests::parses_crsm_fcp_record_length_with_at_echo ... ok
+test modem_manager::tests::parses_muestats_cell_metrics_and_bands ... ok
+test modem_manager::tests::parses_networkmanager_profile_runtime_state_without_matching_deactivated ... ok
+test modem_manager::tests::parses_own_numbers_from_at_cnum_output ... ok
+test modem_manager::tests::parses_own_numbers_from_mbim_subscriber_output ... ok
+test modem_manager::tests::parses_own_numbers_from_qmi_msisdn_output ... ok
+test modem_manager::tests::parses_own_numbers_from_wrapped_at_cnum_output ... ok
+test modem_manager::tests::parses_qmicli_lte_intra_and_interfrequency_cells ... ok
+test modem_manager::tests::parses_qmicli_packet_statistics_bytes ... ok
+test modem_manager::tests::parses_smsc_from_crsm_record_china_mobile ... ok
+test modem_manager::tests::parses_smsc_from_crsm_record_empty_sca ... ok
+test modem_manager::tests::parses_smsc_from_crsm_record_with_at_echo ... ok
+test modem_manager::tests::parses_smsc_from_direct_at_output ... ok
+test modem_manager::tests::parses_smsc_from_mmcli_wrapped_output ... ok
+test modem_manager::tests::rejects_invalid_imsi_for_operator_derivation ... ok
+test modem_manager::tests::rejects_partially_unsupported_physical_band_selection ... ok
+test modem_manager::tests::rejects_short_smsc_candidates_from_protocol_output ... ok
+test modem_manager::tests::returns_zero_for_invalid_crsm_fcp ... ok
+test modem_manager::tests::sim_detail_refresh_is_not_auto_triggered_without_iccid ... ok
+test modem_manager::tests::treats_only_data_attach_transitions_as_connection_in_progress ... ok
+test modem_recovery::tests::atomic_write_works_as_expected ... ok
+test modem_recovery::tests::embedded_recovery_assets_are_valid ... ok
+test notification::tests::ddns_failure_threshold_waits_until_threshold_multiple ... ok
+test notification::tests::formats_own_number_variables_for_display ... ok
+test notification::tests::formats_rfc3339_time_as_beijing_time ... ok
+test notification::tests::quiet_schedule_matches_weekday_and_overnight_range ... ok
+test notification::tests::renders_alphanumeric_code_and_cleans_custom_json_body ... ok
+test notification::tests::renders_call_time_variables_as_beijing_time ... ok
+test notification::tests::renders_common_variables_for_non_sms_events ... ok
+test notification::tests::renders_ddns_time_variables_as_beijing_time ... ok
+test notification::tests::renders_rule_title_templates_with_sms_fallback ... ok
+test notification::tests::renders_sms_carrier_variables ... ok
+test notification::tests::renders_sms_own_number_variables ... ok
+test notification::tests::renders_sms_time_variables_as_beijing_time ... ok
+test notification::tests::renders_sms_verification_code_variables ... ok
+test notification::tests::renders_version_update_build_time_as_beijing_time ... ok
+test notification::tests::rule_matcher_supports_contains_and_regex ... ok
+test ota::tests::compares_release_tag_versions ... ok
+test ota::tests::generic_legacy_asset_is_arm64_only ... ok
+test ota::tests::keeps_single_asset_responses_for_clients_without_variant_support ... ok
+test ota::tests::legacy_generic_asset_is_not_selected_for_armv7 ... ok
+test ota::tests::maps_rust_arm_host_arch_to_debian_armv7_target ... ok
+test ota::tests::ota_request_urls_can_skip_builtin_proxies ... ok
+test ota::tests::ota_request_urls_prefer_configured_proxy_then_builtin_then_direct ... ok
+test ota::tests::rejects_a_fully_qualified_asset_for_another_abi ... ok
+test ota::tests::rejects_fully_qualified_wrong_abi_in_ota_metadata ... ok
+test ota::tests::requires_full_armv7_target_in_ota_metadata ... ok
+test ota::tests::resolves_vowifi_and_volte_and_full_edition_from_metadata ... ok
+test ota::tests::schedules_next_update_check_at_nine_and_eighteen_beijing_time ... ok
+test ota::tests::selects_all_release_assets_for_requested_architecture ... ok
+test ota::tests::selects_armv7_assets_without_accepting_other_arm_variants ... ok
+test ota::tests::selects_full_edition_release_asset ... ok
+test ota::tests::selects_named_release_asset_only_for_matching_architecture ... ok
+test ota::tests::selects_the_release_asset_for_the_requested_architecture ... ok
+test sms_listener::tests::forwards_live_sms_after_insert ... ok
+test sms_listener::tests::forwards_reconciled_sms_only_when_enabled_for_scan ... ok
+test sms_listener::tests::keeps_naive_sms_timestamp_frontend_parseable ... ok
+test sms_listener::tests::normalizes_sms_timestamp_with_short_timezone ... ok
+test sms_listener::tests::rejects_unparseable_sms_timestamp ... ok
+test utils::tests::parses_default_ipv4_interface_with_lowest_metric ... ok
+test utils::tests::parses_default_ipv6_interface_and_ignores_loopback_unreachable_route ... ok
+test utils::tests::test_normalize_iccid ... ok
+test verification_code::tests::does_not_extract_unqualified_numbers ... ok
+test verification_code::tests::extracts_ascii_and_fullwidth_digit_codes ... ok
+test verification_code::tests::extracts_common_verification_code_formats ... ok
+test verification_code::tests::prefers_highest_scored_candidate ... ok
+test iptables::tests::test_get_iptables_rule_count_is_non_destructive ... ok
+
+test result: ok. 143 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-agent/40f5928233986b3b/out/simadmin_agent-40f5928233986b3b)
+
+running 2 tests
+test tests::outbox_realigns_agent_id_and_rejects_protocol_error ... ok
+test tests::outbox_and_command_ledger_are_idempotent ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-auth/c4ce8949585366c7/out/simadmin_auth-c4ce8949585366c7)
+
+running 3 tests
+test tests::invalid_security_options_are_rejected_or_normalized ... ok
+test tests::session_cookie_round_trips_and_supports_secure_mode ... ok
+test tests::password_hash_round_trips_without_storing_plaintext ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.74s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-device-core/ec008328fb3d4acf/out/simadmin_device_core-ec008328fb3d4acf)
+
+running 5 tests
+test tests::duplicate_identity_is_conflict_and_never_auto_bound ... ok
+test tests::devices_follow_hardware_when_usb_ports_are_swapped ... ok
+test tests::observed_only_binding_never_grants_an_execution_lease ... ok
+test tests::repeated_offline_scan_only_advances_generation_once ... ok
+test tests::slot_bound_device_rejects_replaced_hardware ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-device-runtime/00c20e82802100e5/out/simadmin_device_runtime-00c20e82802100e5)
+
+running 35 tests
+test apdu::tests::arbiter_rejects_parallel_try_execute ... ok
+test apdu::tests::euicc_probe_reads_eid_and_always_closes_channel ... ok
+test at::tests::capabilities_only_include_successfully_probed_operations ... ok
+test apdu::tests::euicc_probe_follows_get_response_and_wrong_length_status ... ok
+test at::tests::parses_common_modem_snapshot_without_vendor_assumptions ... ok
+test at::tests::parses_ml307x_modem_snapshot ... ok
+test at::tests::parses_multiline_sms_list ... ok
+test lpac::tests::driver_probe_is_backend_specific ... ok
+test lpac::tests::profile_list_is_normalized_for_the_shared_panel ... ok
+test lpac::tests::profile_mutations_use_explicit_arguments ... ok
+test mbim_uicc::tests::mbim_transport_rejects_nonzero_service_status ... ok
+test mbim_uicc::tests::mbim_transport_reports_process_failure ... ok
+test mbim_uicc::tests::mbim_transport_uses_separate_arguments_and_parses_responses ... ok
+test qmi_uim::tests::accepts_optional_tail_after_usim_aka_ck_ik ... ok
+test qmi_uim::tests::builds_usim_authenticate_apdu_without_serializing_values ... ok
+test qmi_uim::tests::classifies_apdu_status_without_values ... ok
+test qmi_uim::tests::classifies_retryable_sim_auth_reasons ... ok
+test qmi_uim::tests::encodes_ctl_proxy_and_allocate_cid_frames ... ok
+test qmi_uim::tests::closes_logical_channel_with_channel_id_tlv_0x11_and_terminate_app_0x13 ... ok
+test qmi_uim::tests::parses_send_apdu_response_tlv ... ok
+test qmi_uim::tests::parses_usim_authenticate_success_response ... ok
+test qmi_uim::tests::parses_wrapped_usim_authenticate_success_response ... ok
+test system::tests::classifies_ip_address_scope ... ok
+test system::tests::classifies_network_interfaces_and_sensor_labels ... ok
+test system::tests::filters_active_interfaces_properly ... ok
+test system::tests::parses_ping_latency ... ok
+test system::tests::prefers_wireless_ipv6_over_cellular_and_excludes_volte ... ok
+test system::tests::selects_lowest_metric_default_routes ... ok
+test system::tests::system_routes_are_explicit ... ok
+test tests::decodes_ucs2_smsc_and_cnum ... ok
+test tests::modem_path_is_explicit_and_strict ... ok
+test tests::parses_csq_percentage ... ok
+test tests::sim_identity_normalization_matches_device_contract ... ok
+test tests::validates_and_extracts_imei_and_iccid ... ok
+test usim_auth::tests::generic_transport_authenticates_and_closes_the_channel ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-notify/45ccc1ca0f3ac45b/out/simadmin_notify-45ccc1ca0f3ac45b)
+
+running 13 tests
+test tests::blank_api_base_urls_fall_back_to_official_endpoints ... ok
+test tests::email_config_supports_legacy_receiver_alias_and_secure_defaults ... ok
+test tests::every_channel_is_supported_and_validated ... ok
+test tests::invalid_api_base_url_returns_chinese_feedback ... ok
+test tests::robot_channel_forwards_custom_json_body ... ok
+test tests::bark_uses_shared_sender_contract ... ok
+test tests::serverchan3_extracts_uid_from_send_key ... ok
+test tests::telegram_rejection_identifies_provider_in_chinese_error ... ok
+test tests::serverchan3_maps_message_and_routing_fields_to_form ... ok
+test tests::telegram_sends_expected_path_and_payload ... ok
+test tests::webhook_sends_body_headers_and_signature ... ok
+test tests::wecom_app_requests_token_and_sends_expected_message ... ok
+test tests::wecom_trusted_ip_error_has_actionable_chinese_feedback ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-protocol/e20b61b14e93e86d/out/simadmin_protocol-e20b61b14e93e86d)
+
+running 3 tests
+test tests::legacy_capabilities_are_projected_to_schema_v2 ... ok
+test tests::envelope_uses_type_field_and_round_trips ... ok
+test tests::legacy_registration_without_three_axis_fields_remains_compatible ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/home/user/SimAdmin-test-automation-20270102/target/debug/build/simadmin-sms-core/ab68bfc8d9dc326b/out/simadmin_sms_core-ab68bfc8d9dc326b)
+
+running 20 tests
+test assembly::tests::test_purge_expired ... ok
+test assembly::tests::test_text_concatenation ... ok
+test fingerprint::tests::test_compute_fingerprint ... ok
+test fingerprint::tests::test_compute_hashes ... ok
+test normalization::tests::test_is_phone_number_match ... ok
+test normalization::tests::test_normalize_phone ... ok
+test classifier::tests::test_classify ... ok
+test normalization::tests::test_parse_timestamp ... ok
+test outbound::tests::test_estimate ... ok
+test template::tests::test_clean_custom_emoji_and_bracket_templates ... ok
+test template::tests::test_clean_template ... ok
+test validation::tests::test_mask_phone ... ok
+test validation::tests::test_validation ... ok
+test verification_code::tests::does_not_extract_false_positive_alphanumeric_tokens ... ok
+test verification_code::tests::does_not_extract_unqualified_numbers ... ok
+test verification_code::tests::extracts_alphanumeric_and_uppercase_codes ... ok
+test verification_code::tests::extracts_ascii_and_fullwidth_digit_codes ... ok
+test verification_code::tests::extracts_common_verification_code_formats ... ok
+test verification_code::tests::prefers_highest_scored_candidate ... ok
+test rules::tests::test_evaluate_matcher ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests simadmin_agent
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests simadmin_auth
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests simadmin_device_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests simadmin_device_runtime
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests simadmin_notify
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests simadmin_protocol
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests simadmin_sms_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TEST_EXIT=0
